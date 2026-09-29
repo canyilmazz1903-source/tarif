@@ -1,0 +1,125 @@
+{
+ "besamelli-sebze-graten": {
+  "txt2img": true
+ },
+ "cilekli-panna-cotta": {
+  "txt2img": true
+ },
+ "dibek-tarzi-kahve": {
+  "txt2img": true
+ },
+ "ev-usulu-iskender": {
+  "txt2img": true
+ },
+ "firinda-elma-cipsi": {
+  "txt2img": true
+ },
+ "irmik-helvasi": {
+  "txt2img": true
+ },
+ "kazandibi": {
+  "txt2img": true
+ },
+ "kiymali-karnabahar-yemegi": {
+  "txt2img": true
+ },
+ "mercimek-koftesi": {
+  "txt2img": true
+ },
+ "salep": {
+  "txt2img": true
+ },
+ "tereyagli-peynirli-eriste": {
+  "txt2img": true
+ },
+ "un-helvasi": {
+  "txt2img": true
+ },
+ "yogurtlu-semizotu-mezesi": {
+  "txt2img": true
+ },
+ "zeytinyagli-semizotu": {
+  "txt2img": true
+ },
+ "atom-mezesi": {
+  "txt2img": true
+ },
+ "fava": {
+  "txt2img": true
+ },
+ "arnavut-cigeri": {
+  "denoise": 0.45
+ },
+ "badem-ezmesi": {
+  "denoise": 0.45
+ },
+ "etli-marul-sarmasi": {
+  "denoise": 0.45
+ },
+ "etli-yaprak-sarma": {
+  "denoise": 0.45
+ },
+ "ev-baklavasi": {
+  "denoise": 0.45
+ },
+ "ev-usulu-katmer": {
+  "denoise": 0.45
+ },
+ "hamsi-bugulama": {
+  "denoise": 0.45
+ },
+ "haydari": {
+  "denoise": 0.45
+ },
+ "iskembe-corbasi": {
+  "denoise": 0.45
+ },
+ "izmir-kofte": {
+  "denoise": 0.45
+ },
+ "kalburabasti": {
+  "denoise": 0.45
+ },
+ "kiymali-pirasa": {
+  "denoise": 0.45
+ },
+ "kuru-biber-dolmasi": {
+  "denoise": 0.45
+ },
+ "misir-unlu-lahana-dolmasi": {
+  "denoise": 0.45
+ },
+ "nevzine": {
+  "denoise": 0.45
+ },
+ "sebzeli-saray-guveci": {
+  "denoise": 0.45
+ },
+ "sokak-usulu-nohutlu-tavuk-pilavi": {
+  "denoise": 0.45
+ },
+ "visneli-yaprak-sarma": {
+  "denoise": 0.45
+ },
+ "yalanci-dolma": {
+  "denoise": 0.45
+ },
+ "yesil-mercimekli-salata": {
+  "denoise": 0.45
+ },
+ "zeytinyagli-kabak-dolmasi": {
+  "denoise": 0.45
+ },
+ "zeytinyagli-lahana-sarmasi": {
+  "denoise": 0.45
+ },
+ "zeytinyagli-pazi-sarmasi": {
+  "denoise": 0.45
+ },
+ "zeytinyagli-yaprak-sarma": {
+  "denoise": 0.45
+ },
+ "firinda-kofte-patates": {
+  "denoise": 0.45
+ }
+}

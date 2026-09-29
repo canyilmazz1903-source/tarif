@@ -16,6 +16,7 @@
 #   python uret.py --stil cizgi             # stil ön ayarı (guas | cizgi)
 #   python uret.py --hedef cikti-pilot\d62  # çıktı alt klasörü (pilot koşuları)
 #   python uret.py --sadece-tip tarif       # tek tip
+#   python uret.py --sadece a,b --txt2img   # referansı yok say, yalnız prompttan üret
 #
 # Denoise önceliği: ayar-override.json[slug] > --denoise >
 #                   ayar-varsayilan.json katman_denoise[LISANS katmanı] > denoise > 0.62
@@ -147,6 +148,7 @@ def main():
     sadece_tip = argv[argv.index("--sadece-tip") + 1] if "--sadece-tip" in argv else None
     sadece = set(argv[argv.index("--sadece") + 1].split(",")) if "--sadece" in argv else None
     cli_denoise = float(argv[argv.index("--denoise") + 1]) if "--denoise" in argv else None
+    zorla_t2i = "--txt2img" in argv  # referansı yok say (denetimde i2i sonucu kötü çıkanlar için alternatif)
     hedef_kok = os.path.join(BURASI, argv[argv.index("--hedef") + 1]) if "--hedef" in argv else os.path.join(BURASI, "cikti")
 
     override = json_oku("ayar-override.json", {})
@@ -195,7 +197,11 @@ def main():
 
         referans = os.path.join(HAZIR, kalem["slug"] + ".png")
         tarif_mi = kalem["tip"] == "tarif"
-        i2i = tarif_mi and os.path.exists(referans) and katmanlar.get(kalem["slug"]) != "komsu_cok_uzak"
+        i2i = (
+            tarif_mi and not zorla_t2i and not override.get(kalem["slug"], {}).get("txt2img")
+            and os.path.exists(referans)
+            and katmanlar.get(kalem["slug"]) != "komsu_cok_uzak"
+        )
         on_ek = f"tencere_{kalem['tip']}_{kalem['slug']}"
         prompt = stille(kalem["prompt"], stil)
         negatif = STILLER[stil]["negatif"]

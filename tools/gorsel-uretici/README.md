@@ -76,7 +76,7 @@ node tools/gorsel-uretici/entegre.js
 ## Ayarlar
 
 - `ayar-varsayilan.json` — onaylanmış küresel ayar: `{"denoise": 0.55, "vinyet": true}` (18.08.2026 pilot onayı).
-- `ayar-override.json` — slug bazlı istisna: `{"beyran-corbasi": {"denoise": 0.5}}`. QC sayfasındaki koda tıklayıp buraya yapıştırman yeterli.
+- `ayar-override.json` — slug bazlı istisna: `{"yalanci-dolma": {"denoise": 0.45}}` ya da `{"salep": {"txt2img": true}}` (referansı yok say). v1.3 gözle denetiminde kötü çıkan 41 görsel için A (txt2img) / B (d0.45) alternatiflerinden seçilen burada kayıtlı; sarma/dolma ailesi düşük denoise ile düzeldi.
 - Denoise önceliği: `ayar-override.json[slug]` > `--denoise` bayrağı > `katman_denoise[referans katmanı]` > `denoise` > 0.62.
 - Sabitler: tarif 576×384, ikon 448² · CFG 7 · 20 adım · DPM++ 2M Karras · seed = sha256(slug) ilk 8 hex (yeniden üretilebilir).
 
