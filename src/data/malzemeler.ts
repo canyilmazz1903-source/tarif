@@ -221,6 +221,12 @@ export const MALZEMELER: Malzeme[] = [
   { ad: 'güllaç yaprağı', kategori: 'bakliyat-tahil', varsayilanBirim: 'adet', gramPerAdet: 40, fiyatTlPerKg: 400 },
   { ad: 'buğday (aşurelik)', kategori: 'bakliyat-tahil', varsayilanBirim: 'g', gramPerSuBardagi: 180, fiyatTlPerKg: 60 },
   { ad: 'firik bulguru', kategori: 'bakliyat-tahil', varsayilanBirim: 'g', gramPerSuBardagi: 180, fiyatTlPerKg: 120 },
+  // v1.3 klasik tamamlayıcı paket
+  { ad: 'bamya', kategori: 'sebze', varsayilanBirim: 'g', gramPerSuBardagi: 110, fiyatTlPerKg: 140, mevsimAylari: [7, 8, 9] },
+  { ad: 'çipura', kategori: 'et-tavuk-balik', varsayilanBirim: 'adet', gramPerAdet: 400, fiyatTlPerKg: 420 },
+  { ad: 'kuru börülce', kategori: 'bakliyat-tahil', varsayilanBirim: 'g', gramPerSuBardagi: 180, fiyatTlPerKg: 130 },
+  { ad: 'kuskus', kategori: 'bakliyat-tahil', varsayilanBirim: 'g', gramPerSuBardagi: 180, fiyatTlPerKg: 90 },
+  { ad: 'arpa şehriye', kategori: 'bakliyat-tahil', varsayilanBirim: 'g', gramPerSuBardagi: 170, fiyatTlPerKg: 60 },
 ];
 
 const INDEX = new Map(MALZEMELER.map((m) => [m.ad, m]));

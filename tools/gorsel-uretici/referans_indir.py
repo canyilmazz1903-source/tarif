@@ -299,7 +299,7 @@ def main():
             time.sleep(10)
 
     with open(LISANS_CSV, "w", encoding="utf-8", newline="") as f:
-        alanlar = ["slug", "kaynak_url", "yazar", "lisans", "kaynak", "tarih"]
+        alanlar = ["slug", "kaynak_url", "yazar", "lisans", "kaynak", "tarih", "katman", "skor"]
         w = csv.DictWriter(f, fieldnames=alanlar)
         w.writeheader()
         for k in sorted(kayitlar):

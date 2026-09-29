@@ -1,0 +1,526 @@
+slug,katman,p_yemek,benzerlik,tanim,ad,sira,kategori_sira,verici,tanim_benzerligi,aday_sayisi,kaynak
+acibadem-kurabiyesi,tam,0.805,0.2977,0.3418,0.2314,3,3,,,,Pexels
+acili-ezme,tam,0.901,0.2962,0.2969,0.2952,15,2,,,,Pexels
+acili-tavuklu-noodle-corbasi,tam,0.978,0.3271,0.3301,0.3228,1,1,,,,Pexels
+acma,tam,0.996,0.2703,0.28,0.2556,15,1,,,,Pexels
+acuka,tam,0.956,0.2663,0.2727,0.2566,10,3,,,,Pexels
+adacayi-demleme,tam,0.868,0.2871,0.3245,0.231,1,1,,,,Pixabay
+adana-bicak-arasi-ezme,komsu,,,,,,,cevizli-gavurdagi,0.9521,,Pixabay
+adana-kofte,tam,0.711,0.3285,0.3369,0.3159,1,1,,,,Pexels
+airfryer-aci-soslu-tavuk-kanat,tam,0.942,0.3043,0.3184,0.2832,1,1,,,,Pexels
+airfryer-citir-karnabahar,tam,0.935,0.2913,0.3091,0.2646,9,3,,,,Pexels
+airfryer-citir-tavuk-parcalari,tam,0.915,0.2848,0.3083,0.2494,4,1,,,,Pexels
+airfryer-elma-dilim-patates,tam,0.914,0.2973,0.3291,0.2495,2,2,,,,Pexels
+airfryer-falafel,tam,0.803,0.3512,0.356,0.344,1,2,,,,Pexels
+airfryer-kofte,tam,0.857,0.311,0.324,0.2915,3,3,,,,Pexels
+airfryer-kok-sebze-kavurmasi,tam,0.942,0.2764,0.2976,0.2446,5,3,,,,Pexels
+airfryer-patlican-cips,benzer,0.949,0.3522,0.3899,0.2957,1,2,,,,Pexels
+airfryer-sarimsakli-mantar,tam,0.735,0.3085,0.3508,0.2451,1,1,,,,Pexels
+airfryer-sebzeli-tavuk-sis,tam,0.859,0.2755,0.3088,0.2256,2,1,,,,Pexels
+airfryer-soya-balli-somon,tam,0.919,0.2995,0.3455,0.2305,2,1,,,,Pexels
+akdeniz-usulu-protein-bowl,tam,0.987,0.327,0.3511,0.2908,1,1,,,,Pexels
+akdeniz-usulu-sebzeli-sandvic,tam,0.969,0.2938,0.322,0.2515,3,2,,,,Pexels
+akiskan-cikolatali-kurabiye,tam,0.812,0.2676,0.2859,0.2401,12,3,,,,Pexels
+ali-nazik,tam,0.979,0.3234,0.3333,0.3086,1,2,,,,Wikimedia Commons
+anadolu-kesme-corbasi,tam,0.981,0.2849,0.2927,0.2732,9,1,,,,Wikimedia Commons
+anali-kizli,tam,0.945,0.3134,0.322,0.3005,21,3,,,,Pixabay
+ankara-tava,tam,0.972,0.3222,0.3652,0.2576,1,1,,,,Pexels
+antep-patlican-kebabi,tam,0.967,0.3154,0.3364,0.2839,1,2,,,,Pexels
+antep-peynir-helvasi,tam,0.977,0.3044,0.3018,0.3083,6,3,,,,Pexels
+arabasi-corbasi,tam,0.999,0.3014,0.3044,0.2969,18,1,,,,Wikimedia Commons
+arnavut-cigeri,tam,0.953,0.2894,0.2812,0.3015,19,1,,,,Wikipedia (tr)
+arpa-sehriyeli-tereyagli-pilav,tam,0.916,0.2797,0.3013,0.2473,14,1,,,,Pexels
+artan-pilavdan-pilav-koftesi,benzer,0.942,0.2896,0.3022,0.2708,8,2,,,,Pexels
+artan-tavuktan-tavuk-salatasi,tam,0.983,0.2761,0.2964,0.2456,4,1,,,,Pixabay
+asure,tam,0.926,0.2841,0.3062,0.251,2,1,,,,Pexels
+asure-saray,tam,0.995,0.3043,0.3401,0.2507,3,2,,,,Pexels
+atom-mezesi,tam,0.895,0.3055,0.3447,0.2466,1,3,,,,Pexels
+avokadolu-kahvalti-tabagi,tam,0.957,0.2661,0.2886,0.2323,9,1,,,,Pixabay
+avokadolu-yumurtali-tost,benzer,0.994,0.2969,0.3308,0.246,1,1,,,,Pexels
+ayva-dolmasi,komsu,,,,,,,firin-patates-dolmasi,0.8237,,Pixabay
+ayva-receli,benzer,0.925,0.2832,0.3057,0.2495,2,2,,,,Pexels
+ayva-tatlisi,tam,0.999,0.311,0.3484,0.2549,1,1,,,,Wikimedia Commons
+badem-corbasi,tam,0.994,0.2952,0.3149,0.2656,4,1,,,,Pexels
+badem-ezmesi,komsu,,,,,,,un-kurabiyesi,0.8584,,Wikimedia Commons
+baharatli-karnabahar-izgara,komsu,,,,,,,besamelli-sebze-graten,0.6743,,Wikimedia Commons
+baharatli-kavrulmus-nohut,komsu,,,,,,,salcali-nohut,0.8438,,Pexels
+baharatli-patates-wedges,tam,0.905,0.3348,0.3564,0.3022,1,3,,,,Pexels
+balkabagi-corbasi,tam,0.996,0.3271,0.3726,0.259,1,1,,,,Pixabay
+balli-cevizli-yogurt-kasesi,tam,0.985,0.2814,0.2864,0.2739,2,1,,,,Pixabay
+balli-hardalli-tavuk-wrap,tam,0.984,0.352,0.3704,0.3245,1,1,,,,Pexels
+balli-yulafli-ev-granolasi,komsu,,,,,,,tek-kasede-yulafli-muzlu-kek,0.689,,Pexels
+barbunya-pilaki,tam,0.948,0.3011,0.3118,0.2852,7,1,,,,Wikimedia Commons
+bardakta-cikolatali-mus,tam,0.904,0.2705,0.2913,0.2394,6,1,,,,Pexels
+bardakta-cilekli-cheesecake,tam,0.987,0.3236,0.3108,0.3428,3,1,,,,Wikimedia Commons
+bayat-ekmek-pudingi,benzer,0.918,0.274,0.2998,0.2352,15,2,,,,Pixabay
+bazlama,tam,0.96,0.3068,0.3247,0.28,1,1,,,,Pexels
+bbq-soslu-firin-tavuk,tam,0.754,0.3079,0.3296,0.2754,1,1,,,,Wikimedia Commons
+bes-malzemeli-tavuk-noodle-tava,tam,0.993,0.3104,0.3101,0.311,5,2,,,,Wikimedia Commons
+besamelli-sebze-graten,tam,0.92,0.2828,0.3042,0.2507,6,3,,,,Wikimedia Commons
+beyaz-cikolatali-blondie,tam,0.996,0.3235,0.3318,0.311,1,1,,,,Pexels
+beyran-corbasi,tam,0.983,0.295,0.2942,0.2961,28,1,,,,Wikimedia Commons
+beyti-kebabi,tam,0.925,0.3201,0.3333,0.3003,2,2,,,,Pixabay
+bezelyeli-pirinc-pilavi,tam,0.913,0.2946,0.313,0.2671,5,1,,,,Pexels
+bitter-sicak-cikolata,tam,0.994,0.2862,0.3152,0.2427,4,2,,,,Wikimedia Commons
+brokoli-corbasi,tam,0.957,0.3158,0.3425,0.2756,1,1,,,,Wikimedia Commons
+bulgurlu-buda-bowl,tam,0.912,0.3134,0.3442,0.2671,1,2,,,,Pexels
+bulgurlu-kis-corbasi,tam,0.873,0.2705,0.2847,0.2491,40,3,,,,Pexels
+buzlu-sutlu-soguk-kahve,tam,0.995,0.2909,0.3413,0.2153,2,1,,,,Pexels
+cacik,tam,0.958,0.3437,0.3801,0.2891,2,1,,,,Wikimedia Commons
+caprese-salata,benzer,0.961,0.3646,0.3652,0.3635,1,1,,,,Pexels
+cevizli-ev-kadayifi,komsu,,,,,,,muhallebili-kadayif,0.8257,,Pexels
+cevizli-gavurdagi,tam,0.801,0.2898,0.3054,0.2664,7,1,,,,Pexels
+cevizli-kadayif-dolmasi,komsu,,,,,,,pacanga-boregi,0.8818,,Pexels
+cevizli-kuru-incir-tatlisi,tam,0.995,0.2795,0.2869,0.2686,9,1,,,,Wikimedia Commons
+cevizli-sucuk,tam,0.779,0.2973,0.3276,0.2517,1,1,,,,Wikimedia Commons
+cezerye,tam,0.929,0.3004,0.3403,0.2406,1,1,,,,Pexels
+chili-con-carne,tam,0.993,0.3409,0.343,0.3376,1,3,,,,Wikimedia Commons
+cifte-cikolatali-cookie,tam,0.947,0.3015,0.3152,0.281,1,1,,,,Pexels
+cig-borek,tam,0.965,0.3167,0.3389,0.2834,5,1,,,,Pexels
+ciger-tava,tam,0.911,0.3017,0.3201,0.2742,2,1,,,,Pexels
+cikolata-soslu-islak-kek,tam,0.985,0.3162,0.3457,0.272,2,1,,,,Pexels
+cikolatali-sufle,tam,0.998,0.2832,0.3076,0.2465,1,1,,,,Wikimedia Commons
+cilbir-klasik,tam,0.995,0.2952,0.3357,0.2344,2,1,,,,Pexels
+cilbir-modern,tam,0.992,0.3035,0.3394,0.2498,1,1,,,,Pexels
+cilek-muzlu-meyve-kupu,tam,0.996,0.2915,0.3293,0.2346,1,1,,,,Pexels
+cilek-receli,tam,0.775,0.2801,0.324,0.2144,1,1,,,,Wikimedia Commons
+cilekli-ev-dondurmasi,tam,0.898,0.2834,0.3203,0.228,1,1,,,,Wikimedia Commons
+cilekli-limonata,tam,0.998,0.3238,0.3694,0.2554,1,1,,,,Pexels
+cilekli-panna-cotta,tam,0.998,0.3091,0.2881,0.3406,1,1,,,,Openverse
+cilekli-yas-pasta,tam,0.973,0.2715,0.3188,0.2006,8,1,,,,Pexels
+cin-usulu-sarimsakli-patlican,tam,0.991,0.2757,0.2971,0.2437,15,3,,,,Pexels
+citir-parmesanli-firin-makarna,benzer,0.976,0.2854,0.3018,0.2607,8,2,,,,Pexels
+citir-tavuk-burger,benzer,0.838,0.3309,0.3535,0.2969,1,1,,,,Pexels
+coban-salata,tam,0.886,0.3343,0.3218,0.353,4,1,,,,Wikimedia Commons
+cokertme-kebabi,tam,0.992,0.2805,0.2725,0.2925,24,1,,,,Openverse
+cop-sis,tam,0.869,0.2948,0.3254,0.2488,4,1,,,,Pexels
+dalyan-kofte,tam,0.929,0.321,0.3196,0.3232,1,1,,,,Wikimedia Commons
+damla-cikolatali-kek,tam,0.98,0.3061,0.3267,0.2751,3,1,,,,Pexels
+damla-sakizli-turk-kahvesi,tam,0.966,0.333,0.3538,0.3018,3,1,,,,Pexels
+dana-rosto,tam,0.969,0.3138,0.3376,0.2781,1,1,,,,Pexels
+dana-tantuni,tam,0.933,0.3071,0.3289,0.2744,7,3,,,,Pexels
+demlikte-cay-demleme,tam,0.978,0.3285,0.3667,0.2712,1,1,,,,Pexels
+dereotlu-peynirli-muska-boregi,tam,0.992,0.3298,0.3445,0.3079,2,1,,,,Pexels
+dibek-tarzi-kahve,tam,0.996,0.2853,0.3196,0.2338,8,1,,,,Pexels
+domates-corbasi,tam,0.988,0.2846,0.2969,0.2661,14,1,,,,Wikimedia Commons
+domates-soslu-kiymali-makarna,tam,0.982,0.2796,0.3108,0.2329,5,2,,,,Openverse
+domatesli-bruschetta,tam,0.916,0.3219,0.3164,0.3301,1,2,,,,Pexels
+domatesli-bulgur-pilavi,tam,0.889,0.3299,0.323,0.3403,14,1,,,,Pexels
+domatesli-kuskus-pilavi,tam,0.911,0.3118,0.3035,0.3242,17,1,,,,Pixabay
+dugun-corbasi,tam,0.997,0.2958,0.3062,0.2803,25,1,,,,Wikipedia (tr)
+ege-usulu-domates-dolmasi,tam,0.977,0.3092,0.3186,0.2952,32,2,,,,Openverse
+ege-usulu-enginar-dolmasi,tam,0.972,0.3049,0.3003,0.3118,2,3,,,,Pexels
+ekmek-koftesi,tam,0.955,0.3055,0.3125,0.2949,14,1,,,,Pexels
+ekmek-tatlisi,benzer,0.985,0.3448,0.3611,0.3203,1,1,,,,Pexels
+eksili-kofte,tam,0.991,0.2939,0.2959,0.291,3,1,,,,Wikimedia Commons
+eksili-ufak-kofte,tam,0.977,0.3333,0.3406,0.3225,2,1,,,,Pexels
+elma-dolmasi,komsu,,,,,,,firinda-elma-tatlisi,0.8774,,Pexels
+elmali-kirmizi-lahana-salatasi,tam,0.853,0.2953,0.3076,0.2769,3,1,,,,Pixabay
+elmali-tarcinli-turta,tam,0.991,0.3276,0.3755,0.2559,1,2,,,,Pixabay
+elmasiye,tam,0.881,0.2766,0.2969,0.2461,5,1,,,,Pexels
+eristeli-yesil-mercimek-corbasi,tam,0.997,0.3204,0.3416,0.2886,2,1,,,,Pexels
+erzurum-ketesi,tam,0.952,0.3009,0.3379,0.2455,5,1,,,,Pixabay
+et-haslama,tam,0.987,0.314,0.3472,0.2642,1,1,,,,Pexels
+et-sote,tam,0.953,0.2712,0.2737,0.2676,15,1,,,,Wikipedia (tr)
+etli-bamya-yemegi,benzer,0.977,0.3204,0.3223,0.3176,2,1,,,,Pexels
+etli-biber-dolmasi,tam,0.96,0.3284,0.314,0.3501,3,2,,,,Openverse
+etli-domates-dolmasi,tam,0.987,0.3186,0.2976,0.3501,10,2,,,,Wikimedia Commons
+etli-marul-sarmasi,tam,0.727,0.2796,0.3191,0.2203,7,2,,,,Pexels
+etli-nohut,tam,0.99,0.328,0.3406,0.3091,2,2,,,,Wikimedia Commons
+etli-pazi-sarmasi,benzer,0.919,0.3024,0.3064,0.2964,12,2,,,,Pexels
+etli-yaprak-sarma,tam,0.995,0.314,0.2842,0.3586,22,2,,,,Wikimedia Commons
+etsiz-cig-kofte,tam,0.923,0.2689,0.2534,0.2922,37,2,,,,Wikimedia Commons
+etsiz-sebzeli-guvec,tam,0.988,0.3165,0.3115,0.324,3,3,,,,Pexels
+ev-ayrani,tam,0.996,0.2791,0.2971,0.252,3,1,,,,Pexels
+ev-baklavasi,tam,0.974,0.3242,0.3354,0.3074,2,2,,,,Pexels
+ev-ekmegi,tam,0.986,0.3028,0.3284,0.2644,1,1,,,,Pexels
+ev-limonatasi,tam,0.951,0.3099,0.3267,0.2847,1,1,,,,Pexels
+ev-usulu-ekler,tam,0.977,0.3033,0.3572,0.2224,1,2,,,,Wikimedia Commons
+ev-usulu-iskender,tam,0.9,0.2997,0.283,0.3247,6,1,,,,Pexels
+ev-usulu-katmer,tam,0.959,0.2829,0.2959,0.2634,5,1,,,,Pexels
+ev-usulu-kumru,tam,0.992,0.2727,0.302,0.2286,2,2,,,,Pexels
+ev-usulu-lahmacun,tam,0.854,0.312,0.3386,0.272,2,1,,,,Pexels
+ev-usulu-tavuk-doner,tam,0.95,0.2972,0.3066,0.283,1,1,,,,Pexels
+ev-usulu-tavuklu-ramen,tam,0.991,0.3188,0.3306,0.301,1,1,,,,Pixabay
+ev-yapimi-boza,tam,0.986,0.3082,0.3457,0.252,3,1,,,,Pexels
+ev-yapimi-mac-and-cheese,tam,0.954,0.2814,0.2842,0.2773,4,3,,,,Wikimedia Commons
+evde-simit,tam,0.976,0.3393,0.3315,0.3508,1,1,,,,Pexels
+ezogelin-corbasi,tam,0.999,0.3129,0.3225,0.2986,7,1,,,,Wikimedia Commons
+fava,benzer,0.903,0.2551,0.2615,0.2456,3,1,,,,Pexels
+findikli-surulebilir-cikolata,tam,0.969,0.2957,0.3269,0.2488,2,2,,,,Pexels
+firik-pilavi,tam,0.992,0.2682,0.2708,0.2644,37,1,,,,Wikimedia Commons
+firin-beyaz-peynirli-makarna,tam,0.865,0.2709,0.2825,0.2537,7,3,,,,Pexels
+firin-kumpir,tam,0.862,0.2912,0.3352,0.2252,1,2,,,,Pexels
+firin-mantar-dolmasi,tam,0.917,0.3124,0.3406,0.27,1,3,,,,Pexels
+firin-patates-dolmasi,tam,0.973,0.3006,0.3025,0.2979,7,3,,,,Pixabay
+firin-sutlac,tam,0.964,0.3245,0.3459,0.2922,2,3,,,,Pexels
+firinda-baharatli-tavuk-sebze,tam,0.928,0.2842,0.2869,0.2803,10,1,,,,Pexels
+firinda-citir-spring-roll,tam,0.955,0.3488,0.3506,0.3462,1,1,,,,Pexels
+firinda-elma-cipsi,komsu,,,,,,,firinda-elma-tatlisi,0.8081,,Pexels
+firinda-elma-tatlisi,tam,0.867,0.2912,0.3367,0.2229,1,3,,,,Pexels
+firinda-kofte-patates,tam,0.992,0.3126,0.3047,0.3245,14,1,,,,Wikipedia (tr)
+firinda-limonlu-cipura,tam,0.921,0.311,0.3347,0.2754,2,1,,,,Pixabay
+firinda-mercimekli-fit-kofte,tam,0.903,0.2854,0.2981,0.2664,10,1,,,,Pexels
+firinda-nachos,tam,0.961,0.2751,0.2727,0.2788,1,2,,,,Wikimedia Commons
+firinda-patlican-parmigiana,tam,0.98,0.3417,0.344,0.3381,1,2,,,,Pexels
+firinda-peynirli-kabak-sandal,tam,0.944,0.2925,0.3101,0.2661,18,2,,,,Pixabay
+firinda-sogan-halkasi,komsu,,,,,,,patates-kroketi,0.7729,,Pexels
+firinda-sucuklu-patates,tam,0.857,0.3016,0.2944,0.3123,3,1,,,,Pexels
+firinda-tavuk-but-patatesli,tam,0.991,0.3206,0.3508,0.2751,1,1,,,,Wikimedia Commons
+firinda-yumurtali-avokado,tam,0.92,0.3202,0.3633,0.2556,2,1,,,,Pexels
+firinsiz-cikolatali-salam,tam,0.936,0.3194,0.3713,0.2415,1,1,,,,Pexels
+firinsiz-limonlu-cheesecake-kupu,tam,0.996,0.3036,0.2942,0.3176,5,1,,,,Wikimedia Commons
+fistikli-burma-kadayif,komsu,,,,,,,fistikli-kus-yuvasi,0.7983,,Pexels
+fistikli-kus-yuvasi,tam,0.946,0.2708,0.28,0.2568,12,1,,,,Pexels
+fistikli-sillik,tam,0.959,0.2928,0.2913,0.2952,16,2,,,,Pexels
+galeta-kaplamali-tavuk-katsu,tam,0.918,0.3178,0.3328,0.2954,1,1,,,,Pexels
+gavurdagi-salatasi,tam,0.784,0.287,0.2988,0.2693,4,1,,,,Pexels
+guacamole,tam,0.964,0.3328,0.3401,0.3218,1,1,,,,Wikimedia Commons
+gul-sulu-ev-lokumu,tam,0.962,0.3215,0.3772,0.238,1,1,,,,Pexels
+gul-sulu-muhallebi,tam,0.994,0.2862,0.3081,0.2534,8,2,,,,Pexels
+gullac,tam,0.947,0.2864,0.3137,0.2454,2,1,,,,Pexels
+hamsi-bugulama,tam,0.81,0.2845,0.3013,0.2593,2,1,,,,Pexels
+hamsi-tava,tam,0.966,0.302,0.3176,0.2786,1,1,,,,Wikimedia Commons
+hamsili-misir-ekmegi,tam,0.997,0.281,0.2947,0.2605,14,1,,,,Pexels
+hamsili-pilav,benzer,0.958,0.2966,0.3184,0.2639,8,1,,,,Pexels
+hanim-gobegi,tam,0.899,0.289,0.3325,0.2236,1,3,,,,Wikimedia Commons
+hasanpasa-koftesi,tam,0.981,0.2792,0.2737,0.2874,34,2,,,,Wikimedia Commons
+hashasli-corek,tam,0.943,0.3043,0.3235,0.2756,2,1,,,,Wikimedia Commons
+havuc-tarator,tam,0.916,0.3096,0.3303,0.2786,4,1,,,,Pexels
+havuclu-cevizli-kek,tam,0.99,0.3144,0.3428,0.2717,1,1,,,,Openverse
+haydari,tam,0.984,0.3292,0.3547,0.2908,1,2,,,,Wikimedia Commons
+hibes,tam,0.961,0.2957,0.3232,0.2544,2,2,,,,Pexels
+hindistan-cevizli-tavuk-kori,tam,0.988,0.3233,0.3472,0.2876,1,1,,,,Pexels
+hosmerim,tam,0.985,0.3072,0.3281,0.2759,5,2,,,,Pexels
+humus,tam,0.944,0.329,0.3308,0.3262,1,1,,,,Pixabay
+hunkar-begendi,tam,0.994,0.2849,0.2639,0.3164,32,1,,,,Wikimedia Commons
+hurmali-enerji-toplari,tam,0.809,0.2991,0.3633,0.2029,1,1,,,,Pexels
+ic-pilav,tam,0.987,0.2757,0.2566,0.3044,26,2,,,,Wikimedia Commons
+icli-kofte-haslama,komsu,,,,,,,eksili-ufak-kofte,0.8423,,Pexels
+imam-bayildi,tam,0.995,0.3181,0.3452,0.2773,5,1,,,,Wikimedia Commons
+incir-uyutmasi,tam,0.996,0.3076,0.3621,0.226,1,1,,,,Pexels
+irmik-helvasi,tam,0.989,0.2936,0.2883,0.3015,6,1,,,,Wikimedia Commons
+irmik-tatlisi-serbetli,benzer,0.982,0.2945,0.3088,0.2729,11,1,,,,Pexels
+irmikli-muhallebi,tam,0.986,0.331,0.3628,0.2832,1,1,,,,Pexels
+isirgan-corbasi,benzer,0.998,0.3327,0.3638,0.2861,1,1,,,,Pixabay
+iskembe-corbasi,tam,0.998,0.2996,0.3049,0.2915,9,1,,,,Wikimedia Commons
+islak-brownie,tam,0.97,0.3178,0.3333,0.2947,1,1,,,,Openverse
+islak-hamburger,tam,0.959,0.3025,0.2988,0.3081,2,2,,,,Wikimedia Commons
+ispanakli-tepsi-boregi,tam,0.952,0.3524,0.3594,0.342,1,1,,,,Pexels
+ispanakli-yumurta,tam,0.973,0.3038,0.343,0.245,1,1,,,,Pexels
+izgara-hellim-salatasi,benzer,0.964,0.2768,0.2825,0.2683,2,1,,,,Pixabay
+izgara-tavuklu-bulgur-kase,tam,0.98,0.3347,0.3479,0.3149,1,2,,,,Pexels
+izmir-boyozu,tam,0.992,0.3097,0.3203,0.2937,15,1,,,,Pexels
+izmir-kofte,tam,0.992,0.3464,0.3748,0.304,1,1,,,,Wikimedia Commons
+kabak-mucveri,tam,0.895,0.3079,0.3389,0.2615,1,3,,,,Openverse
+kabak-receli,benzer,0.711,0.2793,0.3105,0.2324,1,1,,,,Pexels
+kabak-tatlisi,komsu,,,,,,,portakalli-islak-kek,0.7671,,Pexels
+kabarik-amerikan-pancake,tam,0.986,0.337,0.3606,0.3015,1,1,,,,Pexels
+kadayifli-fistikli-kup,tam,0.969,0.3153,0.3291,0.2947,7,1,,,,Pexels
+kadinbudu-kofte,tam,0.914,0.2935,0.2612,0.3418,36,1,,,,Wikipedia (tr)
+kagit-kebabi,tam,0.98,0.3044,0.2971,0.3154,8,1,,,,Wikimedia Commons
+kahvaltilik-patates-kavurmasi,tam,0.948,0.2897,0.3142,0.2529,3,1,,,,Wikimedia Commons
+kahvaltilik-zeytin-ezmesi,benzer,0.982,0.2617,0.2688,0.251,17,1,,,,Pixabay
+kahveli-latte-kupu,tam,0.984,0.3057,0.3213,0.2822,1,3,,,,Pexels
+kahveli-milkshake,tam,0.977,0.3175,0.3171,0.3181,1,1,,,,Wikimedia Commons
+kakaolu-ev-pudingi,tam,0.981,0.31,0.3538,0.2444,1,1,,,,Pixabay
+kakaolu-rulo-pasta,tam,0.973,0.3113,0.3674,0.2271,2,1,,,,Wikimedia Commons
+kakaolu-yulaf-toplari,tam,0.88,0.3133,0.356,0.2493,1,1,,,,Pexels
+kalan-yufkadan-kol-boregi,tam,0.73,0.3393,0.3525,0.3193,3,1,,,,Pexels
+kalburabasti,benzer,0.933,0.315,0.3328,0.2883,5,2,,,,Pexels
+karalahana-corbasi,tam,0.995,0.3259,0.3438,0.2991,2,1,,,,Wikimedia Commons
+karalahana-diblesi,tam,0.876,0.3139,0.3389,0.2764,3,2,,,,Pexels
+karalahana-sarmasi,tam,0.934,0.3146,0.3015,0.3342,16,2,,,,Wikimedia Commons
+karamelize-biskuvili-kup,tam,0.996,0.3104,0.344,0.26,1,1,,,,Pexels
+karnabahar-corbasi,tam,0.992,0.2979,0.3486,0.2218,1,1,,,,Pexels
+karniyarik,tam,0.991,0.3028,0.324,0.271,7,2,,,,Wikimedia Commons
+karpuz-limonatasi,tam,0.992,0.281,0.3105,0.2367,2,1,,,,Pixabay
+kasarli-pide,tam,0.946,0.3356,0.3494,0.3149,1,1,,,,Pexels
+kasarli-quesadilla,tam,0.88,0.3205,0.324,0.3152,1,2,,,,Pexels
+kat-kat-pankek-keki,tam,0.977,0.3034,0.3313,0.2615,1,1,,,,Pexels
+kavanozda-bulgurlu-sebzeli-salata,tam,0.897,0.3265,0.323,0.3318,2,1,,,,Pexels
+kavanozda-nohutlu-salata,tam,0.977,0.2938,0.291,0.2981,3,1,,,,Openverse
+kavanozda-ton-balikli-makarna,tam,0.979,0.3119,0.3286,0.2869,4,2,,,,Pexels
+kavun-dolmasi,komsu,,,,,,,kiymali-kabak-dolmasi,0.7603,,Wikimedia Commons
+kavurmali-bulgur-pilavi,tam,0.955,0.2755,0.2766,0.2739,29,3,,,,Pexels
+kaygana-otlu,tam,0.988,0.2971,0.3311,0.2461,3,1,,,,Pexels
+kaygana-saray,tam,0.982,0.2904,0.3083,0.2634,3,2,,,,Openverse
+kayisi-receli,tam,0.725,0.2956,0.3274,0.2479,2,1,,,,Pexels
+kaymakli-ekmek-kadayifi,benzer,0.932,0.3235,0.3345,0.3071,5,1,,,,Pixabay
+kaymakli-kuru-kayisi-tatlisi,tam,0.968,0.3217,0.3184,0.3267,6,2,,,,Pexels
+kayseri-yaglamasi,tam,0.987,0.3248,0.3667,0.262,1,1,,,,Pexels
+kazandibi,komsu,,,,,,,kat-kat-pankek-keki,0.8066,,Pexels
+kedidili-tiramisu,tam,0.998,0.3513,0.3628,0.334,1,1,,,,Pexels
+kemalpasa-tatlisi,tam,0.899,0.3162,0.3489,0.2671,5,1,,,,Wikimedia Commons
+kerevizli-elmali-corbasi,benzer,0.999,0.3064,0.3459,0.2472,2,1,,,,Pexels
+kerevizli-kis-corbasi,tam,0.997,0.3007,0.3318,0.2542,1,1,,,,Pexels
+keskek-dugun-usulu,benzer,0.941,0.2606,0.27,0.2466,17,2,,,,Pexels
+keskul,tam,0.81,0.2946,0.3176,0.26,11,1,,,,Pexels
+kesme-corbasi,tam,0.999,0.3198,0.3271,0.3088,4,1,,,,Openverse
+kirmizi-lahanali-coleslaw,tam,0.873,0.3157,0.344,0.2732,1,1,,,,Pexels
+kisir,tam,0.946,0.34,0.3713,0.293,4,2,,,,Wikimedia Commons
+kislik-sebzeli-guvec,tam,0.991,0.2699,0.2803,0.2544,8,1,,,,Openverse
+kiymali-besamelli-firin-makarna,tam,0.957,0.2951,0.3218,0.2551,2,3,,,,Openverse
+kiymali-besamelli-lazanya,tam,0.957,0.2998,0.3401,0.2393,2,3,,,,Pexels
+kiymali-bezelye,tam,0.925,0.3237,0.335,0.3069,4,1,,,,Pexels
+kiymali-gozleme,tam,0.909,0.3209,0.3396,0.293,2,3,,,,Wikimedia Commons
+kiymali-ispanak,tam,0.992,0.3222,0.3323,0.3071,2,3,,,,Wikimedia Commons
+kiymali-kabak-dolmasi,tam,0.991,0.3021,0.301,0.3037,14,1,,,,Wikimedia Commons
+kiymali-karnabahar-yemegi,komsu,,,,,,,kuru-fasulye,0.7349,,Wikimedia Commons
+kiymali-lahana-sarma,tam,0.985,0.3024,0.2893,0.322,28,1,,,,Wikimedia Commons
+kiymali-pide,tam,0.817,0.3267,0.3196,0.3374,1,2,,,,Wikimedia Commons
+kiymali-pirasa,komsu,,,,,,,yesil-mercimek-yemegi,0.8076,,Pexels
+kiymali-taco,tam,0.844,0.2979,0.303,0.2903,1,2,,,,Openverse
+kiymali-taze-kabak,tam,0.96,0.2908,0.2859,0.2981,12,1,,,,Openverse
+klasik-krep,tam,0.99,0.3414,0.3679,0.3015,2,2,,,,Pexels
+klasik-turk-kahvesi,tam,0.954,0.3295,0.3569,0.2883,1,1,,,,Pexels
+konya-etli-ekmek,tam,0.908,0.2758,0.2896,0.2551,6,2,,,,Pexels
+konya-firin-kebabi,tam,0.991,0.3323,0.343,0.3162,1,1,,,,Wikimedia Commons
+kore-usulu-yapiskan-aci-tavuk,tam,0.909,0.3192,0.3296,0.3037,4,3,,,,Pexels
+kozlenmis-biber-mezesi,tam,0.848,0.3124,0.3347,0.2788,1,3,,,,Pexels
+kozlenmis-patlican-salatasi,tam,0.947,0.301,0.3369,0.2471,2,3,,,,Pexels
+krem-karamel,tam,0.998,0.3152,0.3398,0.2783,3,1,,,,Wikimedia Commons
+krem-peynirli-bazlama-tost,tam,0.983,0.3111,0.3352,0.2749,2,2,,,,Pexels
+kremali-mantar-corbasi,tam,0.999,0.3128,0.3682,0.2299,1,1,,,,Pexels
+kremali-mantar-sote,tam,0.943,0.3027,0.3401,0.2466,1,1,,,,Pexels
+kremali-mantarli-makarna,tam,0.987,0.3172,0.3411,0.2815,1,1,,,,Wikimedia Commons
+kremali-misir-corbasi,tam,0.992,0.2901,0.3247,0.2382,2,1,,,,Pexels
+kremali-patates-corbasi,tam,0.999,0.2922,0.3318,0.2329,3,1,,,,Pexels
+kunefe,tam,0.997,0.2958,0.2661,0.3403,20,1,,,,Wikimedia Commons
+kuru-biber-dolmasi,benzer,0.859,0.3014,0.3079,0.2917,8,2,,,,Pexels
+kuru-fasulye,tam,0.989,0.3153,0.3379,0.2815,3,2,,,,Wikimedia Commons
+kuru-kayisi-kompostosu,tam,0.848,0.3107,0.3638,0.2311,2,1,,,,Pexels
+kuru-kofte,tam,0.958,0.3003,0.291,0.3142,5,1,,,,Pexels
+kuru-patlican-dolmasi,tam,0.918,0.3311,0.3379,0.3208,1,2,,,,Pexels
+kusburnu-cayi,tam,0.963,0.3135,0.3127,0.3147,2,1,,,,Wikimedia Commons
+kuzu-guvec,tam,0.997,0.2838,0.2817,0.2869,36,1,,,,Wikimedia Commons
+labneli-meyveli-kahvalti-kasesi,tam,0.972,0.3144,0.3149,0.3135,6,2,,,,Pexels
+laz-boregi,tam,0.996,0.3394,0.3474,0.3274,5,3,,,,Pexels
+levrekli-balik-corbasi,tam,0.986,0.3139,0.3521,0.2566,1,1,,,,Pexels
+limon-kremali-mini-tart,tam,0.894,0.3745,0.3914,0.3491,1,1,,,,Pexels
+limonlu-kek,tam,0.94,0.3235,0.3401,0.2986,1,1,,,,Pexels
+lokma-tatlisi,tam,0.853,0.3115,0.3562,0.2445,1,2,,,,Pexels
+lor-peynirli-ege-salatasi,tam,0.944,0.2951,0.3198,0.2581,2,1,,,,Wikimedia Commons
+lorlu-limonlu-krep,tam,0.989,0.2942,0.3252,0.2478,1,1,,,,Pexels
+mahluta-corbasi,tam,0.896,0.2917,0.3022,0.2759,8,1,,,,Pexels
+mahmudiye,tam,0.992,0.3228,0.3489,0.2837,1,1,,,,Pexels
+mantarli-bulgur-pilavi,tam,0.981,0.3079,0.3237,0.2842,3,1,,,,Pexels
+mantarli-risotto,tam,0.975,0.3347,0.3359,0.3328,1,1,,,,Openverse
+mantarli-sahanda-yumurta,tam,0.98,0.3081,0.3379,0.2634,4,1,,,,Pexels
+manti,tam,0.998,0.2958,0.2629,0.345,17,2,,,,Wikimedia Commons
+manti-hamurlu-tava-gyoza,tam,0.978,0.2938,0.3047,0.2776,1,3,,,,Pixabay
+mardin-sembusek,tam,0.962,0.3294,0.343,0.3091,3,1,,,,Pexels
+margherita-pizza,tam,0.856,0.2857,0.2852,0.2866,1,2,,,,Wikimedia Commons
+meksika-fasulye-misir-salatasi,tam,0.882,0.3278,0.3601,0.2793,1,2,,,,Pexels
+menemen,tam,0.965,0.3569,0.3645,0.3455,1,1,,,,Pexels
+mercimek-corbasi,tam,0.999,0.2783,0.3108,0.2295,2,1,,,,Wikimedia Commons
+mercimek-koftesi,komsu,,,,,,,etsiz-cig-kofte,0.894,,Wikimedia Commons
+mercimekli-bulgur-pilavi,tam,0.992,0.3351,0.3306,0.3418,1,1,,,,Wikimedia Commons
+mevsim-salatasi,tam,0.955,0.2989,0.3191,0.2686,1,1,,,,Pexels
+meyhane-pilavi,tam,0.979,0.3337,0.3564,0.2996,4,1,,,,Wikimedia Commons
+midye-dolma,tam,0.936,0.3166,0.3347,0.2893,1,1,,,,Wikimedia Commons
+mihlama,tam,0.992,0.2892,0.3037,0.2673,3,2,,,,Pexels
+milfoy-peynirli-citir-ucgen,tam,0.987,0.2796,0.301,0.2474,6,1,,,,Wikimedia Commons
+minestrone-corbasi,tam,0.976,0.356,0.3799,0.3201,1,1,,,,Pexels
+misir-ekmegi,tam,0.989,0.3023,0.3435,0.2406,1,2,,,,Wikimedia Commons
+misir-unlu-lahana-dolmasi,benzer,0.706,0.3131,0.3147,0.3108,3,1,,,,Pexels
+misir-unlu-peynirli-corba,tam,0.959,0.297,0.3208,0.2612,4,1,,,,Pexels
+misirli-citir-salata,tam,0.864,0.3376,0.3743,0.2827,1,1,,,,Pixabay
+misket-kofte,tam,0.875,0.3001,0.3115,0.283,4,2,,,,Wikimedia Commons
+mozaik-pasta,tam,0.811,0.2716,0.2927,0.2399,20,2,,,,Openverse
+mucadara,tam,0.975,0.299,0.311,0.281,7,1,,,,Pixabay
+muhallebili-kadayif,tam,0.997,0.3004,0.3115,0.2837,2,2,,,,Pexels
+muhammara,tam,0.917,0.2889,0.3074,0.2612,1,1,,,,Pexels
+mutancana,tam,0.986,0.3144,0.3359,0.282,1,1,,,,Wikimedia Commons
+muzlu-cilekli-smoothie,tam,0.986,0.3211,0.3345,0.301,1,1,,,,Pixabay
+muzlu-ekmek-banana-bread,tam,0.962,0.307,0.3599,0.2278,1,2,,,,Pexels
+muzlu-fistik-ezmeli-gece-yulafi,tam,0.973,0.2684,0.3196,0.1915,2,2,,,,Pexels
+muzlu-magnolia,tam,0.995,0.2957,0.342,0.2262,4,2,,,,Pexels
+muzlu-yulaf-pankeki,benzer,0.994,0.3252,0.3809,0.2418,2,1,,,,Pexels
+naneli-bezelye-corbasi,tam,0.977,0.3194,0.3604,0.2581,2,1,,,,Pexels
+naneli-limonata,tam,0.989,0.2903,0.3281,0.2335,1,1,,,,Openverse
+naneli-sakiz-kabagi-sote,tam,0.85,0.3161,0.3433,0.2754,1,1,,,,Pexels
+nevzine,tam,0.886,0.285,0.3103,0.2471,10,1,,,,Wikimedia Commons
+new-york-cheesecake,tam,0.987,0.3241,0.3098,0.3455,1,1,,,,Pexels
+nirbac,tam,0.983,0.302,0.3069,0.2947,14,1,,,,Pexels
+nohut-salatasi,tam,0.877,0.3096,0.3142,0.3027,2,2,,,,Pexels
+nohutlu-ezme-corba,tam,0.999,0.325,0.3528,0.2834,1,1,,,,Pexels
+nohutlu-ispanakli-tencere,tam,0.988,0.3106,0.3186,0.2986,7,3,,,,Pixabay
+nohutlu-pilav,tam,0.942,0.2992,0.304,0.292,13,1,,,,Pexels
+orman-kebabi,tam,0.876,0.2896,0.3301,0.2289,22,3,,,,Wikimedia Commons
+ozbek-pilavi,tam,0.955,0.3293,0.3557,0.2898,1,1,,,,Pexels
+pacanga-boregi,tam,0.971,0.3236,0.3274,0.3179,6,1,,,,Pexels
+pancar-corbasi,tam,0.992,0.3042,0.3352,0.2578,1,1,,,,Pexels
+pancarli-yogurt-mezesi,tam,0.833,0.2868,0.2937,0.2764,9,1,,,,Pixabay
+parmesanli-ev-grissinisi,tam,0.991,0.3122,0.332,0.2825,1,1,,,,Pexels
+pastirmali-carbonara,tam,0.988,0.3276,0.3196,0.3396,1,2,,,,Pexels
+pastirmali-sahanda-yumurta,tam,0.987,0.2976,0.3372,0.2382,2,1,,,,Pexels
+patates-gnocchi,tam,0.848,0.3229,0.333,0.3076,1,2,,,,Pexels
+patates-kroketi,tam,0.772,0.2868,0.293,0.2776,7,3,,,,Pexels
+patates-salatasi,tam,0.939,0.327,0.3403,0.3069,1,1,,,,Openverse
+patatesli-omlet,tam,0.985,0.3216,0.3208,0.3228,1,1,,,,Pexels
+patatesli-tepsi-boregi,tam,0.992,0.3348,0.3474,0.3159,2,1,,,,Pexels
+patatesli-yumurtali-oturtma,komsu,,,,,,,patlican-musakka,0.7305,,Wikimedia Commons
+patlican-musakka,tam,0.987,0.3249,0.343,0.2976,2,1,,,,Wikimedia Commons
+patlican-silkme,komsu,,,,,,,cin-usulu-sarimsakli-patlican,0.8423,,Pexels
+patlicanli-osmanli-pilavi,tam,0.997,0.3117,0.3337,0.2786,2,1,,,,Pexels
+patlicanli-soslu-makarna,benzer,0.906,0.2942,0.3101,0.2705,3,2,,,,Pixabay
+pazi-sarmasi,komsu,,,,,,,karalahana-sarmasi,0.8794,,Wikimedia Commons
+pazili-ege-boregi,tam,0.819,0.3143,0.3127,0.3167,7,2,,,,Pexels
+pazili-misir-yemegi,komsu,,,,,,,karalahana-diblesi,0.7173,,Pexels
+penne-arrabbiata,tam,0.96,0.3083,0.2959,0.3269,1,2,,,,Wikimedia Commons
+perde-pilavi,komsu,,,,,,,hamsili-pilav,0.8057,,Pexels
+peynirli-kurabiye,tam,0.766,0.284,0.291,0.2734,14,1,,,,Wikipedia (tr)
+peynirli-omlet-rulosu,tam,0.947,0.3307,0.3381,0.3196,4,3,,,,Pexels
+peynirli-pogaca,tam,0.998,0.2961,0.3066,0.2803,4,1,,,,Wikimedia Commons
+peynirli-sahanda-yumurta,tam,0.987,0.2896,0.2952,0.2812,20,1,,,,Wikimedia Commons
+peynirli-sigara-boregi,tam,0.963,0.3274,0.3499,0.2937,3,1,,,,Pexels
+piruhi,tam,0.864,0.3049,0.3018,0.3096,8,2,,,,Wikimedia Commons
+pisi,tam,0.917,0.3186,0.3494,0.2725,2,1,,,,Pexels
+piyaz,tam,0.811,0.3086,0.3372,0.2659,1,2,,,,Pexels
+portakalli-islak-kek,tam,0.982,0.3482,0.3804,0.3,1,1,,,,Pexels
+portakalli-kis-serbeti,tam,0.99,0.2904,0.3389,0.2178,1,2,,,,Pexels
+profiterol,tam,0.958,0.3488,0.3723,0.3135,1,2,,,,Pexels
+puf-boregi,benzer,0.945,0.3303,0.3279,0.334,4,1,,,,Pexels
+revani,tam,0.978,0.2852,0.3113,0.246,22,1,,,,Wikimedia Commons
+roka-pestolu-spagetti,tam,0.969,0.2741,0.2542,0.304,18,2,,,,Wikimedia Commons
+rokali-parmesan-salatasi,tam,0.978,0.3007,0.313,0.2822,2,1,,,,Pixabay
+rus-salatasi,tam,0.813,0.2876,0.3201,0.239,1,1,,,,Wikimedia Commons
+sac-kavurma,tam,0.981,0.3362,0.363,0.2959,1,1,,,,Pexels
+sade-bulgur-pilavi,tam,0.907,0.3122,0.3083,0.3179,7,1,,,,Pexels
+sade-muhallebi,tam,0.996,0.2986,0.3293,0.2524,4,2,,,,Pexels
+sade-pirinc-pilavi,tam,0.969,0.3443,0.374,0.2998,1,2,,,,Wikipedia (tr)
+safranli-irmik-tatlisi,tam,0.967,0.321,0.3506,0.2766,1,2,,,,Pexels
+sakizli-muhallebi,tam,0.926,0.2781,0.2988,0.2469,8,1,,,,Wikimedia Commons
+saksuka,tam,0.785,0.3252,0.3625,0.2693,2,3,,,,Pexels
+salcali-nohut,tam,0.94,0.2756,0.2993,0.2401,4,2,,,,Pexels
+salep,tam,0.874,0.3298,0.312,0.3564,1,2,,,,Wikimedia Commons
+salepli-ev-dondurmasi,tam,0.932,0.3089,0.3289,0.2791,9,2,,,,Pexels
+sam-tatlisi,tam,0.973,0.3044,0.3386,0.2532,5,1,,,,Pexels
+san-sebastian-cheesecake,tam,0.994,0.3405,0.3423,0.3379,1,2,,,,Pexels
+saray-lokmasi,tam,0.897,0.3341,0.3667,0.2852,2,2,,,,Pexels
+sarimsakli-brokoli-sote,komsu,,,,,,,fistikli-kus-yuvasi,0.6201,,Pexels
+sarimsakli-sehriyeli-pilav-bowl,tam,0.965,0.2807,0.2954,0.2585,14,2,,,,Pexels
+sarimsakli-tirit-corbasi,tam,0.998,0.3007,0.314,0.2808,9,1,,,,Wikimedia Commons
+sebze-corbasi,tam,0.986,0.2936,0.3008,0.2827,13,1,,,,Wikipedia (tr)
+sebzeli-bulgur-pilavi,tam,0.938,0.3451,0.3621,0.3196,1,1,,,,Pexels
+sebzeli-firin-makarna,tam,0.974,0.2786,0.2952,0.2537,5,3,,,,Pexels
+sebzeli-frittata,tam,0.986,0.3361,0.3416,0.3279,1,2,,,,Pexels
+sebzeli-kebap-dizmesi,tam,0.708,0.3122,0.3132,0.3105,1,1,,,,Pexels
+sebzeli-levrek-bugulama,tam,0.945,0.2696,0.2722,0.2656,4,2,,,,Openverse
+sebzeli-saray-guveci,tam,0.974,0.3156,0.3425,0.2751,6,2,,,,Pexels
+sebzeli-tavuk-guvec,tam,0.99,0.3277,0.3599,0.2795,1,1,,,,Pexels
+sebzeli-wok-noodle,tam,0.963,0.3015,0.3035,0.2986,2,1,,,,Pexels
+sebzeli-yumurtali-pirinc-kasesi,tam,0.988,0.3064,0.3359,0.2622,1,3,,,,Pexels
+sehriyeli-domates-corbasi,tam,0.997,0.2938,0.3164,0.2598,8,1,,,,Pexels
+sehriyeli-pirinc-pilavi,tam,0.983,0.2817,0.2893,0.2703,7,1,,,,Wikimedia Commons
+sehriyeli-tavuk-corbasi,tam,0.995,0.3074,0.3379,0.2617,3,1,,,,Pexels
+sekerpare,tam,0.983,0.2981,0.3237,0.2598,17,2,,,,Pexels
+sicak-humus,tam,0.957,0.2854,0.3079,0.2517,1,2,,,,Pexels
+sicak-nane-limon,tam,0.95,0.3217,0.355,0.2717,1,1,,,,Pexels
+sivas-koftesi,tam,0.975,0.3042,0.304,0.3047,8,2,,,,Pexels
+sloppy-joe-sandvic,tam,0.876,0.3062,0.3232,0.2805,3,1,,,,Pexels
+smash-burger,tam,0.772,0.2893,0.2942,0.282,2,3,,,,Pexels
+sogan-yahnisi,benzer,0.952,0.2893,0.311,0.2566,1,1,,,,Pexels
+soganli-ispanak-yemegi,tam,0.983,0.3155,0.3245,0.302,1,3,,,,Pexels
+soguk-demleme-kahve,tam,0.993,0.2854,0.334,0.2125,4,1,,,,Pexels
+sokak-usulu-nohutlu-tavuk-pilavi,tam,0.884,0.2875,0.3066,0.2588,10,1,,,,Pexels
+spagetti-bolonez,tam,0.978,0.3007,0.2898,0.3171,3,1,,,,Pixabay
+su-boregi,tam,0.997,0.3506,0.3472,0.3557,3,1,,,,Openverse
+sucuklu-kasarli-firin-tost,tam,0.955,0.3132,0.3157,0.3096,2,1,,,,Pexels
+sucuklu-makarna,tam,0.986,0.3048,0.3291,0.2683,2,2,,,,Pexels
+sucuklu-peynirli-firin-yumurta,tam,0.987,0.3444,0.3713,0.304,1,1,,,,Pexels
+sucuklu-yumurta,tam,0.988,0.3206,0.3669,0.251,1,1,,,,Wikimedia Commons
+sulu-kuru-borulce,benzer,0.974,0.2587,0.2888,0.2136,24,1,,,,Pexels
+sumakli-tepsi-koftesi,tam,0.971,0.3081,0.3164,0.2957,8,1,,,,Pexels
+supangle,benzer,0.876,0.2873,0.3123,0.2499,3,1,,,,Pexels
+susamli-cubuk-kraker,tam,0.964,0.2919,0.3132,0.26,16,1,,,,Pexels
+sutlu-nuriye,tam,0.941,0.291,0.321,0.246,11,1,,,,Pexels
+sutlu-turk-kahvesi,tam,0.969,0.3196,0.3406,0.2881,1,1,,,,Pexels
+tahinli-cevizli-rulo-corek,tam,0.986,0.3094,0.3513,0.2465,1,1,,,,Pexels
+tahinli-piyaz,tam,0.948,0.289,0.2939,0.2815,19,1,,,,Pexels
+tahinli-susamli-halka-kurabiye,tam,0.861,0.3242,0.3635,0.2651,2,2,,,,Pexels
+tarcin-sekerli-citir-cubuklar,tam,0.921,0.313,0.3518,0.2549,3,1,,,,Pexels
+tarcinli-fransiz-tostu,tam,0.99,0.2827,0.3145,0.235,2,1,,,,Pexels
+tarcinli-kis-cayi,tam,0.89,0.323,0.3623,0.2642,1,1,,,,Pexels
+tarcinli-rulo-corek,tam,0.985,0.3048,0.3511,0.2355,2,1,,,,Pexels
+tarhana-corbasi,tam,0.999,0.2937,0.3071,0.2734,15,1,,,,Wikimedia Commons
+tas-kebabi,tam,0.989,0.2988,0.3,0.2969,14,2,,,,Wikimedia Commons
+tatli-eksi-tavuk,tam,0.95,0.2806,0.3013,0.2495,4,2,,,,Openverse
+tavada-bruksel-waffle,tam,0.993,0.3304,0.3362,0.3218,1,3,,,,Pexels
+tavada-teriyaki-somon,tam,0.966,0.2804,0.3132,0.2311,1,1,,,,Wikimedia Commons
+tavuk-sis-durum,tam,0.819,0.2781,0.3198,0.2155,6,1,,,,Pexels
+tavuk-sote,tam,0.811,0.2654,0.2656,0.2651,17,1,,,,Pexels
+tavukgogsu,komsu,,,,,,,muhallebili-kadayif,0.8579,,Pexels
+tavuklu-burrito,tam,0.992,0.3209,0.3279,0.3105,1,2,,,,Openverse
+tavuklu-eriste-corbasi,tam,0.998,0.3074,0.3228,0.2844,5,1,,,,Openverse
+tavuklu-fettuccine-alfredo,tam,0.98,0.3218,0.3364,0.2998,1,1,,,,Pixabay
+tavuklu-kori-soslu-noodle,tam,0.985,0.3395,0.3516,0.3213,1,1,,,,Pexels
+tavuklu-safranli-pilav,tam,0.985,0.3292,0.3591,0.2842,1,1,,,,Pexels
+tavuklu-sebzeli-fried-rice,tam,0.936,0.3216,0.3066,0.344,1,2,,,,Wikimedia Commons
+tavuklu-sebzeli-sote,tam,0.925,0.2717,0.2893,0.2454,4,3,,,,Pexels
+tavuklu-sezar-salata,tam,0.97,0.3413,0.395,0.2607,1,1,,,,Pexels
+taze-fasulye-diblesi,tam,0.989,0.311,0.3225,0.2937,3,3,,,,Pexels
+taze-misir-haslama,tam,0.716,0.3224,0.365,0.2585,1,1,,,,Pexels
+tek-kasede-yulafli-muzlu-kek,tam,0.963,0.3094,0.3191,0.2949,5,1,,,,Pexels
+tek-tavada-sebzeli-brunch-tavasi,tam,0.998,0.293,0.3367,0.2274,1,1,,,,Pexels
+tek-tencere-domatesli-spagetti,tam,0.968,0.3235,0.3315,0.3115,1,3,,,,Pexels
+tepsi-koftesi,tam,0.904,0.2923,0.3035,0.2756,5,1,,,,Pexels
+terbiyeli-balkabagi-corbasi,tam,0.992,0.3064,0.3499,0.2412,1,1,,,,Pexels
+terbiyeli-ispanak-corbasi,tam,0.975,0.296,0.3184,0.2625,8,1,,,,Pexels
+terbiyeli-sulu-kofte,tam,0.991,0.3402,0.3533,0.3206,1,1,,,,Wikipedia (en)
+terbiyeli-tavuk-suyu-corbasi,tam,0.999,0.3006,0.3252,0.2637,2,1,,,,Openverse
+tereyagli-peynirli-eriste,komsu,,,,,,,misir-unlu-peynirli-corba,0.7754,,Pexels
+tereyagli-tavada-biftek,tam,0.904,0.2756,0.311,0.2224,2,1,,,,Pixabay
+teriyaki-tavuk-sandvic,tam,0.795,0.2987,0.304,0.2908,4,1,,,,Wikimedia Commons
+testi-kebabi,tam,0.941,0.3074,0.3157,0.2949,4,2,,,,Pexels
+ton-balikli-bowl,tam,0.965,0.2842,0.2937,0.27,8,1,,,,Pixabay
+ton-balikli-yumurtali-fit-kase,tam,0.931,0.2753,0.3059,0.2295,3,1,,,,Wikimedia Commons
+trabzon-kuru-fasulyesi,tam,0.964,0.2968,0.3149,0.2695,7,3,,,,Pexels
+trilece,tam,0.991,0.3097,0.3396,0.2649,7,1,,,,Wikimedia Commons
+tulumba-tatlisi,tam,0.944,0.2833,0.302,0.2554,7,3,,,,Pexels
+tutmac-corbasi,tam,0.999,0.3246,0.3386,0.3035,3,1,,,,Wikimedia Commons
+tuzlu-corek-otlu-cay-kurabiyesi,benzer,0.893,0.285,0.332,0.2145,5,1,,,,Pexels
+uc-peynirli-tost,tam,0.959,0.3025,0.3088,0.293,1,1,,,,Openverse
+un-helvasi,tam,0.985,0.2705,0.2888,0.243,12,1,,,,Wikimedia Commons
+un-kurabiyesi,tam,0.914,0.2978,0.324,0.2585,1,3,,,,Wikimedia Commons
+urfa-tepsi-kebabi,tam,0.942,0.3151,0.3181,0.3105,11,1,,,,Pexels
+vezir-parmagi,tam,0.836,0.2931,0.3059,0.2739,6,3,,,,Pexels
+visne-serbeti,komsu,,,,,,,cilekli-limonata,0.75,,Pexels
+visneli-yaprak-sarma,benzer,0.938,0.3333,0.303,0.3787,10,2,,,,Pixabay
+yag-mantisi,tam,0.942,0.3373,0.356,0.3093,2,1,,,,Pexels
+yalanci-dolma,benzer,0.78,0.3606,0.3643,0.3552,1,2,,,,Pexels
+yalanci-sogus-durum,tam,0.907,0.3201,0.3391,0.2915,6,3,,,,Pexels
+yayla-corbasi,tam,0.996,0.2955,0.2864,0.3091,15,1,,,,Wikimedia Commons
+yer-fistigi-ezmeli-pad-thai,tam,0.92,0.3376,0.3555,0.3108,1,1,,,,Pexels
+yesil-mercimek-yemegi,tam,0.981,0.3029,0.3267,0.2673,3,3,,,,Pexels
+yesil-mercimekli-salata,tam,0.927,0.3105,0.3062,0.3171,2,1,,,,Pexels
+yogurtlu-eriste-corbasi,tam,0.996,0.3154,0.3342,0.2871,1,1,,,,Pexels
+yogurtlu-kabak-mezesi,tam,0.724,0.2876,0.3149,0.2467,3,1,,,,Pixabay
+yogurtlu-kiymali-makarna,tam,0.976,0.2665,0.2798,0.2466,4,1,,,,Pexels
+yogurtlu-kofte-kasesi,tam,0.782,0.2882,0.2839,0.2947,6,1,,,,Pexels
+yogurtlu-makarna-salatasi,tam,0.914,0.3102,0.3315,0.2781,2,3,,,,Pixabay
+yogurtlu-semizotu-mezesi,benzer,0.951,0.302,0.3064,0.2954,2,1,,,,Pexels
+yulafli-fistik-ezmeli-cookie,tam,0.881,0.2963,0.3064,0.2812,1,3,,,,Wikimedia Commons
+yumurta-salatali-sandvic,tam,0.939,0.2956,0.3286,0.2461,1,3,,,,Pexels
+yumurtali-ot-kavurmasi,benzer,0.939,0.2771,0.2769,0.2773,44,1,,,,Pexels
+yumusak-damla-cikolatali-kurabiye,tam,0.871,0.2907,0.3403,0.2163,3,1,,,,Pexels
+yuvalama,tam,0.943,0.3044,0.3083,0.2986,8,2,,,,Pexels
+zencefilli-balli-cay,tam,0.996,0.2684,0.3135,0.2008,1,1,,,,Pexels
+zerde,tam,0.902,0.2691,0.2971,0.2272,3,1,,,,Pexels
+zeytinli-ege-keki,tam,0.996,0.2904,0.2961,0.2817,20,1,,,,Pexels
+zeytinli-kekikli-focaccia,tam,0.974,0.373,0.3689,0.3792,1,1,,,,Pexels
+zeytinyagli-bakla,komsu,,,,,,,fava,0.7832,,Openverse
+zeytinyagli-barbunya,tam,0.835,0.3356,0.334,0.3381,3,3,,,,Wikimedia Commons
+zeytinyagli-biber-dolmasi,tam,0.849,0.3369,0.3115,0.375,4,1,,,,Pexels
+zeytinyagli-enginar,tam,0.99,0.2854,0.2759,0.2996,27,1,,,,Wikimedia Commons
+zeytinyagli-kabak-dolmasi,tam,0.759,0.3266,0.324,0.3306,2,1,,,,Pexels
+zeytinyagli-kereviz,benzer,0.793,0.3149,0.3523,0.2588,2,1,,,,Pexels
+zeytinyagli-lahana-sarmasi,komsu,,,,,,,kiymali-lahana-sarma,0.9116,,Wikimedia Commons
+zeytinyagli-pazi-sarmasi,komsu,,,,,,,karalahana-sarmasi,0.8071,,Wikimedia Commons
+zeytinyagli-pirasa,tam,0.914,0.29,0.313,0.2556,7,1,,,,Wikimedia Commons
+zeytinyagli-sebzeli-turlu,tam,0.987,0.3223,0.3528,0.2766,2,2,,,,Wikimedia Commons
+zeytinyagli-semizotu,komsu,,,,,,,kiymali-bezelye,0.7695,,Pexels
+zeytinyagli-taze-fasulye,tam,0.863,0.3121,0.3289,0.2869,4,1,,,,Wikimedia Commons
+zeytinyagli-yaprak-sarma,benzer,0.836,0.3372,0.344,0.3269,3,1,,,,Pexels
+zurna-kofte-durum,tam,0.886,0.2796,0.3015,0.2467,8,1,,,,Pexels

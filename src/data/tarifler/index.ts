@@ -42,6 +42,7 @@ import { YORESEL_ANADOLU } from '@/data/tarifler/yoresel-anadolu';
 import { YORESEL_EGE } from '@/data/tarifler/yoresel-ege';
 import { YORESEL_GUNEYDOGU } from '@/data/tarifler/yoresel-guneydogu';
 import { YORESEL_KARADENIZ } from '@/data/tarifler/yoresel-karadeniz';
+import { KLASIK_TAMAMLAYICI } from '@/data/tarifler/klasik-tamamlayici';
 
 /** v1.0 klasik Türk mutfağı paketi (50 tarif). */
 export const KLASIK_TARIFLER: Tarif[] = [
@@ -110,6 +111,9 @@ export const V12_EK_TARIFLER: Tarif[] = [
   ...ICECEK_VEJETARYEN,
 ];
 
+/** v1.3 klasik tamamlayıcı paket: eksik klasikler, pilav-bakliyat derinliği, artan koleksiyonu (25 tarif). */
+export const V13_EK_TARIFLER: Tarif[] = [...KLASIK_TAMAMLAYICI];
+
 export const TARIFLER: Tarif[] = [
   ...KLASIK_TARIFLER,
   ...YENI_NESIL_TARIFLER,
@@ -119,6 +123,7 @@ export const TARIFLER: Tarif[] = [
   ...YORESEL_TARIFLER,
   ...DUNYA_TARIFLER,
   ...V12_EK_TARIFLER,
+  ...V13_EK_TARIFLER,
 ];
 
 const INDEX = new Map(TARIFLER.map((t) => [t.id, t]));
@@ -147,6 +152,7 @@ export const KATEGORILER: Array<{ key: Kategori; ad: string; emoji: string }> = 
   { key: 'zeytinyagli', ad: 'Zeytinyağlılar', emoji: '🫒' },
   { key: 'kahvaltilik', ad: 'Kahvaltılıklar', emoji: '🍳' },
   { key: 'salata', ad: 'Salata & Meze', emoji: '🥗' },
+  { key: 'icecek', ad: 'İçecekler', emoji: '☕' },
 ];
 
 export function kategoriAdi(k: Kategori): string {

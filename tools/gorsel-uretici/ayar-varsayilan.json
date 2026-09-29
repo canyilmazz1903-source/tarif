@@ -1,5 +1,10 @@
 {
   "denoise": 0.55,
   "vinyet": true,
-  "not": "Kullanıcı onayı 18.08.2026: pilot QC karşılaştırmasında d0.55+vinyet en tutarlı ve içerikle en örtüşen sonucu verdi."
+  "stil": "guas",
+  "adim": 20,
+  "tarif_boyut": [576, 384],
+  "kare_boyut": 448,
+  "katman_denoise": { "tam": 0.58, "benzer": 0.66, "komsu": 0.68, "komsu_uzak": 0.8 },
+  "not": "Kullanıcı onayı 18.08.2026: d0.55+vinyet. v1.3 (29.09.2026): mobil görünüme göre 576x384 (3:2) + 20 adım; denoise referans güven katmanına göre (komşu referans benzer yemek, 0.78 pilotta prompt'u ezip kompozisyonu kaybetti). stil 'cizgi' pilotu onaylanınca buraya yazılır."
 }

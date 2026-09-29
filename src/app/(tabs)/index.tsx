@@ -1,6 +1,6 @@
 import { useRouter } from 'expo-router';
-import { useMemo, useState } from 'react';
-import { FlatList, Pressable, ScrollView, View } from 'react-native';
+import { type ReactNode, useMemo, useState } from 'react';
+import { FlatList, Image, Pressable, ScrollView, View } from 'react-native';
 
 import { BolumBasligi } from '@/components/BolumBasligi';
 import { MiniKapak, MiniTarifKarti, TarifKarti } from '@/components/TarifKarti';
@@ -8,13 +8,16 @@ import { Cip } from '@/components/ui/Cip';
 import { Yazi } from '@/components/ui/Yazi';
 import { Ekran } from '@/components/ui/Ekran';
 import { Bosluk, Yaricap } from '@/constants/theme';
-import { DUNYA_TARIFLER, KATEGORILER, TARIFLER, YORESEL_TARIFLER } from '@/data/tarifler';
+import { KATEGORI_GORSELLERI } from '@/data/gorseller';
+import { DUNYA_TARIFLER, KATEGORILER, TARIFLER, YORESEL_TARIFLER, tarifBul } from '@/data/tarifler';
 import { useTarifler } from '@/hooks/use-tarifler';
 import { useTema } from '@/hooks/use-tema';
 import { gunlukOneriler, mevsimindekiler } from '@/lib/oneri';
 import { useAyarlar } from '@/stores/ayarlar';
+import { useSonBakilanlar } from '@/stores/son-bakilanlar';
 import type { Kategori, Tarif } from '@/types/tarif';
 
+// prettier-ignore
 const AY_ADLARI = [
   'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran',
   'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık',
@@ -79,13 +82,22 @@ function cesitlilikliDiz(tarifler: Tarif[], gunTohumu: number): Tarif[] {
   return sonuc;
 }
 
-function Ray({ baslik, tarifler }: { baslik: string; tarifler: Tarif[] }) {
+function Ray({ baslik, tarifler, sag }: { baslik: string; tarifler: Tarif[]; sag?: ReactNode }) {
   if (tarifler.length === 0) return null;
   return (
     <View style={{ gap: Bosluk.s }}>
-      <Yazi varyant="altBaslik" style={{ paddingHorizontal: Bosluk.l }}>
-        {baslik}
-      </Yazi>
+      <View
+        style={{
+          flexDirection: 'row',
+          alignItems: 'center',
+          paddingHorizontal: Bosluk.l,
+        }}
+      >
+        <Yazi varyant="altBaslik" style={{ flex: 1 }}>
+          {baslik}
+        </Yazi>
+        {sag}
+      </View>
       <ScrollView
         horizontal
         showsHorizontalScrollIndicator={false}
@@ -99,18 +111,94 @@ function Ray({ baslik, tarifler }: { baslik: string; tarifler: Tarif[] }) {
   );
 }
 
+const KISA_AD: Record<Kategori, string> = {
+  corba: 'Çorba',
+  'ana-yemek': 'Ana Yemek',
+  'pilav-bakliyat': 'Pilav',
+  'hamur-isi': 'Hamur İşi',
+  tatli: 'Tatlı',
+  zeytinyagli: 'Zeytinyağlı',
+  kahvaltilik: 'Kahvaltı',
+  salata: 'Salata',
+  icecek: 'İçecek',
+};
+
+/** Görselli kategori kısayolları — Keşfet'in en üstünde tek dokunuşla göz atma. */
+function KategoriRayi() {
+  const { palet } = useTema();
+  const router = useRouter();
+  return (
+    <ScrollView
+      horizontal
+      showsHorizontalScrollIndicator={false}
+      contentContainerStyle={{ paddingHorizontal: Bosluk.l, gap: Bosluk.m }}
+    >
+      {KATEGORILER.map((k) => (
+        <Pressable
+          key={k.key}
+          accessibilityRole="button"
+          accessibilityLabel={k.ad}
+          onPress={() =>
+            router.push({
+              pathname: '/kategori/[slug]',
+              params: { slug: k.key },
+            })
+          }
+          style={({ pressed }) => ({
+            width: 68,
+            alignItems: 'center',
+            gap: Bosluk.xs,
+            opacity: pressed ? 0.8 : 1,
+          })}
+        >
+          <View
+            style={{
+              width: 64,
+              height: 64,
+              borderRadius: 32,
+              overflow: 'hidden',
+              backgroundColor: palet.kartIkincil,
+              borderWidth: 2,
+              borderColor: palet.birincilYumusak,
+              alignItems: 'center',
+              justifyContent: 'center',
+            }}
+          >
+            {KATEGORI_GORSELLERI[k.key] != null ? (
+              <Image
+                source={KATEGORI_GORSELLERI[k.key]}
+                resizeMode="cover"
+                style={{ width: '100%', height: '100%' }}
+                accessibilityIgnoresInvertColors
+              />
+            ) : (
+              <Yazi style={{ fontSize: 28, lineHeight: 34 }}>{k.emoji}</Yazi>
+            )}
+          </View>
+          <Yazi varyant="kucuk" numberOfLines={1} style={{ fontFamily: 'Inter_500Medium' }}>
+            {KISA_AD[k.key]}
+          </Yazi>
+        </Pressable>
+      ))}
+    </ScrollView>
+  );
+}
+
 export default function Kesfet() {
   const { palet } = useTema();
   const router = useRouter();
   const tercihler = useAyarlar((s) => s.beslenmeTercihleri);
   const [kategori, setKategori] = useState<Kategori | null>(null);
   const tarifler = useTarifler();
+  const sonIdler = useSonBakilanlar((s) => s.idler);
+  const sonTemizle = useSonBakilanlar((s) => s.temizle);
+  const sonBakilanlar = useMemo(
+    () => sonIdler.map((id) => tarifBul(id)).filter((t): t is Tarif => t != null),
+    [sonIdler],
+  );
 
   const simdi = useMemo(() => new Date(), []);
-  const oneriler = useMemo(
-    () => gunlukOneriler(tarifler, simdi, tercihler),
-    [tarifler, simdi, tercihler],
-  );
+  const oneriler = useMemo(() => gunlukOneriler(tarifler, simdi, tercihler), [tarifler, simdi, tercihler]);
   const mevsim = useMemo(() => mevsimindekiler(tarifler, simdi), [tarifler, simdi]);
   // Akış sıralaması: uygulamada kalma süresini artıracak "ilgi puanı" +
   // kategori çeşitliliği (art arda en fazla 2 aynı kategori) — bkz. ilgiPuani/cesitlilikliDiz.
@@ -154,13 +242,38 @@ export default function Kesfet() {
           </View>
         )}
         ListHeaderComponent={
-          <View style={{ gap: Bosluk.xl, paddingTop: Bosluk.l, paddingBottom: Bosluk.s }}>
+          <View
+            style={{
+              gap: Bosluk.xl,
+              paddingTop: Bosluk.l,
+              paddingBottom: Bosluk.s,
+            }}
+          >
             <View style={{ paddingHorizontal: Bosluk.l, gap: Bosluk.xs }}>
               <Yazi varyant="kucuk" renk="metinIkincil">
                 {selam}
               </Yazi>
               <Yazi varyant="devBaslik">Bugün ne pişirsem?</Yazi>
             </View>
+
+            <KategoriRayi />
+
+            <Ray
+              baslik="🕘 Son Baktıkların"
+              tarifler={sonBakilanlar}
+              sag={
+                <Pressable
+                  accessibilityRole="button"
+                  accessibilityLabel="Son baktıklarını temizle"
+                  onPress={sonTemizle}
+                  hitSlop={10}
+                >
+                  <Yazi varyant="kucuk" renk="metinIkincil">
+                    Temizle
+                  </Yazi>
+                </Pressable>
+              }
+            />
 
             {/* Saat + mevsim + tercihe göre 3 öneri */}
             <View style={{ paddingHorizontal: Bosluk.l }}>
@@ -180,7 +293,12 @@ export default function Kesfet() {
                     key={t.id}
                     accessibilityRole="button"
                     accessibilityLabel={t.baslik}
-                    onPress={() => router.push({ pathname: '/tarif/[id]', params: { id: t.id } })}
+                    onPress={() =>
+                      router.push({
+                        pathname: '/tarif/[id]',
+                        params: { id: t.id },
+                      })
+                    }
                     style={({ pressed }) => ({
                       flexDirection: 'row',
                       alignItems: 'center',
@@ -228,27 +346,21 @@ export default function Kesfet() {
             <Ray baslik="🍲 Tek Tencere" tarifler={kol('tek-tencere')} />
             <Ray baslik={`🌿 ${AY_ADLARI[simdi.getMonth()]} Mevsiminde`} tarifler={mevsim} />
             <Ray baslik="♻️ Artanı Değerlendir" tarifler={kol('artan')} />
-            <Ray
-              baslik="🏛 Osmanlı Saray Mutfağı"
-              tarifler={[...kol('osmanli-saray'), ...kol('osmanli')]}
-            />
+            <Ray baslik="🏛 Osmanlı Saray Mutfağı" tarifler={[...kol('osmanli-saray'), ...kol('osmanli')]} />
             <Ray baslik="☕ Demlik & Fincan" tarifler={kol('demlik-fincan')} />
-            <Ray
-              baslik="✓ Editör Onaylı"
-              tarifler={tarifler.filter((t) => t.editorOnayli).slice(0, 10)}
-            />
+            <Ray baslik="✓ Editör Onaylı" tarifler={tarifler.filter((t) => t.editorOnayli).slice(0, 10)} />
 
             <View style={{ gap: Bosluk.s }}>
               <View style={{ paddingHorizontal: Bosluk.l }}>
-                <BolumBasligi
-                  baslik="Tüm Tarifler"
-                  aciklama={`${TARIFLER.length} denenmiş, ölçülü tarif`}
-                />
+                <BolumBasligi baslik="Tüm Tarifler" aciklama={`${TARIFLER.length} denenmiş, ölçülü tarif`} />
               </View>
               <ScrollView
                 horizontal
                 showsHorizontalScrollIndicator={false}
-                contentContainerStyle={{ paddingHorizontal: Bosluk.l, gap: Bosluk.s }}
+                contentContainerStyle={{
+                  paddingHorizontal: Bosluk.l,
+                  gap: Bosluk.s,
+                }}
               >
                 <Cip baslik="Hepsi" secili={kategori === null} onPress={() => setKategori(null)} />
                 {KATEGORILER.map((k) => (

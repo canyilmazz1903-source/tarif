@@ -1,0 +1,4599 @@
+{
+"et-sote": {
+"katman": "tam",
+"p_yemek": 0.953,
+"benzerlik": 0.2712,
+"sira": 15,
+"tanim": 0.2737,
+"ad": 0.2676,
+"kategori_sira": 1
+},
+"terbiyeli-sulu-kofte": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.3402,
+"sira": 1,
+"tanim": 0.3533,
+"ad": 0.3206,
+"kategori_sira": 1
+},
+"firinda-kofte-patates": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3126,
+"sira": 14,
+"tanim": 0.3047,
+"ad": 0.3245,
+"kategori_sira": 1
+},
+"sade-pirinc-pilavi": {
+"katman": "tam",
+"p_yemek": 0.969,
+"benzerlik": 0.3443,
+"sira": 1,
+"tanim": 0.374,
+"ad": 0.2998,
+"kategori_sira": 2
+},
+"dugun-corbasi": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.2958,
+"sira": 25,
+"tanim": 0.3062,
+"ad": 0.2803,
+"kategori_sira": 1
+},
+"mahluta-corbasi": {
+"katman": "tam",
+"p_yemek": 0.896,
+"benzerlik": 0.2917,
+"sira": 8,
+"tanim": 0.3022,
+"ad": 0.2759,
+"kategori_sira": 1
+},
+"kremali-mantar-corbasi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.3128,
+"sira": 1,
+"tanim": 0.3682,
+"ad": 0.2299,
+"kategori_sira": 1
+},
+"sebze-corbasi": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.2936,
+"sira": 13,
+"tanim": 0.3008,
+"ad": 0.2827,
+"kategori_sira": 1
+},
+"manti": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.2958,
+"sira": 17,
+"tanim": 0.2629,
+"ad": 0.345,
+"kategori_sira": 2
+},
+"adana-kofte": {
+"katman": "tam",
+"p_yemek": 0.711,
+"benzerlik": 0.3285,
+"sira": 1,
+"tanim": 0.3369,
+"ad": 0.3159,
+"kategori_sira": 1
+},
+"tavuk-sote": {
+"katman": "tam",
+"p_yemek": 0.811,
+"benzerlik": 0.2654,
+"sira": 17,
+"tanim": 0.2656,
+"ad": 0.2651,
+"kategori_sira": 1
+},
+"ev-ayrani": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.2791,
+"sira": 3,
+"tanim": 0.2971,
+"ad": 0.252,
+"kategori_sira": 1
+},
+"tas-kebabi": {
+"katman": "tam",
+"p_yemek": 0.989,
+"benzerlik": 0.2988,
+"sira": 14,
+"tanim": 0.3,
+"ad": 0.2969,
+"kategori_sira": 2
+},
+"orman-kebabi": {
+"katman": "tam",
+"p_yemek": 0.876,
+"benzerlik": 0.2896,
+"sira": 22,
+"tanim": 0.3301,
+"ad": 0.2289,
+"kategori_sira": 3
+},
+"ali-nazik": {
+"katman": "tam",
+"p_yemek": 0.979,
+"benzerlik": 0.3234,
+"sira": 1,
+"tanim": 0.3333,
+"ad": 0.3086,
+"kategori_sira": 2
+},
+"kadinbudu-kofte": {
+"katman": "tam",
+"p_yemek": 0.914,
+"benzerlik": 0.2935,
+"sira": 36,
+"tanim": 0.2612,
+"ad": 0.3418,
+"kategori_sira": 1
+},
+"kislik-sebzeli-guvec": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.2699,
+"sira": 8,
+"tanim": 0.2803,
+"ad": 0.2544,
+"kategori_sira": 1
+},
+"kagit-kebabi": {
+"katman": "tam",
+"p_yemek": 0.98,
+"benzerlik": 0.3044,
+"sira": 8,
+"tanim": 0.2971,
+"ad": 0.3154,
+"kategori_sira": 1
+},
+"patlican-musakka": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.3249,
+"sira": 2,
+"tanim": 0.343,
+"ad": 0.2976,
+"kategori_sira": 1
+},
+"kiymali-bezelye": {
+"katman": "tam",
+"p_yemek": 0.925,
+"benzerlik": 0.3237,
+"sira": 4,
+"tanim": 0.335,
+"ad": 0.3069,
+"kategori_sira": 1
+},
+"kiymali-ispanak": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3222,
+"sira": 2,
+"tanim": 0.3323,
+"ad": 0.3071,
+"kategori_sira": 3
+},
+"arnavut-cigeri": {
+"katman": "tam",
+"p_yemek": 0.953,
+"benzerlik": 0.2894,
+"sira": 19,
+"tanim": 0.2812,
+"ad": 0.3015,
+"kategori_sira": 1
+},
+"sebzeli-tavuk-guvec": {
+"katman": "tam",
+"p_yemek": 0.99,
+"benzerlik": 0.3277,
+"sira": 1,
+"tanim": 0.3599,
+"ad": 0.2795,
+"kategori_sira": 1
+},
+"tavuklu-sebzeli-sote": {
+"katman": "tam",
+"p_yemek": 0.925,
+"benzerlik": 0.2717,
+"sira": 4,
+"tanim": 0.2893,
+"ad": 0.2454,
+"kategori_sira": 3
+},
+"karniyarik": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.3028,
+"sira": 7,
+"tanim": 0.324,
+"ad": 0.271,
+"kategori_sira": 2
+},
+"kuru-fasulye": {
+"katman": "tam",
+"p_yemek": 0.989,
+"benzerlik": 0.3153,
+"sira": 3,
+"tanim": 0.3379,
+"ad": 0.2815,
+"kategori_sira": 2
+},
+"izmir-kofte": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3464,
+"sira": 1,
+"tanim": 0.3748,
+"ad": 0.304,
+"kategori_sira": 1
+},
+"hunkar-begendi": {
+"katman": "tam",
+"p_yemek": 0.994,
+"benzerlik": 0.2849,
+"sira": 32,
+"tanim": 0.2639,
+"ad": 0.3164,
+"kategori_sira": 1
+},
+"etli-nohut": {
+"katman": "tam",
+"p_yemek": 0.99,
+"benzerlik": 0.328,
+"sira": 2,
+"tanim": 0.3406,
+"ad": 0.3091,
+"kategori_sira": 2
+},
+"firinda-tavuk-but-patatesli": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.3206,
+"sira": 1,
+"tanim": 0.3508,
+"ad": 0.2751,
+"kategori_sira": 1
+},
+"hamsi-tava": {
+"katman": "tam",
+"p_yemek": 0.966,
+"benzerlik": 0.302,
+"sira": 1,
+"tanim": 0.3176,
+"ad": 0.2786,
+"kategori_sira": 1
+},
+"hasanpasa-koftesi": {
+"katman": "tam",
+"p_yemek": 0.981,
+"benzerlik": 0.2792,
+"sira": 34,
+"tanim": 0.2737,
+"ad": 0.2874,
+"kategori_sira": 2
+},
+"ekmek-koftesi": {
+"katman": "tam",
+"p_yemek": 0.955,
+"benzerlik": 0.3055,
+"sira": 14,
+"tanim": 0.3125,
+"ad": 0.2949,
+"kategori_sira": 1
+},
+"iskembe-corbasi": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.2996,
+"sira": 9,
+"tanim": 0.3049,
+"ad": 0.2915,
+"kategori_sira": 1
+},
+"arabasi-corbasi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.3014,
+"sira": 18,
+"tanim": 0.3044,
+"ad": 0.2969,
+"kategori_sira": 1
+},
+"brokoli-corbasi": {
+"katman": "tam",
+"p_yemek": 0.957,
+"benzerlik": 0.3158,
+"sira": 1,
+"tanim": 0.3425,
+"ad": 0.2756,
+"kategori_sira": 1
+},
+"levrekli-balik-corbasi": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.3139,
+"sira": 1,
+"tanim": 0.3521,
+"ad": 0.2566,
+"kategori_sira": 1
+},
+"terbiyeli-tavuk-suyu-corbasi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.3006,
+"sira": 2,
+"tanim": 0.3252,
+"ad": 0.2637,
+"kategori_sira": 1
+},
+"yogurtlu-eriste-corbasi": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.3154,
+"sira": 1,
+"tanim": 0.3342,
+"ad": 0.2871,
+"kategori_sira": 1
+},
+"kerevizli-kis-corbasi": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.3007,
+"sira": 1,
+"tanim": 0.3318,
+"ad": 0.2542,
+"kategori_sira": 1
+},
+"tutmac-corbasi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.3246,
+"sira": 3,
+"tanim": 0.3386,
+"ad": 0.3035,
+"kategori_sira": 1
+},
+"mercimek-corbasi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.2783,
+"sira": 2,
+"tanim": 0.3108,
+"ad": 0.2295,
+"kategori_sira": 1
+},
+"ezogelin-corbasi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.3129,
+"sira": 7,
+"tanim": 0.3225,
+"ad": 0.2986,
+"kategori_sira": 1
+},
+"yayla-corbasi": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.2955,
+"sira": 15,
+"tanim": 0.2864,
+"ad": 0.3091,
+"kategori_sira": 1
+},
+"tarhana-corbasi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.2937,
+"sira": 15,
+"tanim": 0.3071,
+"ad": 0.2734,
+"kategori_sira": 1
+},
+"domates-corbasi": {
+"katman": "tam",
+"p_yemek": 0.988,
+"benzerlik": 0.2846,
+"sira": 14,
+"tanim": 0.2969,
+"ad": 0.2661,
+"kategori_sira": 1
+},
+"sehriyeli-tavuk-corbasi": {
+"katman": "tam",
+"p_yemek": 0.995,
+"benzerlik": 0.3074,
+"sira": 3,
+"tanim": 0.3379,
+"ad": 0.2617,
+"kategori_sira": 1
+},
+"karnabahar-corbasi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.2979,
+"sira": 1,
+"tanim": 0.3486,
+"ad": 0.2218,
+"kategori_sira": 1
+},
+"sarimsakli-tirit-corbasi": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.3007,
+"sira": 9,
+"tanim": 0.314,
+"ad": 0.2808,
+"kategori_sira": 1
+},
+"klasik-turk-kahvesi": {
+"katman": "tam",
+"p_yemek": 0.954,
+"benzerlik": 0.3295,
+"sira": 1,
+"tanim": 0.3569,
+"ad": 0.2883,
+"kategori_sira": 1
+},
+"damla-sakizli-turk-kahvesi": {
+"katman": "tam",
+"p_yemek": 0.966,
+"benzerlik": 0.333,
+"sira": 3,
+"tanim": 0.3538,
+"ad": 0.3018,
+"kategori_sira": 1
+},
+"sutlu-turk-kahvesi": {
+"katman": "tam",
+"p_yemek": 0.969,
+"benzerlik": 0.3196,
+"sira": 1,
+"tanim": 0.3406,
+"ad": 0.2881,
+"kategori_sira": 1
+},
+"dibek-tarzi-kahve": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.2853,
+"sira": 8,
+"tanim": 0.3196,
+"ad": 0.2338,
+"kategori_sira": 1
+},
+"salep": {
+"katman": "tam",
+"p_yemek": 0.874,
+"benzerlik": 0.3298,
+"sira": 1,
+"tanim": 0.312,
+"ad": 0.3564,
+"kategori_sira": 2
+},
+"tarcinli-kis-cayi": {
+"katman": "tam",
+"p_yemek": 0.89,
+"benzerlik": 0.323,
+"sira": 1,
+"tanim": 0.3623,
+"ad": 0.2642,
+"kategori_sira": 1
+},
+"kusburnu-cayi": {
+"katman": "tam",
+"p_yemek": 0.963,
+"benzerlik": 0.3135,
+"sira": 2,
+"tanim": 0.3127,
+"ad": 0.3147,
+"kategori_sira": 1
+},
+"sicak-nane-limon": {
+"katman": "tam",
+"p_yemek": 0.95,
+"benzerlik": 0.3217,
+"sira": 1,
+"tanim": 0.355,
+"ad": 0.2717,
+"kategori_sira": 1
+},
+"demlikte-cay-demleme": {
+"katman": "tam",
+"p_yemek": 0.978,
+"benzerlik": 0.3285,
+"sira": 1,
+"tanim": 0.3667,
+"ad": 0.2712,
+"kategori_sira": 1
+},
+"buzlu-sutlu-soguk-kahve": {
+"katman": "tam",
+"p_yemek": 0.995,
+"benzerlik": 0.2909,
+"sira": 2,
+"tanim": 0.3413,
+"ad": 0.2153,
+"kategori_sira": 1
+},
+"soguk-demleme-kahve": {
+"katman": "tam",
+"p_yemek": 0.993,
+"benzerlik": 0.2854,
+"sira": 4,
+"tanim": 0.334,
+"ad": 0.2125,
+"kategori_sira": 1
+},
+"ev-limonatasi": {
+"katman": "tam",
+"p_yemek": 0.951,
+"benzerlik": 0.3099,
+"sira": 1,
+"tanim": 0.3267,
+"ad": 0.2847,
+"kategori_sira": 1
+},
+"naneli-limonata": {
+"katman": "tam",
+"p_yemek": 0.989,
+"benzerlik": 0.2903,
+"sira": 1,
+"tanim": 0.3281,
+"ad": 0.2335,
+"kategori_sira": 1
+},
+"cilekli-limonata": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.3238,
+"sira": 1,
+"tanim": 0.3694,
+"ad": 0.2554,
+"kategori_sira": 1
+},
+"portakalli-kis-serbeti": {
+"katman": "tam",
+"p_yemek": 0.99,
+"benzerlik": 0.2904,
+"sira": 1,
+"tanim": 0.3389,
+"ad": 0.2178,
+"kategori_sira": 2
+},
+"su-boregi": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.3506,
+"sira": 3,
+"tanim": 0.3472,
+"ad": 0.3557,
+"kategori_sira": 1
+},
+"kiymali-pide": {
+"katman": "tam",
+"p_yemek": 0.817,
+"benzerlik": 0.3267,
+"sira": 1,
+"tanim": 0.3196,
+"ad": 0.3374,
+"kategori_sira": 2
+},
+"kasarli-pide": {
+"katman": "tam",
+"p_yemek": 0.946,
+"benzerlik": 0.3356,
+"sira": 1,
+"tanim": 0.3494,
+"ad": 0.3149,
+"kategori_sira": 1
+},
+"ev-usulu-lahmacun": {
+"katman": "tam",
+"p_yemek": 0.854,
+"benzerlik": 0.312,
+"sira": 2,
+"tanim": 0.3386,
+"ad": 0.272,
+"kategori_sira": 1
+},
+"ev-ekmegi": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.3028,
+"sira": 1,
+"tanim": 0.3284,
+"ad": 0.2644,
+"kategori_sira": 1
+},
+"evde-simit": {
+"katman": "tam",
+"p_yemek": 0.976,
+"benzerlik": 0.3393,
+"sira": 1,
+"tanim": 0.3315,
+"ad": 0.3508,
+"kategori_sira": 1
+},
+"pacanga-boregi": {
+"katman": "tam",
+"p_yemek": 0.971,
+"benzerlik": 0.3236,
+"sira": 6,
+"tanim": 0.3274,
+"ad": 0.3179,
+"kategori_sira": 1
+},
+"cig-borek": {
+"katman": "tam",
+"p_yemek": 0.965,
+"benzerlik": 0.3167,
+"sira": 5,
+"tanim": 0.3389,
+"ad": 0.2834,
+"kategori_sira": 1
+},
+"ev-usulu-katmer": {
+"katman": "tam",
+"p_yemek": 0.959,
+"benzerlik": 0.2829,
+"sira": 5,
+"tanim": 0.2959,
+"ad": 0.2634,
+"kategori_sira": 1
+},
+"patatesli-tepsi-boregi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3348,
+"sira": 2,
+"tanim": 0.3474,
+"ad": 0.3159,
+"kategori_sira": 1
+},
+"puf-boregi": {
+"katman": "benzer",
+"p_yemek": 0.945,
+"benzerlik": 0.3303,
+"sira": 4,
+"tanim": 0.3279,
+"ad": 0.334,
+"kategori_sira": 1
+},
+"hashasli-corek": {
+"katman": "tam",
+"p_yemek": 0.943,
+"benzerlik": 0.3043,
+"sira": 2,
+"tanim": 0.3235,
+"ad": 0.2756,
+"kategori_sira": 1
+},
+"misir-ekmegi": {
+"katman": "tam",
+"p_yemek": 0.989,
+"benzerlik": 0.3023,
+"sira": 1,
+"tanim": 0.3435,
+"ad": 0.2406,
+"kategori_sira": 2
+},
+"dereotlu-peynirli-muska-boregi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3298,
+"sira": 2,
+"tanim": 0.3445,
+"ad": 0.3079,
+"kategori_sira": 1
+},
+"peynirli-pogaca": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.2961,
+"sira": 4,
+"tanim": 0.3066,
+"ad": 0.2803,
+"kategori_sira": 1
+},
+"acma": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.2703,
+"sira": 15,
+"tanim": 0.28,
+"ad": 0.2556,
+"kategori_sira": 1
+},
+"pisi": {
+"katman": "tam",
+"p_yemek": 0.917,
+"benzerlik": 0.3186,
+"sira": 2,
+"tanim": 0.3494,
+"ad": 0.2725,
+"kategori_sira": 1
+},
+"bazlama": {
+"katman": "tam",
+"p_yemek": 0.96,
+"benzerlik": 0.3068,
+"sira": 1,
+"tanim": 0.3247,
+"ad": 0.28,
+"kategori_sira": 1
+},
+"ispanakli-tepsi-boregi": {
+"katman": "tam",
+"p_yemek": 0.952,
+"benzerlik": 0.3524,
+"sira": 1,
+"tanim": 0.3594,
+"ad": 0.342,
+"kategori_sira": 1
+},
+"kalan-yufkadan-kol-boregi": {
+"katman": "tam",
+"p_yemek": 0.73,
+"benzerlik": 0.3393,
+"sira": 3,
+"tanim": 0.3525,
+"ad": 0.3193,
+"kategori_sira": 1
+},
+"kiymali-gozleme": {
+"katman": "tam",
+"p_yemek": 0.909,
+"benzerlik": 0.3209,
+"sira": 2,
+"tanim": 0.3396,
+"ad": 0.293,
+"kategori_sira": 3
+},
+"peynirli-sigara-boregi": {
+"katman": "tam",
+"p_yemek": 0.963,
+"benzerlik": 0.3274,
+"sira": 3,
+"tanim": 0.3499,
+"ad": 0.2937,
+"kategori_sira": 1
+},
+"kaygana-otlu": {
+"katman": "tam",
+"p_yemek": 0.988,
+"benzerlik": 0.2971,
+"sira": 3,
+"tanim": 0.3311,
+"ad": 0.2461,
+"kategori_sira": 1
+},
+"pastirmali-sahanda-yumurta": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.2976,
+"sira": 2,
+"tanim": 0.3372,
+"ad": 0.2382,
+"kategori_sira": 1
+},
+"acuka": {
+"katman": "tam",
+"p_yemek": 0.956,
+"benzerlik": 0.2663,
+"sira": 10,
+"tanim": 0.2727,
+"ad": 0.2566,
+"kategori_sira": 3
+},
+"cilek-receli": {
+"katman": "tam",
+"p_yemek": 0.775,
+"benzerlik": 0.2801,
+"sira": 1,
+"tanim": 0.324,
+"ad": 0.2144,
+"kategori_sira": 1
+},
+"kayisi-receli": {
+"katman": "tam",
+"p_yemek": 0.725,
+"benzerlik": 0.2956,
+"sira": 2,
+"tanim": 0.3274,
+"ad": 0.2479,
+"kategori_sira": 1
+},
+"kahvaltilik-patates-kavurmasi": {
+"katman": "tam",
+"p_yemek": 0.948,
+"benzerlik": 0.2897,
+"sira": 3,
+"tanim": 0.3142,
+"ad": 0.2529,
+"kategori_sira": 1
+},
+"peynirli-sahanda-yumurta": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.2896,
+"sira": 20,
+"tanim": 0.2952,
+"ad": 0.2812,
+"kategori_sira": 1
+},
+"menemen": {
+"katman": "tam",
+"p_yemek": 0.965,
+"benzerlik": 0.3569,
+"sira": 1,
+"tanim": 0.3645,
+"ad": 0.3455,
+"kategori_sira": 1
+},
+"sucuklu-yumurta": {
+"katman": "tam",
+"p_yemek": 0.988,
+"benzerlik": 0.3206,
+"sira": 1,
+"tanim": 0.3669,
+"ad": 0.251,
+"kategori_sira": 1
+},
+"mihlama": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.2892,
+"sira": 3,
+"tanim": 0.3037,
+"ad": 0.2673,
+"kategori_sira": 2
+},
+"patatesli-omlet": {
+"katman": "tam",
+"p_yemek": 0.985,
+"benzerlik": 0.3216,
+"sira": 1,
+"tanim": 0.3208,
+"ad": 0.3228,
+"kategori_sira": 1
+},
+"zerde": {
+"katman": "tam",
+"p_yemek": 0.902,
+"benzerlik": 0.2691,
+"sira": 3,
+"tanim": 0.2971,
+"ad": 0.2272,
+"kategori_sira": 1
+},
+"elmasiye": {
+"katman": "tam",
+"p_yemek": 0.881,
+"benzerlik": 0.2766,
+"sira": 5,
+"tanim": 0.2969,
+"ad": 0.2461,
+"kategori_sira": 1
+},
+"saray-lokmasi": {
+"katman": "tam",
+"p_yemek": 0.897,
+"benzerlik": 0.3341,
+"sira": 2,
+"tanim": 0.3667,
+"ad": 0.2852,
+"kategori_sira": 2
+},
+"gul-sulu-muhallebi": {
+"katman": "tam",
+"p_yemek": 0.994,
+"benzerlik": 0.2862,
+"sira": 8,
+"tanim": 0.3081,
+"ad": 0.2534,
+"kategori_sira": 2
+},
+"kaygana-saray": {
+"katman": "tam",
+"p_yemek": 0.982,
+"benzerlik": 0.2904,
+"sira": 3,
+"tanim": 0.3083,
+"ad": 0.2634,
+"kategori_sira": 2
+},
+"hosmerim": {
+"katman": "tam",
+"p_yemek": 0.985,
+"benzerlik": 0.3072,
+"sira": 5,
+"tanim": 0.3281,
+"ad": 0.2759,
+"kategori_sira": 2
+},
+"safranli-irmik-tatlisi": {
+"katman": "tam",
+"p_yemek": 0.967,
+"benzerlik": 0.321,
+"sira": 1,
+"tanim": 0.3506,
+"ad": 0.2766,
+"kategori_sira": 2
+},
+"mutancana": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.3144,
+"sira": 1,
+"tanim": 0.3359,
+"ad": 0.282,
+"kategori_sira": 1
+},
+"mahmudiye": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3228,
+"sira": 1,
+"tanim": 0.3489,
+"ad": 0.2837,
+"kategori_sira": 1
+},
+"nirbac": {
+"katman": "tam",
+"p_yemek": 0.983,
+"benzerlik": 0.302,
+"sira": 14,
+"tanim": 0.3069,
+"ad": 0.2947,
+"kategori_sira": 1
+},
+"badem-corbasi": {
+"katman": "tam",
+"p_yemek": 0.994,
+"benzerlik": 0.2952,
+"sira": 4,
+"tanim": 0.3149,
+"ad": 0.2656,
+"kategori_sira": 1
+},
+"patlicanli-osmanli-pilavi": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.3117,
+"sira": 2,
+"tanim": 0.3337,
+"ad": 0.2786,
+"kategori_sira": 1
+},
+"visneli-yaprak-sarma": {
+"katman": "benzer",
+"p_yemek": 0.938,
+"benzerlik": 0.3333,
+"sira": 10,
+"tanim": 0.303,
+"ad": 0.3787,
+"kategori_sira": 2
+},
+"piruhi": {
+"katman": "tam",
+"p_yemek": 0.864,
+"benzerlik": 0.3049,
+"sira": 8,
+"tanim": 0.3018,
+"ad": 0.3096,
+"kategori_sira": 2
+},
+"yalanci-dolma": {
+"katman": "benzer",
+"p_yemek": 0.78,
+"benzerlik": 0.3606,
+"sira": 1,
+"tanim": 0.3643,
+"ad": 0.3552,
+"kategori_sira": 2
+},
+"sogan-yahnisi": {
+"katman": "benzer",
+"p_yemek": 0.952,
+"benzerlik": 0.2893,
+"sira": 1,
+"tanim": 0.311,
+"ad": 0.2566,
+"kategori_sira": 1
+},
+"sebzeli-saray-guveci": {
+"katman": "tam",
+"p_yemek": 0.974,
+"benzerlik": 0.3156,
+"sira": 6,
+"tanim": 0.3425,
+"ad": 0.2751,
+"kategori_sira": 2
+},
+"tavuklu-safranli-pilav": {
+"katman": "tam",
+"p_yemek": 0.985,
+"benzerlik": 0.3292,
+"sira": 1,
+"tanim": 0.3591,
+"ad": 0.2842,
+"kategori_sira": 1
+},
+"sade-bulgur-pilavi": {
+"katman": "tam",
+"p_yemek": 0.907,
+"benzerlik": 0.3122,
+"sira": 7,
+"tanim": 0.3083,
+"ad": 0.3179,
+"kategori_sira": 1
+},
+"domatesli-bulgur-pilavi": {
+"katman": "tam",
+"p_yemek": 0.889,
+"benzerlik": 0.3299,
+"sira": 14,
+"tanim": 0.323,
+"ad": 0.3403,
+"kategori_sira": 1
+},
+"sebzeli-bulgur-pilavi": {
+"katman": "tam",
+"p_yemek": 0.938,
+"benzerlik": 0.3451,
+"sira": 1,
+"tanim": 0.3621,
+"ad": 0.3196,
+"kategori_sira": 1
+},
+"ic-pilav": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.2757,
+"sira": 26,
+"tanim": 0.2566,
+"ad": 0.3044,
+"kategori_sira": 2
+},
+"sehriyeli-pirinc-pilavi": {
+"katman": "tam",
+"p_yemek": 0.983,
+"benzerlik": 0.2817,
+"sira": 7,
+"tanim": 0.2893,
+"ad": 0.2703,
+"kategori_sira": 1
+},
+"nohutlu-pilav": {
+"katman": "tam",
+"p_yemek": 0.942,
+"benzerlik": 0.2992,
+"sira": 13,
+"tanim": 0.304,
+"ad": 0.292,
+"kategori_sira": 1
+},
+"mercimekli-bulgur-pilavi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3351,
+"sira": 1,
+"tanim": 0.3306,
+"ad": 0.3418,
+"kategori_sira": 1
+},
+"firik-pilavi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.2682,
+"sira": 37,
+"tanim": 0.2708,
+"ad": 0.2644,
+"kategori_sira": 1
+},
+"ozbek-pilavi": {
+"katman": "tam",
+"p_yemek": 0.955,
+"benzerlik": 0.3293,
+"sira": 1,
+"tanim": 0.3557,
+"ad": 0.2898,
+"kategori_sira": 1
+},
+"barbunya-pilaki": {
+"katman": "tam",
+"p_yemek": 0.948,
+"benzerlik": 0.3011,
+"sira": 7,
+"tanim": 0.3118,
+"ad": 0.2852,
+"kategori_sira": 1
+},
+"salcali-nohut": {
+"katman": "tam",
+"p_yemek": 0.94,
+"benzerlik": 0.2756,
+"sira": 4,
+"tanim": 0.2993,
+"ad": 0.2401,
+"kategori_sira": 2
+},
+"yesil-mercimek-yemegi": {
+"katman": "tam",
+"p_yemek": 0.981,
+"benzerlik": 0.3029,
+"sira": 3,
+"tanim": 0.3267,
+"ad": 0.2673,
+"kategori_sira": 3
+},
+"meyhane-pilavi": {
+"katman": "tam",
+"p_yemek": 0.979,
+"benzerlik": 0.3337,
+"sira": 4,
+"tanim": 0.3564,
+"ad": 0.2996,
+"kategori_sira": 1
+},
+"kiymali-besamelli-firin-makarna": {
+"katman": "tam",
+"p_yemek": 0.957,
+"benzerlik": 0.2951,
+"sira": 2,
+"tanim": 0.3218,
+"ad": 0.2551,
+"kategori_sira": 3
+},
+"yogurtlu-kiymali-makarna": {
+"katman": "tam",
+"p_yemek": 0.976,
+"benzerlik": 0.2665,
+"sira": 4,
+"tanim": 0.2798,
+"ad": 0.2466,
+"kategori_sira": 1
+},
+"domates-soslu-kiymali-makarna": {
+"katman": "tam",
+"p_yemek": 0.982,
+"benzerlik": 0.2796,
+"sira": 5,
+"tanim": 0.3108,
+"ad": 0.2329,
+"kategori_sira": 2
+},
+"sebzeli-firin-makarna": {
+"katman": "tam",
+"p_yemek": 0.974,
+"benzerlik": 0.2786,
+"sira": 5,
+"tanim": 0.2952,
+"ad": 0.2537,
+"kategori_sira": 3
+},
+"piyaz": {
+"katman": "tam",
+"p_yemek": 0.811,
+"benzerlik": 0.3086,
+"sira": 1,
+"tanim": 0.3372,
+"ad": 0.2659,
+"kategori_sira": 2
+},
+"haydari": {
+"katman": "tam",
+"p_yemek": 0.984,
+"benzerlik": 0.3292,
+"sira": 1,
+"tanim": 0.3547,
+"ad": 0.2908,
+"kategori_sira": 2
+},
+"acili-ezme": {
+"katman": "tam",
+"p_yemek": 0.901,
+"benzerlik": 0.2962,
+"sira": 15,
+"tanim": 0.2969,
+"ad": 0.2952,
+"kategori_sira": 2
+},
+"kabak-mucveri": {
+"katman": "tam",
+"p_yemek": 0.895,
+"benzerlik": 0.3079,
+"sira": 1,
+"tanim": 0.3389,
+"ad": 0.2615,
+"kategori_sira": 3
+},
+"yogurtlu-semizotu-mezesi": {
+"katman": "benzer",
+"p_yemek": 0.951,
+"benzerlik": 0.302,
+"sira": 2,
+"tanim": 0.3064,
+"ad": 0.2954,
+"kategori_sira": 1
+},
+"patates-salatasi": {
+"katman": "tam",
+"p_yemek": 0.939,
+"benzerlik": 0.327,
+"sira": 1,
+"tanim": 0.3403,
+"ad": 0.3069,
+"kategori_sira": 1
+},
+"rus-salatasi": {
+"katman": "tam",
+"p_yemek": 0.813,
+"benzerlik": 0.2876,
+"sira": 1,
+"tanim": 0.3201,
+"ad": 0.239,
+"kategori_sira": 1
+},
+"saksuka": {
+"katman": "tam",
+"p_yemek": 0.785,
+"benzerlik": 0.3252,
+"sira": 2,
+"tanim": 0.3625,
+"ad": 0.2693,
+"kategori_sira": 3
+},
+"havuc-tarator": {
+"katman": "tam",
+"p_yemek": 0.916,
+"benzerlik": 0.3096,
+"sira": 4,
+"tanim": 0.3303,
+"ad": 0.2786,
+"kategori_sira": 1
+},
+"cacik": {
+"katman": "tam",
+"p_yemek": 0.958,
+"benzerlik": 0.3437,
+"sira": 2,
+"tanim": 0.3801,
+"ad": 0.2891,
+"kategori_sira": 1
+},
+"kozlenmis-patlican-salatasi": {
+"katman": "tam",
+"p_yemek": 0.947,
+"benzerlik": 0.301,
+"sira": 2,
+"tanim": 0.3369,
+"ad": 0.2471,
+"kategori_sira": 3
+},
+"mevsim-salatasi": {
+"katman": "tam",
+"p_yemek": 0.955,
+"benzerlik": 0.2989,
+"sira": 1,
+"tanim": 0.3191,
+"ad": 0.2686,
+"kategori_sira": 1
+},
+"nohut-salatasi": {
+"katman": "tam",
+"p_yemek": 0.877,
+"benzerlik": 0.3096,
+"sira": 2,
+"tanim": 0.3142,
+"ad": 0.3027,
+"kategori_sira": 2
+},
+"coban-salata": {
+"katman": "tam",
+"p_yemek": 0.886,
+"benzerlik": 0.3343,
+"sira": 4,
+"tanim": 0.3218,
+"ad": 0.353,
+"kategori_sira": 1
+},
+"kisir": {
+"katman": "tam",
+"p_yemek": 0.946,
+"benzerlik": 0.34,
+"sira": 4,
+"tanim": 0.3713,
+"ad": 0.293,
+"kategori_sira": 2
+},
+"gavurdagi-salatasi": {
+"katman": "tam",
+"p_yemek": 0.784,
+"benzerlik": 0.287,
+"sira": 4,
+"tanim": 0.2988,
+"ad": 0.2693,
+"kategori_sira": 1
+},
+"yesil-mercimekli-salata": {
+"katman": "tam",
+"p_yemek": 0.927,
+"benzerlik": 0.3105,
+"sira": 2,
+"tanim": 0.3062,
+"ad": 0.3171,
+"kategori_sira": 1
+},
+"etli-biber-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.96,
+"benzerlik": 0.3284,
+"sira": 3,
+"tanim": 0.314,
+"ad": 0.3501,
+"kategori_sira": 2
+},
+"etli-yaprak-sarma": {
+"katman": "tam",
+"p_yemek": 0.995,
+"benzerlik": 0.314,
+"sira": 22,
+"tanim": 0.2842,
+"ad": 0.3586,
+"kategori_sira": 2
+},
+"kiymali-kabak-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.3021,
+"sira": 14,
+"tanim": 0.301,
+"ad": 0.3037,
+"kategori_sira": 1
+},
+"kiymali-lahana-sarma": {
+"katman": "tam",
+"p_yemek": 0.985,
+"benzerlik": 0.3024,
+"sira": 28,
+"tanim": 0.2893,
+"ad": 0.322,
+"kategori_sira": 1
+},
+"kiymali-taze-kabak": {
+"katman": "tam",
+"p_yemek": 0.96,
+"benzerlik": 0.2908,
+"sira": 12,
+"tanim": 0.2859,
+"ad": 0.2981,
+"kategori_sira": 1
+},
+"zeytinyagli-biber-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.849,
+"benzerlik": 0.3369,
+"sira": 4,
+"tanim": 0.3115,
+"ad": 0.375,
+"kategori_sira": 1
+},
+"soganli-ispanak-yemegi": {
+"katman": "tam",
+"p_yemek": 0.983,
+"benzerlik": 0.3155,
+"sira": 1,
+"tanim": 0.3245,
+"ad": 0.302,
+"kategori_sira": 3
+},
+"zeytinyagli-sebzeli-turlu": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.3223,
+"sira": 2,
+"tanim": 0.3528,
+"ad": 0.2766,
+"kategori_sira": 2
+},
+"zeytinyagli-kereviz": {
+"katman": "benzer",
+"p_yemek": 0.793,
+"benzerlik": 0.3149,
+"sira": 2,
+"tanim": 0.3523,
+"ad": 0.2588,
+"kategori_sira": 1
+},
+"cikolata-soslu-islak-kek": {
+"katman": "tam",
+"p_yemek": 0.985,
+"benzerlik": 0.3162,
+"sira": 2,
+"tanim": 0.3457,
+"ad": 0.272,
+"kategori_sira": 1
+},
+"havuclu-cevizli-kek": {
+"katman": "tam",
+"p_yemek": 0.99,
+"benzerlik": 0.3144,
+"sira": 1,
+"tanim": 0.3428,
+"ad": 0.2717,
+"kategori_sira": 1
+},
+"limonlu-kek": {
+"katman": "tam",
+"p_yemek": 0.94,
+"benzerlik": 0.3235,
+"sira": 1,
+"tanim": 0.3401,
+"ad": 0.2986,
+"kategori_sira": 1
+},
+"un-kurabiyesi": {
+"katman": "tam",
+"p_yemek": 0.914,
+"benzerlik": 0.2978,
+"sira": 1,
+"tanim": 0.324,
+"ad": 0.2585,
+"kategori_sira": 3
+},
+"acibadem-kurabiyesi": {
+"katman": "tam",
+"p_yemek": 0.805,
+"benzerlik": 0.2977,
+"sira": 3,
+"tanim": 0.3418,
+"ad": 0.2314,
+"kategori_sira": 3
+},
+"un-helvasi": {
+"katman": "tam",
+"p_yemek": 0.985,
+"benzerlik": 0.2705,
+"sira": 12,
+"tanim": 0.2888,
+"ad": 0.243,
+"kategori_sira": 1
+},
+"ayva-tatlisi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.311,
+"sira": 1,
+"tanim": 0.3484,
+"ad": 0.2549,
+"kategori_sira": 1
+},
+"incir-uyutmasi": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.3076,
+"sira": 1,
+"tanim": 0.3621,
+"ad": 0.226,
+"kategori_sira": 1
+},
+"kuru-kayisi-kompostosu": {
+"katman": "tam",
+"p_yemek": 0.848,
+"benzerlik": 0.3107,
+"sira": 2,
+"tanim": 0.3638,
+"ad": 0.2311,
+"kategori_sira": 1
+},
+"firinda-elma-tatlisi": {
+"katman": "tam",
+"p_yemek": 0.867,
+"benzerlik": 0.2912,
+"sira": 1,
+"tanim": 0.3367,
+"ad": 0.2229,
+"kategori_sira": 3
+},
+"mozaik-pasta": {
+"katman": "tam",
+"p_yemek": 0.811,
+"benzerlik": 0.2716,
+"sira": 20,
+"tanim": 0.2927,
+"ad": 0.2399,
+"kategori_sira": 2
+},
+"ev-baklavasi": {
+"katman": "tam",
+"p_yemek": 0.974,
+"benzerlik": 0.3242,
+"sira": 2,
+"tanim": 0.3354,
+"ad": 0.3074,
+"kategori_sira": 2
+},
+"tulumba-tatlisi": {
+"katman": "tam",
+"p_yemek": 0.944,
+"benzerlik": 0.2833,
+"sira": 7,
+"tanim": 0.302,
+"ad": 0.2554,
+"kategori_sira": 3
+},
+"kunefe": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.2958,
+"sira": 20,
+"tanim": 0.2661,
+"ad": 0.3403,
+"kategori_sira": 1
+},
+"lokma-tatlisi": {
+"katman": "tam",
+"p_yemek": 0.853,
+"benzerlik": 0.3115,
+"sira": 1,
+"tanim": 0.3562,
+"ad": 0.2445,
+"kategori_sira": 2
+},
+"vezir-parmagi": {
+"katman": "tam",
+"p_yemek": 0.836,
+"benzerlik": 0.2931,
+"sira": 6,
+"tanim": 0.3059,
+"ad": 0.2739,
+"kategori_sira": 3
+},
+"hanim-gobegi": {
+"katman": "tam",
+"p_yemek": 0.899,
+"benzerlik": 0.289,
+"sira": 1,
+"tanim": 0.3325,
+"ad": 0.2236,
+"kategori_sira": 3
+},
+"kalburabasti": {
+"katman": "benzer",
+"p_yemek": 0.933,
+"benzerlik": 0.315,
+"sira": 5,
+"tanim": 0.3328,
+"ad": 0.2883,
+"kategori_sira": 2
+},
+"sam-tatlisi": {
+"katman": "tam",
+"p_yemek": 0.973,
+"benzerlik": 0.3044,
+"sira": 5,
+"tanim": 0.3386,
+"ad": 0.2532,
+"kategori_sira": 1
+},
+"kemalpasa-tatlisi": {
+"katman": "tam",
+"p_yemek": 0.899,
+"benzerlik": 0.3162,
+"sira": 5,
+"tanim": 0.3489,
+"ad": 0.2671,
+"kategori_sira": 1
+},
+"sade-muhallebi": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.2986,
+"sira": 4,
+"tanim": 0.3293,
+"ad": 0.2524,
+"kategori_sira": 2
+},
+"irmikli-muhallebi": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.331,
+"sira": 1,
+"tanim": 0.3628,
+"ad": 0.2832,
+"kategori_sira": 1
+},
+"gullac": {
+"katman": "tam",
+"p_yemek": 0.947,
+"benzerlik": 0.2864,
+"sira": 2,
+"tanim": 0.3137,
+"ad": 0.2454,
+"kategori_sira": 1
+},
+"profiterol": {
+"katman": "tam",
+"p_yemek": 0.958,
+"benzerlik": 0.3488,
+"sira": 1,
+"tanim": 0.3723,
+"ad": 0.3135,
+"kategori_sira": 2
+},
+"keskul": {
+"katman": "tam",
+"p_yemek": 0.81,
+"benzerlik": 0.2946,
+"sira": 11,
+"tanim": 0.3176,
+"ad": 0.26,
+"kategori_sira": 1
+},
+"sakizli-muhallebi": {
+"katman": "tam",
+"p_yemek": 0.926,
+"benzerlik": 0.2781,
+"sira": 8,
+"tanim": 0.2988,
+"ad": 0.2469,
+"kategori_sira": 1
+},
+"trilece": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.3097,
+"sira": 7,
+"tanim": 0.3396,
+"ad": 0.2649,
+"kategori_sira": 1
+},
+"krem-karamel": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.3152,
+"sira": 3,
+"tanim": 0.3398,
+"ad": 0.2783,
+"kategori_sira": 1
+},
+"firin-sutlac": {
+"katman": "tam",
+"p_yemek": 0.964,
+"benzerlik": 0.3245,
+"sira": 2,
+"tanim": 0.3459,
+"ad": 0.2922,
+"kategori_sira": 3
+},
+"revani": {
+"katman": "tam",
+"p_yemek": 0.978,
+"benzerlik": 0.2852,
+"sira": 22,
+"tanim": 0.3113,
+"ad": 0.246,
+"kategori_sira": 1
+},
+"sekerpare": {
+"katman": "tam",
+"p_yemek": 0.983,
+"benzerlik": 0.2981,
+"sira": 17,
+"tanim": 0.3237,
+"ad": 0.2598,
+"kategori_sira": 2
+},
+"irmik-helvasi": {
+"katman": "tam",
+"p_yemek": 0.989,
+"benzerlik": 0.2936,
+"sira": 6,
+"tanim": 0.2883,
+"ad": 0.3015,
+"kategori_sira": 1
+},
+"asure": {
+"katman": "tam",
+"p_yemek": 0.926,
+"benzerlik": 0.2841,
+"sira": 2,
+"tanim": 0.3062,
+"ad": 0.251,
+"kategori_sira": 1
+},
+"ekmek-tatlisi": {
+"katman": "benzer",
+"p_yemek": 0.985,
+"benzerlik": 0.3448,
+"sira": 1,
+"tanim": 0.3611,
+"ad": 0.3203,
+"kategori_sira": 1
+},
+"izgara-tavuklu-bulgur-kase": {
+"katman": "tam",
+"p_yemek": 0.98,
+"benzerlik": 0.3347,
+"sira": 1,
+"tanim": 0.3479,
+"ad": 0.3149,
+"kategori_sira": 2
+},
+"firinda-baharatli-tavuk-sebze": {
+"katman": "tam",
+"p_yemek": 0.928,
+"benzerlik": 0.2842,
+"sira": 10,
+"tanim": 0.2869,
+"ad": 0.2803,
+"kategori_sira": 1
+},
+"ton-balikli-yumurtali-fit-kase": {
+"katman": "tam",
+"p_yemek": 0.931,
+"benzerlik": 0.2753,
+"sira": 3,
+"tanim": 0.3059,
+"ad": 0.2295,
+"kategori_sira": 1
+},
+"firinda-mercimekli-fit-kofte": {
+"katman": "tam",
+"p_yemek": 0.903,
+"benzerlik": 0.2854,
+"sira": 10,
+"tanim": 0.2981,
+"ad": 0.2664,
+"kategori_sira": 1
+},
+"kavanozda-nohutlu-salata": {
+"katman": "tam",
+"p_yemek": 0.977,
+"benzerlik": 0.2938,
+"sira": 3,
+"tanim": 0.291,
+"ad": 0.2981,
+"kategori_sira": 1
+},
+"kavanozda-bulgurlu-sebzeli-salata": {
+"katman": "tam",
+"p_yemek": 0.897,
+"benzerlik": 0.3265,
+"sira": 2,
+"tanim": 0.323,
+"ad": 0.3318,
+"kategori_sira": 1
+},
+"kavanozda-ton-balikli-makarna": {
+"katman": "tam",
+"p_yemek": 0.979,
+"benzerlik": 0.3119,
+"sira": 4,
+"tanim": 0.3286,
+"ad": 0.2869,
+"kategori_sira": 2
+},
+"uc-peynirli-tost": {
+"katman": "tam",
+"p_yemek": 0.959,
+"benzerlik": 0.3025,
+"sira": 1,
+"tanim": 0.3088,
+"ad": 0.293,
+"kategori_sira": 1
+},
+"sucuklu-kasarli-firin-tost": {
+"katman": "tam",
+"p_yemek": 0.955,
+"benzerlik": 0.3132,
+"sira": 2,
+"tanim": 0.3157,
+"ad": 0.3096,
+"kategori_sira": 1
+},
+"akdeniz-usulu-sebzeli-sandvic": {
+"katman": "tam",
+"p_yemek": 0.969,
+"benzerlik": 0.2938,
+"sira": 3,
+"tanim": 0.322,
+"ad": 0.2515,
+"kategori_sira": 2
+},
+"tek-kasede-yulafli-muzlu-kek": {
+"katman": "tam",
+"p_yemek": 0.963,
+"benzerlik": 0.3094,
+"sira": 5,
+"tanim": 0.3191,
+"ad": 0.2949,
+"kategori_sira": 1
+},
+"tek-tavada-sebzeli-brunch-tavasi": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.293,
+"sira": 1,
+"tanim": 0.3367,
+"ad": 0.2274,
+"kategori_sira": 1
+},
+"bes-malzemeli-tavuk-noodle-tava": {
+"katman": "tam",
+"p_yemek": 0.993,
+"benzerlik": 0.3104,
+"sira": 5,
+"tanim": 0.3101,
+"ad": 0.311,
+"kategori_sira": 2
+},
+"airfryer-elma-dilim-patates": {
+"katman": "tam",
+"p_yemek": 0.914,
+"benzerlik": 0.2973,
+"sira": 2,
+"tanim": 0.3291,
+"ad": 0.2495,
+"kategori_sira": 2
+},
+"airfryer-aci-soslu-tavuk-kanat": {
+"katman": "tam",
+"p_yemek": 0.942,
+"benzerlik": 0.3043,
+"sira": 1,
+"tanim": 0.3184,
+"ad": 0.2832,
+"kategori_sira": 1
+},
+"airfryer-citir-karnabahar": {
+"katman": "tam",
+"p_yemek": 0.935,
+"benzerlik": 0.2913,
+"sira": 9,
+"tanim": 0.3091,
+"ad": 0.2646,
+"kategori_sira": 3
+},
+"airfryer-sarimsakli-mantar": {
+"katman": "tam",
+"p_yemek": 0.735,
+"benzerlik": 0.3085,
+"sira": 1,
+"tanim": 0.3508,
+"ad": 0.2451,
+"kategori_sira": 1
+},
+"airfryer-soya-balli-somon": {
+"katman": "tam",
+"p_yemek": 0.919,
+"benzerlik": 0.2995,
+"sira": 2,
+"tanim": 0.3455,
+"ad": 0.2305,
+"kategori_sira": 1
+},
+"airfryer-kofte": {
+"katman": "tam",
+"p_yemek": 0.857,
+"benzerlik": 0.311,
+"sira": 3,
+"tanim": 0.324,
+"ad": 0.2915,
+"kategori_sira": 3
+},
+"airfryer-citir-tavuk-parcalari": {
+"katman": "tam",
+"p_yemek": 0.915,
+"benzerlik": 0.2848,
+"sira": 4,
+"tanim": 0.3083,
+"ad": 0.2494,
+"kategori_sira": 1
+},
+"airfryer-patlican-cips": {
+"katman": "benzer",
+"p_yemek": 0.949,
+"benzerlik": 0.3522,
+"sira": 1,
+"tanim": 0.3899,
+"ad": 0.2957,
+"kategori_sira": 2
+},
+"airfryer-sebzeli-tavuk-sis": {
+"katman": "tam",
+"p_yemek": 0.859,
+"benzerlik": 0.2755,
+"sira": 2,
+"tanim": 0.3088,
+"ad": 0.2256,
+"kategori_sira": 1
+},
+"airfryer-falafel": {
+"katman": "tam",
+"p_yemek": 0.803,
+"benzerlik": 0.3512,
+"sira": 1,
+"tanim": 0.356,
+"ad": 0.344,
+"kategori_sira": 2
+},
+"airfryer-kok-sebze-kavurmasi": {
+"katman": "tam",
+"p_yemek": 0.942,
+"benzerlik": 0.2764,
+"sira": 5,
+"tanim": 0.2976,
+"ad": 0.2446,
+"kategori_sira": 3
+},
+"cilbir-modern": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3035,
+"sira": 1,
+"tanim": 0.3394,
+"ad": 0.2498,
+"kategori_sira": 1
+},
+"avokadolu-yumurtali-tost": {
+"katman": "benzer",
+"p_yemek": 0.994,
+"benzerlik": 0.2969,
+"sira": 1,
+"tanim": 0.3308,
+"ad": 0.246,
+"kategori_sira": 1
+},
+"kabarik-amerikan-pancake": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.337,
+"sira": 1,
+"tanim": 0.3606,
+"ad": 0.3015,
+"kategori_sira": 1
+},
+"tarcinli-fransiz-tostu": {
+"katman": "tam",
+"p_yemek": 0.99,
+"benzerlik": 0.2827,
+"sira": 2,
+"tanim": 0.3145,
+"ad": 0.235,
+"kategori_sira": 1
+},
+"krem-peynirli-bazlama-tost": {
+"katman": "tam",
+"p_yemek": 0.983,
+"benzerlik": 0.3111,
+"sira": 2,
+"tanim": 0.3352,
+"ad": 0.2749,
+"kategori_sira": 2
+},
+"firinda-yumurtali-avokado": {
+"katman": "tam",
+"p_yemek": 0.92,
+"benzerlik": 0.3202,
+"sira": 2,
+"tanim": 0.3633,
+"ad": 0.2556,
+"kategori_sira": 1
+},
+"muzlu-fistik-ezmeli-gece-yulafi": {
+"katman": "tam",
+"p_yemek": 0.973,
+"benzerlik": 0.2684,
+"sira": 2,
+"tanim": 0.3196,
+"ad": 0.1915,
+"kategori_sira": 2
+},
+"akdeniz-usulu-protein-bowl": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.327,
+"sira": 1,
+"tanim": 0.3511,
+"ad": 0.2908,
+"kategori_sira": 1
+},
+"tavuklu-sezar-salata": {
+"katman": "tam",
+"p_yemek": 0.97,
+"benzerlik": 0.3413,
+"sira": 1,
+"tanim": 0.395,
+"ad": 0.2607,
+"kategori_sira": 1
+},
+"bulgurlu-buda-bowl": {
+"katman": "tam",
+"p_yemek": 0.912,
+"benzerlik": 0.3134,
+"sira": 1,
+"tanim": 0.3442,
+"ad": 0.2671,
+"kategori_sira": 2
+},
+"firin-beyaz-peynirli-makarna": {
+"katman": "tam",
+"p_yemek": 0.865,
+"benzerlik": 0.2709,
+"sira": 7,
+"tanim": 0.2825,
+"ad": 0.2537,
+"kategori_sira": 3
+},
+"kremali-mantarli-makarna": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.3172,
+"sira": 1,
+"tanim": 0.3411,
+"ad": 0.2815,
+"kategori_sira": 1
+},
+"ev-yapimi-mac-and-cheese": {
+"katman": "tam",
+"p_yemek": 0.954,
+"benzerlik": 0.2814,
+"sira": 4,
+"tanim": 0.2842,
+"ad": 0.2773,
+"kategori_sira": 3
+},
+"tek-tencere-domatesli-spagetti": {
+"katman": "tam",
+"p_yemek": 0.968,
+"benzerlik": 0.3235,
+"sira": 1,
+"tanim": 0.3315,
+"ad": 0.3115,
+"kategori_sira": 3
+},
+"sucuklu-makarna": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.3048,
+"sira": 2,
+"tanim": 0.3291,
+"ad": 0.2683,
+"kategori_sira": 2
+},
+"tavuklu-kori-soslu-noodle": {
+"katman": "tam",
+"p_yemek": 0.985,
+"benzerlik": 0.3395,
+"sira": 1,
+"tanim": 0.3516,
+"ad": 0.3213,
+"kategori_sira": 1
+},
+"citir-parmesanli-firin-makarna": {
+"katman": "benzer",
+"p_yemek": 0.976,
+"benzerlik": 0.2854,
+"sira": 8,
+"tanim": 0.3018,
+"ad": 0.2607,
+"kategori_sira": 2
+},
+"roka-pestolu-spagetti": {
+"katman": "tam",
+"p_yemek": 0.969,
+"benzerlik": 0.2741,
+"sira": 18,
+"tanim": 0.2542,
+"ad": 0.304,
+"kategori_sira": 2
+},
+"sarimsakli-sehriyeli-pilav-bowl": {
+"katman": "tam",
+"p_yemek": 0.965,
+"benzerlik": 0.2807,
+"sira": 14,
+"tanim": 0.2954,
+"ad": 0.2585,
+"kategori_sira": 2
+},
+"acili-tavuklu-noodle-corbasi": {
+"katman": "tam",
+"p_yemek": 0.978,
+"benzerlik": 0.3271,
+"sira": 1,
+"tanim": 0.3301,
+"ad": 0.3228,
+"kategori_sira": 1
+},
+"kremali-misir-corbasi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.2901,
+"sira": 2,
+"tanim": 0.3247,
+"ad": 0.2382,
+"kategori_sira": 1
+},
+"smash-burger": {
+"katman": "tam",
+"p_yemek": 0.772,
+"benzerlik": 0.2893,
+"sira": 2,
+"tanim": 0.2942,
+"ad": 0.282,
+"kategori_sira": 3
+},
+"citir-tavuk-burger": {
+"katman": "benzer",
+"p_yemek": 0.838,
+"benzerlik": 0.3309,
+"sira": 1,
+"tanim": 0.3535,
+"ad": 0.2969,
+"kategori_sira": 1
+},
+"ev-usulu-tavuk-doner": {
+"katman": "tam",
+"p_yemek": 0.95,
+"benzerlik": 0.2972,
+"sira": 1,
+"tanim": 0.3066,
+"ad": 0.283,
+"kategori_sira": 1
+},
+"dana-tantuni": {
+"katman": "tam",
+"p_yemek": 0.933,
+"benzerlik": 0.3071,
+"sira": 7,
+"tanim": 0.3289,
+"ad": 0.2744,
+"kategori_sira": 3
+},
+"teriyaki-tavuk-sandvic": {
+"katman": "tam",
+"p_yemek": 0.795,
+"benzerlik": 0.2987,
+"sira": 4,
+"tanim": 0.304,
+"ad": 0.2908,
+"kategori_sira": 1
+},
+"balli-hardalli-tavuk-wrap": {
+"katman": "tam",
+"p_yemek": 0.984,
+"benzerlik": 0.352,
+"sira": 1,
+"tanim": 0.3704,
+"ad": 0.3245,
+"kategori_sira": 1
+},
+"firin-kumpir": {
+"katman": "tam",
+"p_yemek": 0.862,
+"benzerlik": 0.2912,
+"sira": 1,
+"tanim": 0.3352,
+"ad": 0.2252,
+"kategori_sira": 2
+},
+"zurna-kofte-durum": {
+"katman": "tam",
+"p_yemek": 0.886,
+"benzerlik": 0.2796,
+"sira": 8,
+"tanim": 0.3015,
+"ad": 0.2467,
+"kategori_sira": 1
+},
+"islak-hamburger": {
+"katman": "tam",
+"p_yemek": 0.959,
+"benzerlik": 0.3025,
+"sira": 2,
+"tanim": 0.2988,
+"ad": 0.3081,
+"kategori_sira": 2
+},
+"cokertme-kebabi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.2805,
+"sira": 24,
+"tanim": 0.2725,
+"ad": 0.2925,
+"kategori_sira": 1
+},
+"tavuk-sis-durum": {
+"katman": "tam",
+"p_yemek": 0.819,
+"benzerlik": 0.2781,
+"sira": 6,
+"tanim": 0.3198,
+"ad": 0.2155,
+"kategori_sira": 1
+},
+"san-sebastian-cheesecake": {
+"katman": "tam",
+"p_yemek": 0.994,
+"benzerlik": 0.3405,
+"sira": 1,
+"tanim": 0.3423,
+"ad": 0.3379,
+"kategori_sira": 2
+},
+"islak-brownie": {
+"katman": "tam",
+"p_yemek": 0.97,
+"benzerlik": 0.3178,
+"sira": 1,
+"tanim": 0.3333,
+"ad": 0.2947,
+"kategori_sira": 1
+},
+"yumusak-damla-cikolatali-kurabiye": {
+"katman": "tam",
+"p_yemek": 0.871,
+"benzerlik": 0.2907,
+"sira": 3,
+"tanim": 0.3403,
+"ad": 0.2163,
+"kategori_sira": 1
+},
+"kedidili-tiramisu": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.3513,
+"sira": 1,
+"tanim": 0.3628,
+"ad": 0.334,
+"kategori_sira": 1
+},
+"muzlu-magnolia": {
+"katman": "tam",
+"p_yemek": 0.995,
+"benzerlik": 0.2957,
+"sira": 4,
+"tanim": 0.342,
+"ad": 0.2262,
+"kategori_sira": 2
+},
+"cikolatali-sufle": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.2832,
+"sira": 1,
+"tanim": 0.3076,
+"ad": 0.2465,
+"kategori_sira": 1
+},
+"tavada-bruksel-waffle": {
+"katman": "tam",
+"p_yemek": 0.993,
+"benzerlik": 0.3304,
+"sira": 1,
+"tanim": 0.3362,
+"ad": 0.3218,
+"kategori_sira": 3
+},
+"kadayifli-fistikli-kup": {
+"katman": "tam",
+"p_yemek": 0.969,
+"benzerlik": 0.3153,
+"sira": 7,
+"tanim": 0.3291,
+"ad": 0.2947,
+"kategori_sira": 1
+},
+"firinsiz-limonlu-cheesecake-kupu": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.3036,
+"sira": 5,
+"tanim": 0.2942,
+"ad": 0.3176,
+"kategori_sira": 1
+},
+"tarcinli-rulo-corek": {
+"katman": "tam",
+"p_yemek": 0.985,
+"benzerlik": 0.3048,
+"sira": 2,
+"tanim": 0.3511,
+"ad": 0.2355,
+"kategori_sira": 1
+},
+"tarcin-sekerli-citir-cubuklar": {
+"katman": "tam",
+"p_yemek": 0.921,
+"benzerlik": 0.313,
+"sira": 3,
+"tanim": 0.3518,
+"ad": 0.2549,
+"kategori_sira": 1
+},
+"beyaz-cikolatali-blondie": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.3235,
+"sira": 1,
+"tanim": 0.3318,
+"ad": 0.311,
+"kategori_sira": 1
+},
+"cifte-cikolatali-cookie": {
+"katman": "tam",
+"p_yemek": 0.947,
+"benzerlik": 0.3015,
+"sira": 1,
+"tanim": 0.3152,
+"ad": 0.281,
+"kategori_sira": 1
+},
+"yulafli-fistik-ezmeli-cookie": {
+"katman": "tam",
+"p_yemek": 0.881,
+"benzerlik": 0.2963,
+"sira": 1,
+"tanim": 0.3064,
+"ad": 0.2812,
+"kategori_sira": 3
+},
+"bardakta-cilekli-cheesecake": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.3236,
+"sira": 3,
+"tanim": 0.3108,
+"ad": 0.3428,
+"kategori_sira": 1
+},
+"bardakta-cikolatali-mus": {
+"katman": "tam",
+"p_yemek": 0.904,
+"benzerlik": 0.2705,
+"sira": 6,
+"tanim": 0.2913,
+"ad": 0.2394,
+"kategori_sira": 1
+},
+"karamelize-biskuvili-kup": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.3104,
+"sira": 1,
+"tanim": 0.344,
+"ad": 0.26,
+"kategori_sira": 1
+},
+"kahveli-latte-kupu": {
+"katman": "tam",
+"p_yemek": 0.984,
+"benzerlik": 0.3057,
+"sira": 1,
+"tanim": 0.3213,
+"ad": 0.2822,
+"kategori_sira": 3
+},
+"firinsiz-cikolatali-salam": {
+"katman": "tam",
+"p_yemek": 0.936,
+"benzerlik": 0.3194,
+"sira": 1,
+"tanim": 0.3713,
+"ad": 0.2415,
+"kategori_sira": 1
+},
+"limon-kremali-mini-tart": {
+"katman": "tam",
+"p_yemek": 0.894,
+"benzerlik": 0.3745,
+"sira": 1,
+"tanim": 0.3914,
+"ad": 0.3491,
+"kategori_sira": 1
+},
+"kat-kat-pankek-keki": {
+"katman": "tam",
+"p_yemek": 0.977,
+"benzerlik": 0.3034,
+"sira": 1,
+"tanim": 0.3313,
+"ad": 0.2615,
+"kategori_sira": 1
+},
+"tahinli-cevizli-rulo-corek": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.3094,
+"sira": 1,
+"tanim": 0.3513,
+"ad": 0.2465,
+"kategori_sira": 1
+},
+"akiskan-cikolatali-kurabiye": {
+"katman": "tam",
+"p_yemek": 0.812,
+"benzerlik": 0.2676,
+"sira": 12,
+"tanim": 0.2859,
+"ad": 0.2401,
+"kategori_sira": 3
+},
+"zeytinyagli-yaprak-sarma": {
+"katman": "benzer",
+"p_yemek": 0.836,
+"benzerlik": 0.3372,
+"sira": 3,
+"tanim": 0.344,
+"ad": 0.3269,
+"kategori_sira": 1
+},
+"imam-bayildi": {
+"katman": "tam",
+"p_yemek": 0.995,
+"benzerlik": 0.3181,
+"sira": 5,
+"tanim": 0.3452,
+"ad": 0.2773,
+"kategori_sira": 1
+},
+"zeytinyagli-taze-fasulye": {
+"katman": "tam",
+"p_yemek": 0.863,
+"benzerlik": 0.3121,
+"sira": 4,
+"tanim": 0.3289,
+"ad": 0.2869,
+"kategori_sira": 1
+},
+"zeytinyagli-enginar": {
+"katman": "tam",
+"p_yemek": 0.99,
+"benzerlik": 0.2854,
+"sira": 27,
+"tanim": 0.2759,
+"ad": 0.2996,
+"kategori_sira": 1
+},
+"zeytinyagli-pirasa": {
+"katman": "tam",
+"p_yemek": 0.914,
+"benzerlik": 0.29,
+"sira": 7,
+"tanim": 0.313,
+"ad": 0.2556,
+"kategori_sira": 1
+},
+"zeytinyagli-barbunya": {
+"katman": "tam",
+"p_yemek": 0.835,
+"benzerlik": 0.3356,
+"sira": 3,
+"tanim": 0.334,
+"ad": 0.3381,
+"kategori_sira": 3
+},
+"karalahana-corbasi": {
+"katman": "tam",
+"p_yemek": 0.995,
+"benzerlik": 0.3259,
+"sira": 2,
+"tanim": 0.3438,
+"ad": 0.2991,
+"kategori_sira": 1
+},
+"karalahana-sarmasi": {
+"katman": "tam",
+"p_yemek": 0.934,
+"benzerlik": 0.3146,
+"sira": 16,
+"tanim": 0.3015,
+"ad": 0.3342,
+"kategori_sira": 2
+},
+"karalahana-diblesi": {
+"katman": "tam",
+"p_yemek": 0.876,
+"benzerlik": 0.3139,
+"sira": 3,
+"tanim": 0.3389,
+"ad": 0.2764,
+"kategori_sira": 2
+},
+"taze-fasulye-diblesi": {
+"katman": "tam",
+"p_yemek": 0.989,
+"benzerlik": 0.311,
+"sira": 3,
+"tanim": 0.3225,
+"ad": 0.2937,
+"kategori_sira": 3
+},
+"hamsili-pilav": {
+"katman": "benzer",
+"p_yemek": 0.958,
+"benzerlik": 0.2966,
+"sira": 8,
+"tanim": 0.3184,
+"ad": 0.2639,
+"kategori_sira": 1
+},
+"laz-boregi": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.3394,
+"sira": 5,
+"tanim": 0.3474,
+"ad": 0.3274,
+"kategori_sira": 3
+},
+"trabzon-kuru-fasulyesi": {
+"katman": "tam",
+"p_yemek": 0.964,
+"benzerlik": 0.2968,
+"sira": 7,
+"tanim": 0.3149,
+"ad": 0.2695,
+"kategori_sira": 3
+},
+"isirgan-corbasi": {
+"katman": "benzer",
+"p_yemek": 0.998,
+"benzerlik": 0.3327,
+"sira": 1,
+"tanim": 0.3638,
+"ad": 0.2861,
+"kategori_sira": 1
+},
+"pazi-sarmasi": {
+"katman": "komsu",
+"verici": "karalahana-sarmasi",
+"tanim_benzerligi": 0.8794
+},
+"taze-misir-haslama": {
+"katman": "tam",
+"p_yemek": 0.716,
+"benzerlik": 0.3224,
+"sira": 1,
+"tanim": 0.365,
+"ad": 0.2585,
+"kategori_sira": 1
+},
+"keskek-dugun-usulu": {
+"katman": "benzer",
+"p_yemek": 0.941,
+"benzerlik": 0.2606,
+"sira": 17,
+"tanim": 0.27,
+"ad": 0.2466,
+"kategori_sira": 2
+},
+"izmir-boyozu": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3097,
+"sira": 15,
+"tanim": 0.3203,
+"ad": 0.2937,
+"kategori_sira": 1
+},
+"ev-usulu-kumru": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.2727,
+"sira": 2,
+"tanim": 0.302,
+"ad": 0.2286,
+"kategori_sira": 2
+},
+"yumurtali-ot-kavurmasi": {
+"katman": "benzer",
+"p_yemek": 0.939,
+"benzerlik": 0.2771,
+"sira": 44,
+"tanim": 0.2769,
+"ad": 0.2773,
+"kategori_sira": 1
+},
+"ege-usulu-enginar-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.972,
+"benzerlik": 0.3049,
+"sira": 2,
+"tanim": 0.3003,
+"ad": 0.3118,
+"kategori_sira": 3
+},
+"naneli-sakiz-kabagi-sote": {
+"katman": "tam",
+"p_yemek": 0.85,
+"benzerlik": 0.3161,
+"sira": 1,
+"tanim": 0.3433,
+"ad": 0.2754,
+"kategori_sira": 1
+},
+"sebzeli-levrek-bugulama": {
+"katman": "tam",
+"p_yemek": 0.945,
+"benzerlik": 0.2696,
+"sira": 4,
+"tanim": 0.2722,
+"ad": 0.2656,
+"kategori_sira": 2
+},
+"lor-peynirli-ege-salatasi": {
+"katman": "tam",
+"p_yemek": 0.944,
+"benzerlik": 0.2951,
+"sira": 2,
+"tanim": 0.3198,
+"ad": 0.2581,
+"kategori_sira": 1
+},
+"cevizli-kuru-incir-tatlisi": {
+"katman": "tam",
+"p_yemek": 0.995,
+"benzerlik": 0.2795,
+"sira": 9,
+"tanim": 0.2869,
+"ad": 0.2686,
+"kategori_sira": 1
+},
+"zeytinli-ege-keki": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.2904,
+"sira": 20,
+"tanim": 0.2961,
+"ad": 0.2817,
+"kategori_sira": 1
+},
+"ege-usulu-domates-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.977,
+"benzerlik": 0.3092,
+"sira": 32,
+"tanim": 0.3186,
+"ad": 0.2952,
+"kategori_sira": 2
+},
+"yalanci-sogus-durum": {
+"katman": "tam",
+"p_yemek": 0.907,
+"benzerlik": 0.3201,
+"sira": 6,
+"tanim": 0.3391,
+"ad": 0.2915,
+"kategori_sira": 3
+},
+"etsiz-cig-kofte": {
+"katman": "tam",
+"p_yemek": 0.923,
+"benzerlik": 0.2689,
+"sira": 37,
+"tanim": 0.2534,
+"ad": 0.2922,
+"kategori_sira": 2
+},
+"beyran-corbasi": {
+"katman": "tam",
+"p_yemek": 0.983,
+"benzerlik": 0.295,
+"sira": 28,
+"tanim": 0.2942,
+"ad": 0.2961,
+"kategori_sira": 1
+},
+"yuvalama": {
+"katman": "tam",
+"p_yemek": 0.943,
+"benzerlik": 0.3044,
+"sira": 8,
+"tanim": 0.3083,
+"ad": 0.2986,
+"kategori_sira": 2
+},
+"antep-patlican-kebabi": {
+"katman": "tam",
+"p_yemek": 0.967,
+"benzerlik": 0.3154,
+"sira": 1,
+"tanim": 0.3364,
+"ad": 0.2839,
+"kategori_sira": 2
+},
+"urfa-tepsi-kebabi": {
+"katman": "tam",
+"p_yemek": 0.942,
+"benzerlik": 0.3151,
+"sira": 11,
+"tanim": 0.3181,
+"ad": 0.3105,
+"kategori_sira": 1
+},
+"eksili-ufak-kofte": {
+"katman": "tam",
+"p_yemek": 0.977,
+"benzerlik": 0.3333,
+"sira": 2,
+"tanim": 0.3406,
+"ad": 0.3225,
+"kategori_sira": 1
+},
+"adana-bicak-arasi-ezme": {
+"katman": "komsu",
+"verici": "cevizli-gavurdagi",
+"tanim_benzerligi": 0.9521
+},
+"mardin-sembusek": {
+"katman": "tam",
+"p_yemek": 0.962,
+"benzerlik": 0.3294,
+"sira": 3,
+"tanim": 0.343,
+"ad": 0.3091,
+"kategori_sira": 1
+},
+"fistikli-sillik": {
+"katman": "tam",
+"p_yemek": 0.959,
+"benzerlik": 0.2928,
+"sira": 16,
+"tanim": 0.2913,
+"ad": 0.2952,
+"kategori_sira": 2
+},
+"antep-peynir-helvasi": {
+"katman": "tam",
+"p_yemek": 0.977,
+"benzerlik": 0.3044,
+"sira": 6,
+"tanim": 0.3018,
+"ad": 0.3083,
+"kategori_sira": 3
+},
+"sumakli-tepsi-koftesi": {
+"katman": "tam",
+"p_yemek": 0.971,
+"benzerlik": 0.3081,
+"sira": 8,
+"tanim": 0.3164,
+"ad": 0.2957,
+"kategori_sira": 1
+},
+"kayseri-yaglamasi": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.3248,
+"sira": 1,
+"tanim": 0.3667,
+"ad": 0.262,
+"kategori_sira": 1
+},
+"testi-kebabi": {
+"katman": "tam",
+"p_yemek": 0.941,
+"benzerlik": 0.3074,
+"sira": 4,
+"tanim": 0.3157,
+"ad": 0.2949,
+"kategori_sira": 2
+},
+"konya-etli-ekmek": {
+"katman": "tam",
+"p_yemek": 0.908,
+"benzerlik": 0.2758,
+"sira": 6,
+"tanim": 0.2896,
+"ad": 0.2551,
+"kategori_sira": 2
+},
+"ankara-tava": {
+"katman": "tam",
+"p_yemek": 0.972,
+"benzerlik": 0.3222,
+"sira": 1,
+"tanim": 0.3652,
+"ad": 0.2576,
+"kategori_sira": 1
+},
+"nevzine": {
+"katman": "tam",
+"p_yemek": 0.886,
+"benzerlik": 0.285,
+"sira": 10,
+"tanim": 0.3103,
+"ad": 0.2471,
+"kategori_sira": 1
+},
+"konya-firin-kebabi": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.3323,
+"sira": 1,
+"tanim": 0.343,
+"ad": 0.3162,
+"kategori_sira": 1
+},
+"yag-mantisi": {
+"katman": "tam",
+"p_yemek": 0.942,
+"benzerlik": 0.3373,
+"sira": 2,
+"tanim": 0.356,
+"ad": 0.3093,
+"kategori_sira": 1
+},
+"sivas-koftesi": {
+"katman": "tam",
+"p_yemek": 0.975,
+"benzerlik": 0.3042,
+"sira": 8,
+"tanim": 0.304,
+"ad": 0.3047,
+"kategori_sira": 2
+},
+"anadolu-kesme-corbasi": {
+"katman": "tam",
+"p_yemek": 0.981,
+"benzerlik": 0.2849,
+"sira": 9,
+"tanim": 0.2927,
+"ad": 0.2732,
+"kategori_sira": 1
+},
+"tahinli-piyaz": {
+"katman": "tam",
+"p_yemek": 0.948,
+"benzerlik": 0.289,
+"sira": 19,
+"tanim": 0.2939,
+"ad": 0.2815,
+"kategori_sira": 1
+},
+"hibes": {
+"katman": "tam",
+"p_yemek": 0.961,
+"benzerlik": 0.2957,
+"sira": 2,
+"tanim": 0.3232,
+"ad": 0.2544,
+"kategori_sira": 2
+},
+"cezerye": {
+"katman": "tam",
+"p_yemek": 0.929,
+"benzerlik": 0.3004,
+"sira": 1,
+"tanim": 0.3403,
+"ad": 0.2406,
+"kategori_sira": 1
+},
+"sicak-humus": {
+"katman": "tam",
+"p_yemek": 0.957,
+"benzerlik": 0.2854,
+"sira": 1,
+"tanim": 0.3079,
+"ad": 0.2517,
+"kategori_sira": 2
+},
+"ev-usulu-iskender": {
+"katman": "tam",
+"p_yemek": 0.9,
+"benzerlik": 0.2997,
+"sira": 6,
+"tanim": 0.283,
+"ad": 0.3247,
+"kategori_sira": 1
+},
+"margherita-pizza": {
+"katman": "tam",
+"p_yemek": 0.856,
+"benzerlik": 0.2857,
+"sira": 1,
+"tanim": 0.2852,
+"ad": 0.2866,
+"kategori_sira": 2
+},
+"kiymali-besamelli-lazanya": {
+"katman": "tam",
+"p_yemek": 0.957,
+"benzerlik": 0.2998,
+"sira": 2,
+"tanim": 0.3401,
+"ad": 0.2393,
+"kategori_sira": 3
+},
+"mantarli-risotto": {
+"katman": "tam",
+"p_yemek": 0.975,
+"benzerlik": 0.3347,
+"sira": 1,
+"tanim": 0.3359,
+"ad": 0.3328,
+"kategori_sira": 1
+},
+"pastirmali-carbonara": {
+"katman": "tam",
+"p_yemek": 0.988,
+"benzerlik": 0.3276,
+"sira": 1,
+"tanim": 0.3196,
+"ad": 0.3396,
+"kategori_sira": 2
+},
+"minestrone-corbasi": {
+"katman": "tam",
+"p_yemek": 0.976,
+"benzerlik": 0.356,
+"sira": 1,
+"tanim": 0.3799,
+"ad": 0.3201,
+"kategori_sira": 1
+},
+"zeytinli-kekikli-focaccia": {
+"katman": "tam",
+"p_yemek": 0.974,
+"benzerlik": 0.373,
+"sira": 1,
+"tanim": 0.3689,
+"ad": 0.3792,
+"kategori_sira": 1
+},
+"patates-gnocchi": {
+"katman": "tam",
+"p_yemek": 0.848,
+"benzerlik": 0.3229,
+"sira": 1,
+"tanim": 0.333,
+"ad": 0.3076,
+"kategori_sira": 2
+},
+"domatesli-bruschetta": {
+"katman": "tam",
+"p_yemek": 0.916,
+"benzerlik": 0.3219,
+"sira": 1,
+"tanim": 0.3164,
+"ad": 0.3301,
+"kategori_sira": 2
+},
+"caprese-salata": {
+"katman": "benzer",
+"p_yemek": 0.961,
+"benzerlik": 0.3646,
+"sira": 1,
+"tanim": 0.3652,
+"ad": 0.3635,
+"kategori_sira": 1
+},
+"penne-arrabbiata": {
+"katman": "tam",
+"p_yemek": 0.96,
+"benzerlik": 0.3083,
+"sira": 1,
+"tanim": 0.2959,
+"ad": 0.3269,
+"kategori_sira": 2
+},
+"firinda-patlican-parmigiana": {
+"katman": "tam",
+"p_yemek": 0.98,
+"benzerlik": 0.3417,
+"sira": 1,
+"tanim": 0.344,
+"ad": 0.3381,
+"kategori_sira": 2
+},
+"cilekli-panna-cotta": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.3091,
+"sira": 1,
+"tanim": 0.2881,
+"ad": 0.3406,
+"kategori_sira": 1
+},
+"sebzeli-frittata": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.3361,
+"sira": 1,
+"tanim": 0.3416,
+"ad": 0.3279,
+"kategori_sira": 2
+},
+"lorlu-limonlu-krep": {
+"katman": "tam",
+"p_yemek": 0.989,
+"benzerlik": 0.2942,
+"sira": 1,
+"tanim": 0.3252,
+"ad": 0.2478,
+"kategori_sira": 1
+},
+"tavuklu-sebzeli-fried-rice": {
+"katman": "tam",
+"p_yemek": 0.936,
+"benzerlik": 0.3216,
+"sira": 1,
+"tanim": 0.3066,
+"ad": 0.344,
+"kategori_sira": 2
+},
+"yer-fistigi-ezmeli-pad-thai": {
+"katman": "tam",
+"p_yemek": 0.92,
+"benzerlik": 0.3376,
+"sira": 1,
+"tanim": 0.3555,
+"ad": 0.3108,
+"kategori_sira": 1
+},
+"firinda-citir-spring-roll": {
+"katman": "tam",
+"p_yemek": 0.955,
+"benzerlik": 0.3488,
+"sira": 1,
+"tanim": 0.3506,
+"ad": 0.3462,
+"kategori_sira": 1
+},
+"galeta-kaplamali-tavuk-katsu": {
+"katman": "tam",
+"p_yemek": 0.918,
+"benzerlik": 0.3178,
+"sira": 1,
+"tanim": 0.3328,
+"ad": 0.2954,
+"kategori_sira": 1
+},
+"tavada-teriyaki-somon": {
+"katman": "tam",
+"p_yemek": 0.966,
+"benzerlik": 0.2804,
+"sira": 1,
+"tanim": 0.3132,
+"ad": 0.2311,
+"kategori_sira": 1
+},
+"kore-usulu-yapiskan-aci-tavuk": {
+"katman": "tam",
+"p_yemek": 0.909,
+"benzerlik": 0.3192,
+"sira": 4,
+"tanim": 0.3296,
+"ad": 0.3037,
+"kategori_sira": 3
+},
+"sebzeli-wok-noodle": {
+"katman": "tam",
+"p_yemek": 0.963,
+"benzerlik": 0.3015,
+"sira": 2,
+"tanim": 0.3035,
+"ad": 0.2986,
+"kategori_sira": 1
+},
+"hindistan-cevizli-tavuk-kori": {
+"katman": "tam",
+"p_yemek": 0.988,
+"benzerlik": 0.3233,
+"sira": 1,
+"tanim": 0.3472,
+"ad": 0.2876,
+"kategori_sira": 1
+},
+"manti-hamurlu-tava-gyoza": {
+"katman": "tam",
+"p_yemek": 0.978,
+"benzerlik": 0.2938,
+"sira": 1,
+"tanim": 0.3047,
+"ad": 0.2776,
+"kategori_sira": 3
+},
+"tatli-eksi-tavuk": {
+"katman": "tam",
+"p_yemek": 0.95,
+"benzerlik": 0.2806,
+"sira": 4,
+"tanim": 0.3013,
+"ad": 0.2495,
+"kategori_sira": 2
+},
+"cin-usulu-sarimsakli-patlican": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.2757,
+"sira": 15,
+"tanim": 0.2971,
+"ad": 0.2437,
+"kategori_sira": 3
+},
+"zencefilli-balli-cay": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.2684,
+"sira": 1,
+"tanim": 0.3135,
+"ad": 0.2008,
+"kategori_sira": 1
+},
+"kiymali-taco": {
+"katman": "tam",
+"p_yemek": 0.844,
+"benzerlik": 0.2979,
+"sira": 1,
+"tanim": 0.303,
+"ad": 0.2903,
+"kategori_sira": 2
+},
+"tavuklu-burrito": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3209,
+"sira": 1,
+"tanim": 0.3279,
+"ad": 0.3105,
+"kategori_sira": 2
+},
+"kasarli-quesadilla": {
+"katman": "tam",
+"p_yemek": 0.88,
+"benzerlik": 0.3205,
+"sira": 1,
+"tanim": 0.324,
+"ad": 0.3152,
+"kategori_sira": 2
+},
+"firinda-nachos": {
+"katman": "tam",
+"p_yemek": 0.961,
+"benzerlik": 0.2751,
+"sira": 1,
+"tanim": 0.2727,
+"ad": 0.2788,
+"kategori_sira": 2
+},
+"chili-con-carne": {
+"katman": "tam",
+"p_yemek": 0.993,
+"benzerlik": 0.3409,
+"sira": 1,
+"tanim": 0.343,
+"ad": 0.3376,
+"kategori_sira": 3
+},
+"guacamole": {
+"katman": "tam",
+"p_yemek": 0.964,
+"benzerlik": 0.3328,
+"sira": 1,
+"tanim": 0.3401,
+"ad": 0.3218,
+"kategori_sira": 1
+},
+"bbq-soslu-firin-tavuk": {
+"katman": "tam",
+"p_yemek": 0.754,
+"benzerlik": 0.3079,
+"sira": 1,
+"tanim": 0.3296,
+"ad": 0.2754,
+"kategori_sira": 1
+},
+"sloppy-joe-sandvic": {
+"katman": "tam",
+"p_yemek": 0.876,
+"benzerlik": 0.3062,
+"sira": 3,
+"tanim": 0.3232,
+"ad": 0.2805,
+"kategori_sira": 1
+},
+"baharatli-patates-wedges": {
+"katman": "tam",
+"p_yemek": 0.905,
+"benzerlik": 0.3348,
+"sira": 1,
+"tanim": 0.3564,
+"ad": 0.3022,
+"kategori_sira": 3
+},
+"kirmizi-lahanali-coleslaw": {
+"katman": "tam",
+"p_yemek": 0.873,
+"benzerlik": 0.3157,
+"sira": 1,
+"tanim": 0.344,
+"ad": 0.2732,
+"kategori_sira": 1
+},
+"meksika-fasulye-misir-salatasi": {
+"katman": "tam",
+"p_yemek": 0.882,
+"benzerlik": 0.3278,
+"sira": 1,
+"tanim": 0.3601,
+"ad": 0.2793,
+"kategori_sira": 2
+},
+"muzlu-ekmek-banana-bread": {
+"katman": "tam",
+"p_yemek": 0.962,
+"benzerlik": 0.307,
+"sira": 1,
+"tanim": 0.3599,
+"ad": 0.2278,
+"kategori_sira": 2
+},
+"new-york-cheesecake": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.3241,
+"sira": 1,
+"tanim": 0.3098,
+"ad": 0.3455,
+"kategori_sira": 1
+},
+"kesme-corbasi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.3198,
+"sira": 4,
+"tanim": 0.3271,
+"ad": 0.3088,
+"kategori_sira": 1
+},
+"tavuklu-eriste-corbasi": {
+"katman": "tam",
+"p_yemek": 0.998,
+"benzerlik": 0.3074,
+"sira": 5,
+"tanim": 0.3228,
+"ad": 0.2844,
+"kategori_sira": 1
+},
+"terbiyeli-balkabagi-corbasi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3064,
+"sira": 1,
+"tanim": 0.3499,
+"ad": 0.2412,
+"kategori_sira": 1
+},
+"pancar-corbasi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.3042,
+"sira": 1,
+"tanim": 0.3352,
+"ad": 0.2578,
+"kategori_sira": 1
+},
+"naneli-bezelye-corbasi": {
+"katman": "tam",
+"p_yemek": 0.977,
+"benzerlik": 0.3194,
+"sira": 2,
+"tanim": 0.3604,
+"ad": 0.2581,
+"kategori_sira": 1
+},
+"sehriyeli-domates-corbasi": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.2938,
+"sira": 8,
+"tanim": 0.3164,
+"ad": 0.2598,
+"kategori_sira": 1
+},
+"kerevizli-elmali-corbasi": {
+"katman": "benzer",
+"p_yemek": 0.999,
+"benzerlik": 0.3064,
+"sira": 2,
+"tanim": 0.3459,
+"ad": 0.2472,
+"kategori_sira": 1
+},
+"terbiyeli-ispanak-corbasi": {
+"katman": "tam",
+"p_yemek": 0.975,
+"benzerlik": 0.296,
+"sira": 8,
+"tanim": 0.3184,
+"ad": 0.2625,
+"kategori_sira": 1
+},
+"bulgurlu-kis-corbasi": {
+"katman": "tam",
+"p_yemek": 0.873,
+"benzerlik": 0.2705,
+"sira": 40,
+"tanim": 0.2847,
+"ad": 0.2491,
+"kategori_sira": 3
+},
+"nohutlu-ezme-corba": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.325,
+"sira": 1,
+"tanim": 0.3528,
+"ad": 0.2834,
+"kategori_sira": 1
+},
+"eristeli-yesil-mercimek-corbasi": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.3204,
+"sira": 2,
+"tanim": 0.3416,
+"ad": 0.2886,
+"kategori_sira": 1
+},
+"kremali-patates-corbasi": {
+"katman": "tam",
+"p_yemek": 0.999,
+"benzerlik": 0.2922,
+"sira": 3,
+"tanim": 0.3318,
+"ad": 0.2329,
+"kategori_sira": 1
+},
+"misir-unlu-peynirli-corba": {
+"katman": "tam",
+"p_yemek": 0.959,
+"benzerlik": 0.297,
+"sira": 4,
+"tanim": 0.3208,
+"ad": 0.2612,
+"kategori_sira": 1
+},
+"kuru-kofte": {
+"katman": "tam",
+"p_yemek": 0.958,
+"benzerlik": 0.3003,
+"sira": 5,
+"tanim": 0.291,
+"ad": 0.3142,
+"kategori_sira": 1
+},
+"dalyan-kofte": {
+"katman": "tam",
+"p_yemek": 0.929,
+"benzerlik": 0.321,
+"sira": 1,
+"tanim": 0.3196,
+"ad": 0.3232,
+"kategori_sira": 1
+},
+"eksili-kofte": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.2939,
+"sira": 3,
+"tanim": 0.2959,
+"ad": 0.291,
+"kategori_sira": 1
+},
+"cop-sis": {
+"katman": "tam",
+"p_yemek": 0.869,
+"benzerlik": 0.2948,
+"sira": 4,
+"tanim": 0.3254,
+"ad": 0.2488,
+"kategori_sira": 1
+},
+"misket-kofte": {
+"katman": "tam",
+"p_yemek": 0.875,
+"benzerlik": 0.3001,
+"sira": 4,
+"tanim": 0.3115,
+"ad": 0.283,
+"kategori_sira": 2
+},
+"sebzeli-kebap-dizmesi": {
+"katman": "tam",
+"p_yemek": 0.708,
+"benzerlik": 0.3122,
+"sira": 1,
+"tanim": 0.3132,
+"ad": 0.3105,
+"kategori_sira": 1
+},
+"sac-kavurma": {
+"katman": "tam",
+"p_yemek": 0.981,
+"benzerlik": 0.3362,
+"sira": 1,
+"tanim": 0.363,
+"ad": 0.2959,
+"kategori_sira": 1
+},
+"ciger-tava": {
+"katman": "tam",
+"p_yemek": 0.911,
+"benzerlik": 0.3017,
+"sira": 2,
+"tanim": 0.3201,
+"ad": 0.2742,
+"kategori_sira": 1
+},
+"kuzu-guvec": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.2838,
+"sira": 36,
+"tanim": 0.2817,
+"ad": 0.2869,
+"kategori_sira": 1
+},
+"et-haslama": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.314,
+"sira": 1,
+"tanim": 0.3472,
+"ad": 0.2642,
+"kategori_sira": 1
+},
+"yogurtlu-kofte-kasesi": {
+"katman": "tam",
+"p_yemek": 0.782,
+"benzerlik": 0.2882,
+"sira": 6,
+"tanim": 0.2839,
+"ad": 0.2947,
+"kategori_sira": 1
+},
+"tepsi-koftesi": {
+"katman": "tam",
+"p_yemek": 0.904,
+"benzerlik": 0.2923,
+"sira": 5,
+"tanim": 0.3035,
+"ad": 0.2756,
+"kategori_sira": 1
+},
+"dana-rosto": {
+"katman": "tam",
+"p_yemek": 0.969,
+"benzerlik": 0.3138,
+"sira": 1,
+"tanim": 0.3376,
+"ad": 0.2781,
+"kategori_sira": 1
+},
+"midye-dolma": {
+"katman": "tam",
+"p_yemek": 0.936,
+"benzerlik": 0.3166,
+"sira": 1,
+"tanim": 0.3347,
+"ad": 0.2893,
+"kategori_sira": 1
+},
+"kuru-patlican-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.918,
+"benzerlik": 0.3311,
+"sira": 1,
+"tanim": 0.3379,
+"ad": 0.3208,
+"kategori_sira": 2
+},
+"kuru-biber-dolmasi": {
+"katman": "benzer",
+"p_yemek": 0.859,
+"benzerlik": 0.3014,
+"sira": 8,
+"tanim": 0.3079,
+"ad": 0.2917,
+"kategori_sira": 2
+},
+"zeytinyagli-lahana-sarmasi": {
+"katman": "komsu",
+"verici": "kiymali-lahana-sarma",
+"tanim_benzerligi": 0.9116
+},
+"etli-pazi-sarmasi": {
+"katman": "benzer",
+"p_yemek": 0.919,
+"benzerlik": 0.3024,
+"sira": 12,
+"tanim": 0.3064,
+"ad": 0.2964,
+"kategori_sira": 2
+},
+"zeytinyagli-pazi-sarmasi": {
+"katman": "komsu",
+"verici": "karalahana-sarmasi",
+"tanim_benzerligi": 0.8071
+},
+"firin-mantar-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.917,
+"benzerlik": 0.3124,
+"sira": 1,
+"tanim": 0.3406,
+"ad": 0.27,
+"kategori_sira": 3
+},
+"etli-domates-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.3186,
+"sira": 10,
+"tanim": 0.2976,
+"ad": 0.3501,
+"kategori_sira": 2
+},
+"zeytinyagli-kabak-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.759,
+"benzerlik": 0.3266,
+"sira": 2,
+"tanim": 0.324,
+"ad": 0.3306,
+"kategori_sira": 1
+},
+"elma-dolmasi": {
+"katman": "komsu",
+"verici": "firinda-elma-tatlisi",
+"tanim_benzerligi": 0.8774
+},
+"misir-unlu-lahana-dolmasi": {
+"katman": "benzer",
+"p_yemek": 0.706,
+"benzerlik": 0.3131,
+"sira": 3,
+"tanim": 0.3147,
+"ad": 0.3108,
+"kategori_sira": 1
+},
+"cilekli-yas-pasta": {
+"katman": "tam",
+"p_yemek": 0.973,
+"benzerlik": 0.2715,
+"sira": 8,
+"tanim": 0.3188,
+"ad": 0.2006,
+"kategori_sira": 1
+},
+"ev-usulu-ekler": {
+"katman": "tam",
+"p_yemek": 0.977,
+"benzerlik": 0.3033,
+"sira": 1,
+"tanim": 0.3572,
+"ad": 0.2224,
+"kategori_sira": 2
+},
+"kakaolu-rulo-pasta": {
+"katman": "tam",
+"p_yemek": 0.973,
+"benzerlik": 0.3113,
+"sira": 2,
+"tanim": 0.3674,
+"ad": 0.2271,
+"kategori_sira": 1
+},
+"salepli-ev-dondurmasi": {
+"katman": "tam",
+"p_yemek": 0.932,
+"benzerlik": 0.3089,
+"sira": 9,
+"tanim": 0.3289,
+"ad": 0.2791,
+"kategori_sira": 2
+},
+"cilekli-ev-dondurmasi": {
+"katman": "tam",
+"p_yemek": 0.898,
+"benzerlik": 0.2834,
+"sira": 1,
+"tanim": 0.3203,
+"ad": 0.228,
+"kategori_sira": 1
+},
+"portakalli-islak-kek": {
+"katman": "tam",
+"p_yemek": 0.982,
+"benzerlik": 0.3482,
+"sira": 1,
+"tanim": 0.3804,
+"ad": 0.3,
+"kategori_sira": 1
+},
+"damla-cikolatali-kek": {
+"katman": "tam",
+"p_yemek": 0.98,
+"benzerlik": 0.3061,
+"sira": 3,
+"tanim": 0.3267,
+"ad": 0.2751,
+"kategori_sira": 1
+},
+"fistikli-kus-yuvasi": {
+"katman": "tam",
+"p_yemek": 0.946,
+"benzerlik": 0.2708,
+"sira": 12,
+"tanim": 0.28,
+"ad": 0.2568,
+"kategori_sira": 1
+},
+"gul-sulu-ev-lokumu": {
+"katman": "tam",
+"p_yemek": 0.962,
+"benzerlik": 0.3215,
+"sira": 1,
+"tanim": 0.3772,
+"ad": 0.238,
+"kategori_sira": 1
+},
+"kaymakli-kuru-kayisi-tatlisi": {
+"katman": "tam",
+"p_yemek": 0.968,
+"benzerlik": 0.3217,
+"sira": 6,
+"tanim": 0.3184,
+"ad": 0.3267,
+"kategori_sira": 2
+},
+"sutlu-nuriye": {
+"katman": "tam",
+"p_yemek": 0.941,
+"benzerlik": 0.291,
+"sira": 11,
+"tanim": 0.321,
+"ad": 0.246,
+"kategori_sira": 1
+},
+"muhallebili-kadayif": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.3004,
+"sira": 2,
+"tanim": 0.3115,
+"ad": 0.2837,
+"kategori_sira": 2
+},
+"cilek-muzlu-meyve-kupu": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.2915,
+"sira": 1,
+"tanim": 0.3293,
+"ad": 0.2346,
+"kategori_sira": 1
+},
+"tuzlu-corek-otlu-cay-kurabiyesi": {
+"katman": "benzer",
+"p_yemek": 0.893,
+"benzerlik": 0.285,
+"sira": 5,
+"tanim": 0.332,
+"ad": 0.2145,
+"kategori_sira": 1
+},
+"peynirli-kurabiye": {
+"katman": "tam",
+"p_yemek": 0.766,
+"benzerlik": 0.284,
+"sira": 14,
+"tanim": 0.291,
+"ad": 0.2734,
+"kategori_sira": 1
+},
+"susamli-cubuk-kraker": {
+"katman": "tam",
+"p_yemek": 0.964,
+"benzerlik": 0.2919,
+"sira": 16,
+"tanim": 0.3132,
+"ad": 0.26,
+"kategori_sira": 1
+},
+"parmesanli-ev-grissinisi": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.3122,
+"sira": 1,
+"tanim": 0.332,
+"ad": 0.2825,
+"kategori_sira": 1
+},
+"milfoy-peynirli-citir-ucgen": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.2796,
+"sira": 6,
+"tanim": 0.301,
+"ad": 0.2474,
+"kategori_sira": 1
+},
+"firinda-elma-cipsi": {
+"katman": "komsu",
+"verici": "firinda-elma-tatlisi",
+"tanim_benzerligi": 0.8081
+},
+"baharatli-kavrulmus-nohut": {
+"katman": "komsu",
+"verici": "salcali-nohut",
+"tanim_benzerligi": 0.8438
+},
+"hurmali-enerji-toplari": {
+"katman": "tam",
+"p_yemek": 0.809,
+"benzerlik": 0.2991,
+"sira": 1,
+"tanim": 0.3633,
+"ad": 0.2029,
+"kategori_sira": 1
+},
+"kakaolu-yulaf-toplari": {
+"katman": "tam",
+"p_yemek": 0.88,
+"benzerlik": 0.3133,
+"sira": 1,
+"tanim": 0.356,
+"ad": 0.2493,
+"kategori_sira": 1
+},
+"tahinli-susamli-halka-kurabiye": {
+"katman": "tam",
+"p_yemek": 0.861,
+"benzerlik": 0.3242,
+"sira": 2,
+"tanim": 0.3635,
+"ad": 0.2651,
+"kategori_sira": 2
+},
+"sucuklu-peynirli-firin-yumurta": {
+"katman": "tam",
+"p_yemek": 0.987,
+"benzerlik": 0.3444,
+"sira": 1,
+"tanim": 0.3713,
+"ad": 0.304,
+"kategori_sira": 1
+},
+"ispanakli-yumurta": {
+"katman": "tam",
+"p_yemek": 0.973,
+"benzerlik": 0.3038,
+"sira": 1,
+"tanim": 0.343,
+"ad": 0.245,
+"kategori_sira": 1
+},
+"klasik-krep": {
+"katman": "tam",
+"p_yemek": 0.99,
+"benzerlik": 0.3414,
+"sira": 2,
+"tanim": 0.3679,
+"ad": 0.3015,
+"kategori_sira": 2
+},
+"mantarli-sahanda-yumurta": {
+"katman": "tam",
+"p_yemek": 0.98,
+"benzerlik": 0.3081,
+"sira": 4,
+"tanim": 0.3379,
+"ad": 0.2634,
+"kategori_sira": 1
+},
+"firinda-sucuklu-patates": {
+"katman": "tam",
+"p_yemek": 0.857,
+"benzerlik": 0.3016,
+"sira": 3,
+"tanim": 0.2944,
+"ad": 0.3123,
+"kategori_sira": 1
+},
+"muzlu-yulaf-pankeki": {
+"katman": "benzer",
+"p_yemek": 0.994,
+"benzerlik": 0.3252,
+"sira": 2,
+"tanim": 0.3809,
+"ad": 0.2418,
+"kategori_sira": 1
+},
+"peynirli-omlet-rulosu": {
+"katman": "tam",
+"p_yemek": 0.947,
+"benzerlik": 0.3307,
+"sira": 4,
+"tanim": 0.3381,
+"ad": 0.3196,
+"kategori_sira": 3
+},
+"findikli-surulebilir-cikolata": {
+"katman": "tam",
+"p_yemek": 0.969,
+"benzerlik": 0.2957,
+"sira": 2,
+"tanim": 0.3269,
+"ad": 0.2488,
+"kategori_sira": 2
+},
+"yumurta-salatali-sandvic": {
+"katman": "tam",
+"p_yemek": 0.939,
+"benzerlik": 0.2956,
+"sira": 1,
+"tanim": 0.3286,
+"ad": 0.2461,
+"kategori_sira": 3
+},
+"avokadolu-kahvalti-tabagi": {
+"katman": "tam",
+"p_yemek": 0.957,
+"benzerlik": 0.2661,
+"sira": 9,
+"tanim": 0.2886,
+"ad": 0.2323,
+"kategori_sira": 1
+},
+"kahvaltilik-zeytin-ezmesi": {
+"katman": "benzer",
+"p_yemek": 0.982,
+"benzerlik": 0.2617,
+"sira": 17,
+"tanim": 0.2688,
+"ad": 0.251,
+"kategori_sira": 1
+},
+"balli-cevizli-yogurt-kasesi": {
+"katman": "tam",
+"p_yemek": 0.985,
+"benzerlik": 0.2814,
+"sira": 2,
+"tanim": 0.2864,
+"ad": 0.2739,
+"kategori_sira": 1
+},
+"humus": {
+"katman": "tam",
+"p_yemek": 0.944,
+"benzerlik": 0.329,
+"sira": 1,
+"tanim": 0.3308,
+"ad": 0.3262,
+"kategori_sira": 1
+},
+"pancarli-yogurt-mezesi": {
+"katman": "tam",
+"p_yemek": 0.833,
+"benzerlik": 0.2868,
+"sira": 9,
+"tanim": 0.2937,
+"ad": 0.2764,
+"kategori_sira": 1
+},
+"yogurtlu-kabak-mezesi": {
+"katman": "tam",
+"p_yemek": 0.724,
+"benzerlik": 0.2876,
+"sira": 3,
+"tanim": 0.3149,
+"ad": 0.2467,
+"kategori_sira": 1
+},
+"yogurtlu-makarna-salatasi": {
+"katman": "tam",
+"p_yemek": 0.914,
+"benzerlik": 0.3102,
+"sira": 2,
+"tanim": 0.3315,
+"ad": 0.2781,
+"kategori_sira": 3
+},
+"rokali-parmesan-salatasi": {
+"katman": "tam",
+"p_yemek": 0.978,
+"benzerlik": 0.3007,
+"sira": 2,
+"tanim": 0.313,
+"ad": 0.2822,
+"kategori_sira": 1
+},
+"izgara-hellim-salatasi": {
+"katman": "benzer",
+"p_yemek": 0.964,
+"benzerlik": 0.2768,
+"sira": 2,
+"tanim": 0.2825,
+"ad": 0.2683,
+"kategori_sira": 1
+},
+"elmali-kirmizi-lahana-salatasi": {
+"katman": "tam",
+"p_yemek": 0.853,
+"benzerlik": 0.2953,
+"sira": 3,
+"tanim": 0.3076,
+"ad": 0.2769,
+"kategori_sira": 1
+},
+"misirli-citir-salata": {
+"katman": "tam",
+"p_yemek": 0.864,
+"benzerlik": 0.3376,
+"sira": 1,
+"tanim": 0.3743,
+"ad": 0.2827,
+"kategori_sira": 1
+},
+"bitter-sicak-cikolata": {
+"katman": "tam",
+"p_yemek": 0.994,
+"benzerlik": 0.2862,
+"sira": 4,
+"tanim": 0.3152,
+"ad": 0.2427,
+"kategori_sira": 2
+},
+"muzlu-cilekli-smoothie": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.3211,
+"sira": 1,
+"tanim": 0.3345,
+"ad": 0.301,
+"kategori_sira": 1
+},
+"karpuz-limonatasi": {
+"katman": "tam",
+"p_yemek": 0.992,
+"benzerlik": 0.281,
+"sira": 2,
+"tanim": 0.3105,
+"ad": 0.2367,
+"kategori_sira": 1
+},
+"adacayi-demleme": {
+"katman": "tam",
+"p_yemek": 0.868,
+"benzerlik": 0.2871,
+"sira": 1,
+"tanim": 0.3245,
+"ad": 0.231,
+"kategori_sira": 1
+},
+"kahveli-milkshake": {
+"katman": "tam",
+"p_yemek": 0.977,
+"benzerlik": 0.3175,
+"sira": 1,
+"tanim": 0.3171,
+"ad": 0.3181,
+"kategori_sira": 1
+},
+"besamelli-sebze-graten": {
+"katman": "tam",
+"p_yemek": 0.92,
+"benzerlik": 0.2828,
+"sira": 6,
+"tanim": 0.3042,
+"ad": 0.2507,
+"kategori_sira": 3
+},
+"nohutlu-ispanakli-tencere": {
+"katman": "tam",
+"p_yemek": 0.988,
+"benzerlik": 0.3106,
+"sira": 7,
+"tanim": 0.3186,
+"ad": 0.2986,
+"kategori_sira": 3
+},
+"patlicanli-soslu-makarna": {
+"katman": "benzer",
+"p_yemek": 0.906,
+"benzerlik": 0.2942,
+"sira": 3,
+"tanim": 0.3101,
+"ad": 0.2705,
+"kategori_sira": 2
+},
+"firinda-peynirli-kabak-sandal": {
+"katman": "tam",
+"p_yemek": 0.944,
+"benzerlik": 0.2925,
+"sira": 18,
+"tanim": 0.3101,
+"ad": 0.2661,
+"kategori_sira": 2
+},
+"cilbir-klasik": {
+"katman": "tam",
+"p_yemek": 0.995,
+"benzerlik": 0.2952,
+"sira": 2,
+"tanim": 0.3357,
+"ad": 0.2344,
+"kategori_sira": 1
+},
+"asure-saray": {
+"katman": "tam",
+"p_yemek": 0.995,
+"benzerlik": 0.3043,
+"sira": 3,
+"tanim": 0.3401,
+"ad": 0.2507,
+"kategori_sira": 2
+},
+"ayva-receli": {
+"katman": "benzer",
+"p_yemek": 0.925,
+"benzerlik": 0.2832,
+"sira": 2,
+"tanim": 0.3057,
+"ad": 0.2495,
+"kategori_sira": 2
+},
+"badem-ezmesi": {
+"katman": "komsu",
+"verici": "un-kurabiyesi",
+"tanim_benzerligi": 0.8584
+},
+"kabak-receli": {
+"katman": "benzer",
+"p_yemek": 0.711,
+"benzerlik": 0.2793,
+"sira": 1,
+"tanim": 0.3105,
+"ad": 0.2324,
+"kategori_sira": 1
+},
+"perde-pilavi": {
+"katman": "komsu",
+"verici": "hamsili-pilav",
+"tanim_benzerligi": 0.8057
+},
+"kavun-dolmasi": {
+"katman": "komsu",
+"verici": "kiymali-kabak-dolmasi",
+"tanim_benzerligi": 0.7603
+},
+"tereyagli-peynirli-eriste": {
+"katman": "komsu",
+"verici": "misir-unlu-peynirli-corba",
+"tanim_benzerligi": 0.7754
+},
+"mercimek-koftesi": {
+"katman": "komsu",
+"verici": "etsiz-cig-kofte",
+"tanim_benzerligi": 0.894
+},
+"kiymali-karnabahar-yemegi": {
+"katman": "komsu",
+"verici": "kuru-fasulye",
+"tanim_benzerligi": 0.7349
+},
+"kiymali-pirasa": {
+"katman": "komsu",
+"verici": "yesil-mercimek-yemegi",
+"tanim_benzerligi": 0.8076
+},
+"patlican-silkme": {
+"katman": "komsu",
+"verici": "cin-usulu-sarimsakli-patlican",
+"tanim_benzerligi": 0.8423
+},
+"zeytinyagli-semizotu": {
+"katman": "komsu",
+"verici": "kiymali-bezelye",
+"tanim_benzerligi": 0.7695
+},
+"zeytinyagli-bakla": {
+"katman": "komsu",
+"verici": "fava",
+"tanim_benzerligi": 0.7832
+},
+"irmik-tatlisi-serbetli": {
+"katman": "benzer",
+"p_yemek": 0.982,
+"benzerlik": 0.2945,
+"sira": 11,
+"tanim": 0.3088,
+"ad": 0.2729,
+"kategori_sira": 1
+},
+"fistikli-burma-kadayif": {
+"katman": "komsu",
+"verici": "fistikli-kus-yuvasi",
+"tanim_benzerligi": 0.7983
+},
+"kazandibi": {
+"katman": "komsu",
+"verici": "kat-kat-pankek-keki",
+"tanim_benzerligi": 0.8066
+},
+"supangle": {
+"katman": "benzer",
+"p_yemek": 0.876,
+"benzerlik": 0.2873,
+"sira": 3,
+"tanim": 0.3123,
+"ad": 0.2499,
+"kategori_sira": 1
+},
+"tavukgogsu": {
+"katman": "komsu",
+"verici": "muhallebili-kadayif",
+"tanim_benzerligi": 0.8579
+},
+"kabak-tatlisi": {
+"katman": "komsu",
+"verici": "portakalli-islak-kek",
+"tanim_benzerligi": 0.7671
+},
+"cevizli-ev-kadayifi": {
+"katman": "komsu",
+"verici": "muhallebili-kadayif",
+"tanim_benzerligi": 0.8257
+},
+"ton-balikli-bowl": {
+"katman": "tam",
+"p_yemek": 0.965,
+"benzerlik": 0.2842,
+"sira": 8,
+"tanim": 0.2937,
+"ad": 0.27,
+"kategori_sira": 1
+},
+"sokak-usulu-nohutlu-tavuk-pilavi": {
+"katman": "tam",
+"p_yemek": 0.884,
+"benzerlik": 0.2875,
+"sira": 10,
+"tanim": 0.3066,
+"ad": 0.2588,
+"kategori_sira": 1
+},
+"bezelyeli-pirinc-pilavi": {
+"katman": "tam",
+"p_yemek": 0.913,
+"benzerlik": 0.2946,
+"sira": 5,
+"tanim": 0.313,
+"ad": 0.2671,
+"kategori_sira": 1
+},
+"mantarli-bulgur-pilavi": {
+"katman": "tam",
+"p_yemek": 0.981,
+"benzerlik": 0.3079,
+"sira": 3,
+"tanim": 0.3237,
+"ad": 0.2842,
+"kategori_sira": 1
+},
+"kavurmali-bulgur-pilavi": {
+"katman": "tam",
+"p_yemek": 0.955,
+"benzerlik": 0.2755,
+"sira": 29,
+"tanim": 0.2766,
+"ad": 0.2739,
+"kategori_sira": 3
+},
+"arpa-sehriyeli-tereyagli-pilav": {
+"katman": "tam",
+"p_yemek": 0.916,
+"benzerlik": 0.2797,
+"sira": 14,
+"tanim": 0.3013,
+"ad": 0.2473,
+"kategori_sira": 1
+},
+"domatesli-kuskus-pilavi": {
+"katman": "tam",
+"p_yemek": 0.911,
+"benzerlik": 0.3118,
+"sira": 17,
+"tanim": 0.3035,
+"ad": 0.3242,
+"kategori_sira": 1
+},
+"artan-pilavdan-pilav-koftesi": {
+"katman": "benzer",
+"p_yemek": 0.942,
+"benzerlik": 0.2896,
+"sira": 8,
+"tanim": 0.3022,
+"ad": 0.2708,
+"kategori_sira": 2
+},
+"beyti-kebabi": {
+"katman": "tam",
+"p_yemek": 0.925,
+"benzerlik": 0.3201,
+"sira": 2,
+"tanim": 0.3333,
+"ad": 0.3003,
+"kategori_sira": 2
+},
+"firinda-limonlu-cipura": {
+"katman": "tam",
+"p_yemek": 0.921,
+"benzerlik": 0.311,
+"sira": 2,
+"tanim": 0.3347,
+"ad": 0.2754,
+"kategori_sira": 1
+},
+"tereyagli-tavada-biftek": {
+"katman": "tam",
+"p_yemek": 0.904,
+"benzerlik": 0.2756,
+"sira": 2,
+"tanim": 0.311,
+"ad": 0.2224,
+"kategori_sira": 1
+},
+"spagetti-bolonez": {
+"katman": "tam",
+"p_yemek": 0.978,
+"benzerlik": 0.3007,
+"sira": 3,
+"tanim": 0.2898,
+"ad": 0.3171,
+"kategori_sira": 1
+},
+"tavuklu-fettuccine-alfredo": {
+"katman": "tam",
+"p_yemek": 0.98,
+"benzerlik": 0.3218,
+"sira": 1,
+"tanim": 0.3364,
+"ad": 0.2998,
+"kategori_sira": 1
+},
+"ev-usulu-tavuklu-ramen": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.3188,
+"sira": 1,
+"tanim": 0.3306,
+"ad": 0.301,
+"kategori_sira": 1
+},
+"balkabagi-corbasi": {
+"katman": "tam",
+"p_yemek": 0.996,
+"benzerlik": 0.3271,
+"sira": 1,
+"tanim": 0.3726,
+"ad": 0.259,
+"kategori_sira": 1
+},
+"erzurum-ketesi": {
+"katman": "tam",
+"p_yemek": 0.952,
+"benzerlik": 0.3009,
+"sira": 5,
+"tanim": 0.3379,
+"ad": 0.2455,
+"kategori_sira": 1
+},
+"kaymakli-ekmek-kadayifi": {
+"katman": "benzer",
+"p_yemek": 0.932,
+"benzerlik": 0.3235,
+"sira": 5,
+"tanim": 0.3345,
+"ad": 0.3071,
+"kategori_sira": 1
+},
+"elmali-tarcinli-turta": {
+"katman": "tam",
+"p_yemek": 0.991,
+"benzerlik": 0.3276,
+"sira": 1,
+"tanim": 0.3755,
+"ad": 0.2559,
+"kategori_sira": 2
+},
+"kakaolu-ev-pudingi": {
+"katman": "tam",
+"p_yemek": 0.981,
+"benzerlik": 0.31,
+"sira": 1,
+"tanim": 0.3538,
+"ad": 0.2444,
+"kategori_sira": 1
+},
+"bayat-ekmek-pudingi": {
+"katman": "benzer",
+"p_yemek": 0.918,
+"benzerlik": 0.274,
+"sira": 15,
+"tanim": 0.2998,
+"ad": 0.2352,
+"kategori_sira": 2
+},
+"visne-serbeti": {
+"katman": "komsu",
+"verici": "cilekli-limonata",
+"tanim_benzerligi": 0.75
+},
+"artan-tavuktan-tavuk-salatasi": {
+"katman": "tam",
+"p_yemek": 0.983,
+"benzerlik": 0.2761,
+"sira": 4,
+"tanim": 0.2964,
+"ad": 0.2456,
+"kategori_sira": 1
+},
+"patatesli-yumurtali-oturtma": {
+"katman": "komsu",
+"verici": "patlican-musakka",
+"tanim_benzerligi": 0.7305
+},
+"cevizli-sucuk": {
+"katman": "tam",
+"p_yemek": 0.779,
+"benzerlik": 0.2973,
+"sira": 1,
+"tanim": 0.3276,
+"ad": 0.2517,
+"kategori_sira": 1
+},
+"sarimsakli-brokoli-sote": {
+"katman": "komsu",
+"verici": "fistikli-kus-yuvasi",
+"tanim_benzerligi": 0.6201
+},
+"hamsi-bugulama": {
+"katman": "tam",
+"p_yemek": 0.81,
+"benzerlik": 0.2845,
+"sira": 2,
+"tanim": 0.3013,
+"ad": 0.2593,
+"kategori_sira": 1
+},
+"hamsili-misir-ekmegi": {
+"katman": "tam",
+"p_yemek": 0.997,
+"benzerlik": 0.281,
+"sira": 14,
+"tanim": 0.2947,
+"ad": 0.2605,
+"kategori_sira": 1
+},
+"pazili-misir-yemegi": {
+"katman": "komsu",
+"verici": "karalahana-diblesi",
+"tanim_benzerligi": 0.7173
+},
+"pazili-ege-boregi": {
+"katman": "tam",
+"p_yemek": 0.819,
+"benzerlik": 0.3143,
+"sira": 7,
+"tanim": 0.3127,
+"ad": 0.3167,
+"kategori_sira": 2
+},
+"icli-kofte-haslama": {
+"katman": "komsu",
+"verici": "eksili-ufak-kofte",
+"tanim_benzerligi": 0.8423
+},
+"anali-kizli": {
+"katman": "tam",
+"p_yemek": 0.945,
+"benzerlik": 0.3134,
+"sira": 21,
+"tanim": 0.322,
+"ad": 0.3005,
+"kategori_sira": 3
+},
+"sebzeli-yumurtali-pirinc-kasesi": {
+"katman": "tam",
+"p_yemek": 0.988,
+"benzerlik": 0.3064,
+"sira": 1,
+"tanim": 0.3359,
+"ad": 0.2622,
+"kategori_sira": 3
+},
+"firin-patates-dolmasi": {
+"katman": "tam",
+"p_yemek": 0.973,
+"benzerlik": 0.3006,
+"sira": 7,
+"tanim": 0.3025,
+"ad": 0.2979,
+"kategori_sira": 3
+},
+"etli-marul-sarmasi": {
+"katman": "tam",
+"p_yemek": 0.727,
+"benzerlik": 0.2796,
+"sira": 7,
+"tanim": 0.3191,
+"ad": 0.2203,
+"kategori_sira": 2
+},
+"ayva-dolmasi": {
+"katman": "komsu",
+"verici": "firin-patates-dolmasi",
+"tanim_benzerligi": 0.8237
+},
+"cevizli-kadayif-dolmasi": {
+"katman": "komsu",
+"verici": "pacanga-boregi",
+"tanim_benzerligi": 0.8818
+},
+"patates-kroketi": {
+"katman": "tam",
+"p_yemek": 0.772,
+"benzerlik": 0.2868,
+"sira": 7,
+"tanim": 0.293,
+"ad": 0.2776,
+"kategori_sira": 3
+},
+"firinda-sogan-halkasi": {
+"katman": "komsu",
+"verici": "patates-kroketi",
+"tanim_benzerligi": 0.7729
+},
+"balli-yulafli-ev-granolasi": {
+"katman": "komsu",
+"verici": "tek-kasede-yulafli-muzlu-kek",
+"tanim_benzerligi": 0.689
+},
+"labneli-meyveli-kahvalti-kasesi": {
+"katman": "tam",
+"p_yemek": 0.972,
+"benzerlik": 0.3144,
+"sira": 6,
+"tanim": 0.3149,
+"ad": 0.3135,
+"kategori_sira": 2
+},
+"fava": {
+"katman": "benzer",
+"p_yemek": 0.903,
+"benzerlik": 0.2551,
+"sira": 3,
+"tanim": 0.2615,
+"ad": 0.2456,
+"kategori_sira": 1
+},
+"muhammara": {
+"katman": "tam",
+"p_yemek": 0.917,
+"benzerlik": 0.2889,
+"sira": 1,
+"tanim": 0.3074,
+"ad": 0.2612,
+"kategori_sira": 1
+},
+"atom-mezesi": {
+"katman": "tam",
+"p_yemek": 0.895,
+"benzerlik": 0.3055,
+"sira": 1,
+"tanim": 0.3447,
+"ad": 0.2466,
+"kategori_sira": 3
+},
+"kozlenmis-biber-mezesi": {
+"katman": "tam",
+"p_yemek": 0.848,
+"benzerlik": 0.3124,
+"sira": 1,
+"tanim": 0.3347,
+"ad": 0.2788,
+"kategori_sira": 3
+},
+"cevizli-gavurdagi": {
+"katman": "tam",
+"p_yemek": 0.801,
+"benzerlik": 0.2898,
+"sira": 7,
+"tanim": 0.3054,
+"ad": 0.2664,
+"kategori_sira": 1
+},
+"etsiz-sebzeli-guvec": {
+"katman": "tam",
+"p_yemek": 0.988,
+"benzerlik": 0.3165,
+"sira": 3,
+"tanim": 0.3115,
+"ad": 0.324,
+"kategori_sira": 3
+},
+"kremali-mantar-sote": {
+"katman": "tam",
+"p_yemek": 0.943,
+"benzerlik": 0.3027,
+"sira": 1,
+"tanim": 0.3401,
+"ad": 0.2466,
+"kategori_sira": 1
+},
+"baharatli-karnabahar-izgara": {
+"katman": "komsu",
+"verici": "besamelli-sebze-graten",
+"tanim_benzerligi": 0.6743
+},
+"mucadara": {
+"katman": "tam",
+"p_yemek": 0.975,
+"benzerlik": 0.299,
+"sira": 7,
+"tanim": 0.311,
+"ad": 0.281,
+"kategori_sira": 1
+},
+"sulu-kuru-borulce": {
+"katman": "benzer",
+"p_yemek": 0.974,
+"benzerlik": 0.2587,
+"sira": 24,
+"tanim": 0.2888,
+"ad": 0.2136,
+"kategori_sira": 1
+},
+"etli-bamya-yemegi": {
+"katman": "benzer",
+"p_yemek": 0.977,
+"benzerlik": 0.3204,
+"sira": 2,
+"tanim": 0.3223,
+"ad": 0.3176,
+"kategori_sira": 1
+},
+"ev-yapimi-boza": {
+"katman": "tam",
+"p_yemek": 0.986,
+"benzerlik": 0.3082,
+"sira": 3,
+"tanim": 0.3457,
+"ad": 0.252,
+"kategori_sira": 1
+}
+}

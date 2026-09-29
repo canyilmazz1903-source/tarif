@@ -1,3 +1,4 @@
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { useRouter } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { FlatList, Pressable, ScrollView, TextInput, View } from 'react-native';
@@ -41,6 +42,8 @@ const MALZEME_SEKMELERI: Array<{ key: Malzeme['kategori'][]; ad: string }> = [
 type Mod = 'ara' | 'dolap';
 
 const BESLENMELER: BeslenmeEtiketi[] = ['vegan', 'vejetaryen', 'glutensiz', 'laktozsuz'];
+/** Boş arama ekranında tek dokunuşla doldurulan öneriler (en çok aranan ev yemekleri). */
+const POPULER_ARAMALAR = ['mercimek', 'tavuk', 'köfte', 'makarna', 'börek', 'patlıcan', 'kek', 'pilav'];
 const SURELER = [20, 40, 60] as const;
 const ZORLUKLAR: Zorluk[] = ['kolay', 'orta', 'zor'];
 
@@ -131,6 +134,11 @@ export default function Ara() {
   const tarifler = useTarifler();
 
   const sonuclar = useMemo(() => tarifAra(tarifler, sorgu, filtre), [tarifler, sorgu, filtre]);
+  const filtreAktif =
+    filtre.kategori != null ||
+    filtre.maksSureDk != null ||
+    filtre.zorluk != null ||
+    (filtre.beslenme?.length ?? 0) > 0;
 
   // Canlı daraltma: seçilen malzemelerin TAMAMINI kullanan tarifler.
   // Artan modunda israf-önleme etiketlileri öne alan eski sıralama korunur.
@@ -153,24 +161,47 @@ export default function Ara() {
     <Ekran>
       <View style={{ padding: Bosluk.l, gap: Bosluk.m }}>
         <Yazi varyant="devBaslik">Ara</Yazi>
-        <TextInput
-          value={sorgu}
-          onChangeText={setSorgu}
-          placeholder={mod === 'ara' ? 'Tarif veya malzeme ara…' : 'Malzeme ara ve dolabına ekle…'}
-          placeholderTextColor={palet.metinIkincil}
-          accessibilityLabel="Arama çubuğu"
+        <View
           style={{
+            flexDirection: 'row',
+            alignItems: 'center',
             backgroundColor: palet.kart,
             borderRadius: Yaricap.m,
             borderWidth: 1,
             borderColor: palet.cizgi,
-            paddingHorizontal: Bosluk.l,
+            paddingLeft: Bosluk.m,
             minHeight: 48,
-            color: palet.metin,
-            fontFamily: Font.govde,
-            fontSize: 15,
           }}
-        />
+        >
+          <Ionicons name="search" size={20} color={palet.metinIkincil} />
+          <TextInput
+            value={sorgu}
+            onChangeText={setSorgu}
+            placeholder={mod === 'ara' ? 'Tarif veya malzeme ara…' : 'Malzeme ara ve dolabına ekle…'}
+            placeholderTextColor={palet.metinIkincil}
+            accessibilityLabel="Arama çubuğu"
+            returnKeyType="search"
+            autoCorrect={false}
+            style={{
+              flex: 1,
+              paddingHorizontal: Bosluk.s,
+              minHeight: 48,
+              color: palet.metin,
+              fontFamily: Font.govde,
+              fontSize: 15,
+            }}
+          />
+          {sorgu.length > 0 ? (
+            <Pressable
+              accessibilityRole="button"
+              accessibilityLabel="Aramayı temizle"
+              onPress={() => setSorgu('')}
+              style={{ width: 44, height: 48, alignItems: 'center', justifyContent: 'center' }}
+            >
+              <Ionicons name="close-circle" size={20} color={palet.metinIkincil} />
+            </Pressable>
+          ) : null}
+        </View>
         <View style={{ flexDirection: 'row', gap: Bosluk.s }}>
           <Cip baslik="Tarif Ara" secili={mod === 'ara'} onPress={() => setMod('ara')} />
           <Cip baslik="Dolapta Ne Var" secili={mod === 'dolap'} onPress={() => setMod('dolap')} />
@@ -185,6 +216,18 @@ export default function Ara() {
           showsVerticalScrollIndicator={false}
           ListHeaderComponent={
             <View>
+              {sorgu.trim() === '' && !filtreAktif ? (
+                <View style={{ gap: Bosluk.s, paddingBottom: Bosluk.l }}>
+                  <Yazi varyant="etiket" renk="metinIkincil">
+                    Popüler aramalar
+                  </Yazi>
+                  <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: Bosluk.s }}>
+                    {POPULER_ARAMALAR.map((p) => (
+                      <Cip key={p} baslik={p} onPress={() => setSorgu(p)} />
+                    ))}
+                  </View>
+                </View>
+              ) : null}
               {sorgu.trim() === '' ? <KategoriIzgara /> : null}
               <ScrollView
                 horizontal
@@ -238,6 +281,25 @@ export default function Ara() {
                 />
               ))}
               </ScrollView>
+              {sorgu.trim() !== '' || filtreAktif ? (
+                <View style={{ flexDirection: 'row', alignItems: 'center', paddingBottom: Bosluk.m }}>
+                  <Yazi varyant="altBaslik" style={{ flex: 1 }} accessibilityLiveRegion="polite">
+                    {sonuclar.length} tarif
+                  </Yazi>
+                  {filtreAktif ? (
+                    <Pressable
+                      accessibilityRole="button"
+                      accessibilityLabel="Filtreleri temizle"
+                      onPress={() => setFiltre({})}
+                      hitSlop={10}
+                    >
+                      <Yazi varyant="etiket" renk="birincil">
+                        Filtreleri temizle
+                      </Yazi>
+                    </Pressable>
+                  ) : null}
+                </View>
+              ) : null}
             </View>
           }
           renderItem={({ item }) => <TarifKarti tarif={item} />}

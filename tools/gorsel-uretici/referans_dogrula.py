@@ -108,7 +108,7 @@ def main():
             kalanlar.append(s)
 
     with open(LISANS_CSV, "w", encoding="utf-8", newline="") as f:
-        alanlar = ["slug", "kaynak_url", "yazar", "lisans", "kaynak", "tarih"]
+        alanlar = ["slug", "kaynak_url", "yazar", "lisans", "kaynak", "tarih", "katman", "skor"]
         w = csv.DictWriter(f, fieldnames=alanlar)
         w.writeheader()
         for s in sorted(kalanlar, key=lambda x: x["slug"]):

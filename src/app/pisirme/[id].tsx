@@ -375,7 +375,7 @@ export default function PisirmeModu() {
                 </Yazi>
               </View>
               <View style={{ width: 84 }}>
-                <Kapak tarif={tarif} boy={84} />
+                <Kapak tarif={tarif} oran={1} />
               </View>
             </View>
 

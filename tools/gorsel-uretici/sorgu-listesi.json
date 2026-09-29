@@ -2,2501 +2,3676 @@
  {
   "slug": "tas-kebabi",
   "tr": "Tas Kebabı",
-  "en": "tender beef cubes and carrot potato chunks in glossy tomato gravy"
+  "en": "tender beef cubes and carrot potato chunks in glossy tomato gravy",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kısık ateşte ağır ağır pişen, salçalı suyuyla lokum gibi kuşbaşı et"
  },
  {
   "slug": "orman-kebabi",
   "tr": "Orman Kebabı",
-  "en": "chunky lamb stew with green peas"
+  "en": "chunky lamb stew with green peas",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bezelye, havuç ve patatesle zenginleşen sulu kuşbaşı; tam bir kış klasiği"
  },
  {
   "slug": "et-sote",
   "tr": "Et Sote",
-  "en": "sauteed beef strips with green peppers"
+  "en": "sauteed beef strips with green peppers",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bol biberli, domatesli ve kekik kokulu; tavada hızlıca toparlanan akşam kurtarıcısı"
  },
  {
   "slug": "ali-nazik",
   "tr": "Ali Nazik",
-  "en": "mound of spiced minced lamb over a smoky eggplant puree bed"
+  "en": "mound of spiced minced lamb over a smoky eggplant puree bed",
+  "kategori": "ana-yemek",
+  "altBaslik": "Közlenmiş patlıcanlı yoğurt yatağında tereyağlı kıyma; Gaziantep usulü şölen"
  },
  {
   "slug": "kadinbudu-kofte",
   "tr": "Kadınbudu Köfte",
-  "en": "oval golden fried meat patties with light egg coating"
+  "en": "oval golden fried meat patties with light egg coating",
+  "kategori": "ana-yemek",
+  "altBaslik": "Pirinçli iç harcı yumurtaya bulanıp kızaran, dışı çıtır içi yumuşak saray köftesi"
  },
  {
   "slug": "terbiyeli-sulu-kofte",
   "tr": "Terbiyeli Sulu Köfte",
-  "en": "small meatballs and diced potatoes in pale lemony egg broth"
+  "en": "small meatballs and diced potatoes in pale lemony egg broth",
+  "kategori": "ana-yemek",
+  "altBaslik": "Limonlu yumurta terbiyesiyle kadife kıvamında, kaşık kaşık içilen köfte yemeği"
  },
  {
   "slug": "kislik-sebzeli-guvec",
   "tr": "Kışlık Sebzeli Güveç",
-  "en": "winter vegetable casserole with potato"
+  "en": "winter vegetable casserole with potato",
+  "kategori": "ana-yemek",
+  "altBaslik": "Pırasa, kereviz ve kök sebzelerle fırında ağır pişen kuşbaşılı kış güveci"
  },
  {
   "slug": "kagit-kebabi",
   "tr": "Kağıt Kebabı",
-  "en": "lamb cubes with peppers"
+  "en": "lamb cubes with peppers",
+  "kategori": "ana-yemek",
+  "altBaslik": "Yağlı kağıda sarılıp fırında kendi buharında pişen sebzeli kuşbaşı bohçası"
  },
  {
   "slug": "patlican-musakka",
   "tr": "Patlıcan Musakka",
-  "en": "layered fried eggplant slices with minced meat and red tomato sauce in a baking dish"
+  "en": "layered fried eggplant slices with minced meat and red tomato sauce in a baking dish",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kızarmış patlıcan dilimleri üzerine kıymalı domates soslu, fırın tamamlamalı klasik"
  },
  {
   "slug": "kiymali-bezelye",
   "tr": "Kıymalı Bezelye",
-  "en": "green pea stew with minced meat and diced carrots in light tomato sauce"
+  "en": "green pea stew with minced meat and diced carrots in light tomato sauce",
+  "kategori": "ana-yemek",
+  "altBaslik": "Havuçlu, salçalı ve bol suyuyla ekmek banarak yenen en tatlı ev yemeği"
  },
  {
   "slug": "kiymali-ispanak",
   "tr": "Kıymalı Ispanak",
-  "en": "dark green spinach cooked with minced meat and rice"
+  "en": "dark green spinach cooked with minced meat and rice",
+  "kategori": "ana-yemek",
+  "altBaslik": "Pirinçli, kıymalı klasik ıspanak yemeği; sarımsaklı yoğurduyla efsane ikili"
  },
  {
   "slug": "firinda-kofte-patates",
   "tr": "Fırında Köfte Patates",
-  "en": "oven tray of browned meatballs and golden potato wedges in tomato sauce with green peppers"
+  "en": "oven tray of browned meatballs and golden potato wedges in tomato sauce with green peppers",
+  "kategori": "ana-yemek",
+  "altBaslik": "Domates soslu tepside yan yana dizilen köfte ve patates; tek tepsiyle tam sofra"
  },
  {
   "slug": "arnavut-cigeri",
   "tr": "Arnavut Ciğeri",
-  "en": "crispy fried liver cubes piled on a rustic plate with raw red onion rings and parsley"
+  "en": "crispy fried liver cubes piled on a rustic plate with raw red onion rings and parsley",
+  "kategori": "ana-yemek",
+  "altBaslik": "Una bulanıp kızgın yağda saniyelerle pişen küp ciğer; sumaklı soğan şart"
  },
  {
   "slug": "sebzeli-tavuk-guvec",
   "tr": "Sebzeli Tavuk Güveç",
-  "en": "chicken pieces with peppers"
+  "en": "chicken pieces with peppers",
+  "kategori": "ana-yemek",
+  "altBaslik": "Mantar, biber ve patatesle fırında pişen sulu tavuk güveci; kaşık kaşık sos"
  },
  {
   "slug": "tavuklu-sebzeli-sote",
   "tr": "Tavuklu Sebzeli Sote",
-  "en": "sauteed chicken cubes with colorful red and green pepper strips and tomatoes"
+  "en": "sauteed chicken cubes with colorful red and green pepper strips and tomatoes",
+  "kategori": "ana-yemek",
+  "altBaslik": "Renkli biberler ve mantarla yüksek ateşte diri diri sotelenen tavuk göğsü"
  },
  {
   "slug": "karniyarik",
   "tr": "Karnıyarık",
-  "en": "whole roasted eggplant split open and stuffed with minced meat"
+  "en": "whole roasted eggplant split open and stuffed with minced meat",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kızarmış patlıcanın kıymalı iç harçla buluştuğu, yaz sofralarının vazgeçilmez klasiği"
  },
  {
   "slug": "kuru-fasulye",
   "tr": "Etli Kuru Fasulye",
-  "en": "white beans and small beef chunks in rich red tomato gravy"
+  "en": "white beans and small beef chunks in rich red tomato gravy",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tek tencerede pişen, salçalı ve bol tane etli; pilavla efsane olan lokanta usulü klasik"
  },
  {
   "slug": "izmir-kofte",
   "tr": "İzmir Köfte",
-  "en": "oblong meatballs with potato wedges"
+  "en": "oblong meatballs with potato wedges",
+  "kategori": "ana-yemek",
+  "altBaslik": "Fırında salçalı sosta pişen köfte, patates ve biberle; tepsisiyle sofraya gelen ev klasiği"
  },
  {
   "slug": "hunkar-begendi",
   "tr": "Hünkar Beğendi",
-  "en": "chunks of braised beef in tomato gravy served over a small bed of pale eggplant puree"
+  "en": "chunks of braised beef in tomato gravy served over a small bed of pale eggplant puree",
+  "kategori": "ana-yemek",
+  "altBaslik": "Közlenmiş patlıcanlı kaşarlı beğendi üzerinde tas kebabı; saray mutfağının gözdesi"
  },
  {
   "slug": "etli-nohut",
   "tr": "Etli Nohut Yemeği",
-  "en": "chickpea stew with beef cubes in red tomato broth"
+  "en": "chickpea stew with beef cubes in red tomato broth",
+  "kategori": "ana-yemek",
+  "altBaslik": "Lokanta usulü, bol salçalı tek tencere yemeği; yanına pirinç pilavıyla tam bir öğün"
  },
  {
   "slug": "tavuk-sote",
   "tr": "Tavuk Sote",
-  "en": "chicken breast cubes sauteed with tomatoes"
+  "en": "chicken breast cubes sauteed with tomatoes",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bol sebzeli, kekikli pratik tavuk sote; hafta içi akşamlarının kurtarıcısı"
  },
  {
   "slug": "firinda-tavuk-but-patatesli",
   "tr": "Fırında Tavuk But (Patatesli)",
-  "en": "golden roasted chicken drumsticks with seasoned potato wedges and carrot pieces on an oven tray"
+  "en": "golden roasted chicken drumsticks with seasoned potato wedges and carrot pieces on an oven tray",
+  "kategori": "ana-yemek",
+  "altBaslik": "Salçalı yoğurtlu sosla marine edilen butlar patateslerle tek tepside; pratik ve doyurucu"
  },
  {
   "slug": "hamsi-tava",
   "tr": "Hamsi Tava",
-  "en": "small anchovies fried golden in cornmeal"
+  "en": "small anchovies fried golden in cornmeal",
+  "kategori": "ana-yemek",
+  "altBaslik": "Mısır ununa bulanıp çıtır kızaran Karadeniz klasiği; yanında bol limon ve soğan piyazı"
  },
  {
   "slug": "hasanpasa-koftesi",
   "tr": "Hasanpaşa Köftesi",
-  "en": "round baked meatballs on a tray"
+  "en": "round baked meatballs on a tray",
+  "kategori": "ana-yemek",
+  "altBaslik": "Patates püresi yuvalı, kaşarlı fırın köftesi; sunumuyla sofraya yakışan Osmanlı mirası"
  },
  {
   "slug": "patatesli-yumurtali-oturtma",
   "tr": "Patatesli Yumurtalı Oturtma",
-  "en": "baked casserole of potato slices and minced meat topped with boiled egg slices and tomato sauce"
+  "en": "baked casserole of potato slices and minced meat topped with boiled egg slices and tomato sauce",
+  "kategori": "ana-yemek",
+  "altBaslik": "Artan haşlanmış patatesleri kıymalı harç ve yumurtayla fırında değerlendiren tepsi yemeği"
  },
  {
   "slug": "sade-pirinc-pilavi",
   "tr": "Sade Pirinç Pilavı",
-  "en": "fluffy white buttered rice pilaf shaped in a neat mound on a plate"
+  "en": "fluffy white buttered rice pilaf shaped in a neat mound on a plate",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tane tane, tereyağlı klasik pilav; ölçüsü ve demlenmesiyle mutfağın temel dersi"
  },
  {
   "slug": "ekmek-koftesi",
   "tr": "Ekmek Köftesi",
-  "en": "soft golden pan-fried meat patties stacked on a rustic plate with parsley and tomato garnish"
+  "en": "soft golden pan-fried meat patties stacked on a rustic plate with parsley and tomato garnish",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bayat ekmeği çöpe atmayan, salçalı sosuyla ana yemek olan israf önleyici lezzet"
  },
  {
   "slug": "iskembe-corbasi",
   "tr": "İşkembe Çorbası",
-  "en": "creamy white tripe soup with red pepper butter drizzle"
+  "en": "creamy white tripe soup with red pepper butter drizzle",
+  "kategori": "corba",
+  "altBaslik": "Sarımsaklı sirkesiyle gece yarısı klasiği; terbiyesi kesilmeden, lokanta kıvamında"
  },
  {
   "slug": "dugun-corbasi",
   "tr": "Düğün Çorbası",
-  "en": "creamy pale lemony lamb soup with swirls of red paprika butter on top"
+  "en": "creamy pale lemony lamb soup with swirls of red paprika butter on top",
+  "kategori": "corba",
+  "altBaslik": "Kuzu etli, yoğurt terbiyeli ve kızgın biberli yağıyla Anadolu düğünlerinin baş tacı"
  },
  {
   "slug": "mahluta-corbasi",
   "tr": "Mahluta Çorbası",
-  "en": "thick orange-red lentil and bulgur soup with dried mint flecks"
+  "en": "thick orange-red lentil and bulgur soup with dried mint flecks",
+  "kategori": "corba",
+  "altBaslik": "Mercimekle bulgurun buluştuğu, naneli ve salçalı Güneydoğu klasiği"
  },
  {
   "slug": "arabasi-corbasi",
   "tr": "Arabaşı Çorbası",
-  "en": "spicy red chicken soup in a bowl served with soft white jelly-like dough cubes on a plate beside"
+  "en": "spicy red chicken soup in a bowl served with soft white jelly-like dough cubes on a plate beside",
+  "kategori": "corba",
+  "altBaslik": "Bol tavuklu, acılı çorbanın yanında kayan hamur lokmalarıyla İç Anadolu geleneği"
  },
  {
   "slug": "kremali-mantar-corbasi",
   "tr": "Kremalı Mantar Çorbası",
-  "en": "creamy pale beige mushroom soup with sliced mushrooms and cream swirl"
+  "en": "creamy pale beige mushroom soup with sliced mushrooms and cream swirl",
+  "kategori": "corba",
+  "altBaslik": "Tereyağında sotelenmiş mantarların kadife kıvamlı, restoran usulü hali"
  },
  {
   "slug": "brokoli-corbasi",
   "tr": "Brokoli Çorbası",
-  "en": "smooth soft green broccoli soup with cream swirl and tiny broccoli floret on top"
+  "en": "smooth soft green broccoli soup with cream swirl and tiny broccoli floret on top",
+  "kategori": "corba",
+  "altBaslik": "Patatesle kıvam alan, göz alıcı yeşil renkte hafif bir kış çorbası"
  },
  {
   "slug": "sebze-corbasi",
   "tr": "Sebze Çorbası",
-  "en": "chunky vegetable soup with diced carrots"
+  "en": "chunky vegetable soup with diced carrots",
+  "kategori": "corba",
+  "altBaslik": "Mevsim sebzeleriyle rengarenk, hafif ve tamamen bitkisel bir günlük çorba"
  },
  {
   "slug": "levrekli-balik-corbasi",
   "tr": "Levrekli Balık Çorbası",
-  "en": "creamy lemony fish soup with white sea bass chunks"
+  "en": "creamy lemony fish soup with white sea bass chunks",
+  "kategori": "corba",
+  "altBaslik": "Sebzeli, limonlu ve terbiyeli; Ege sahil lokantalarının incelikli klasiği"
  },
  {
   "slug": "terbiyeli-tavuk-suyu-corbasi",
   "tr": "Terbiyeli Tavuk Suyu Çorbası",
-  "en": "pale yellow chicken broth soup thickened with egg and lemon"
+  "en": "pale yellow chicken broth soup thickened with egg and lemon",
+  "kategori": "corba",
+  "altBaslik": "Kemikli tavuktan çekilen öz suyun limonlu terbiyeyle şifa niyetine hali"
  },
  {
   "slug": "yogurtlu-eriste-corbasi",
   "tr": "Yoğurtlu Erişte Çorbası",
-  "en": "white yogurt soup with short homemade noodles and dried mint butter drizzle"
+  "en": "white yogurt soup with short homemade noodles and dried mint butter drizzle",
+  "kategori": "corba",
+  "altBaslik": "Nohutlu, naneli tereyağlı; yüksük çorbasının pratik ev hali"
  },
  {
   "slug": "kerevizli-kis-corbasi",
   "tr": "Kerevizli Kış Çorbası",
-  "en": "creamy ivory celeriac soup with cream swirl and fresh dill sprinkle"
+  "en": "creamy ivory celeriac soup with cream swirl and fresh dill sprinkle",
+  "kategori": "corba",
+  "altBaslik": "Kereviz, havuç ve patatesin limonla aydınlanan, içini ısıtan kış klasiği"
  },
  {
   "slug": "tutmac-corbasi",
   "tr": "Tutmaç Çorbası",
-  "en": "yogurt soup with tiny pasta squares and green lentils"
+  "en": "yogurt soup with tiny pasta squares and green lentils",
+  "kategori": "corba",
+  "altBaslik": "Yeşil mercimek ve erişteli, sarımsaklı yoğurtla asırlık bir Anadolu mirası"
  },
  {
   "slug": "mercimek-corbasi",
   "tr": "Mercimek Çorbası",
-  "en": "red lentil soup"
+  "en": "red lentil soup",
+  "kategori": "corba",
+  "altBaslik": "Lokanta kıvamında, ipek gibi süzme kırmızı mercimek çorbası"
  },
  {
   "slug": "ezogelin-corbasi",
   "tr": "Ezogelin Çorbası",
-  "en": "orange-red lentil and bulgur soup speckled with dried mint and red pepper flakes"
+  "en": "orange-red lentil and bulgur soup speckled with dried mint and red pepper flakes",
+  "kategori": "corba",
+  "altBaslik": "Bol naneli, salçalı ve pul biberli efsane Antep çorbası"
  },
  {
   "slug": "yayla-corbasi",
   "tr": "Yayla Çorbası",
-  "en": "white yogurt and rice soup with red dried mint butter drizzle on top"
+  "en": "white yogurt and rice soup with red dried mint butter drizzle on top",
+  "kategori": "corba",
+  "altBaslik": "Naneli tereyağı sosuyla taçlanan, mideye dost yoğurtlu pirinç çorbası"
  },
  {
   "slug": "tarhana-corbasi",
   "tr": "Tarhana Çorbası",
-  "en": "warm reddish-orange tarhana grain soup with melted butter sheen and mint flecks"
+  "en": "warm reddish-orange tarhana grain soup with melted butter sheen and mint flecks",
+  "kategori": "corba",
+  "altBaslik": "Anadolu kışlarının şifa deposu; ev tarhanasıyla mis kokulu bir klasik"
  },
  {
   "slug": "domates-corbasi",
   "tr": "Domates Çorbası",
-  "en": "smooth bright red tomato soup topped with grated cheese and basil leaf"
+  "en": "smooth bright red tomato soup topped with grated cheese and basil leaf",
+  "kategori": "corba",
+  "altBaslik": "Közlenmiş tadında taze domateslerle, kaşar peynirli klasik lezzet"
  },
  {
   "slug": "sehriyeli-tavuk-corbasi",
   "tr": "Şehriyeli Tavuk Çorbası",
-  "en": "golden chicken soup with tiny orzo pasta and shredded chicken"
+  "en": "golden chicken soup with tiny orzo pasta and shredded chicken",
+  "kategori": "corba",
+  "altBaslik": "Kendi suyuyla pişen tavuk ve tel şehriyeyle içini ısıtan şifa çorbası"
  },
  {
   "slug": "karnabahar-corbasi",
   "tr": "Karnabahar Çorbası",
-  "en": "velvety ivory cauliflower soup with cream swirl and small roasted floret on top"
+  "en": "velvety ivory cauliflower soup with cream swirl and small roasted floret on top",
+  "kategori": "corba",
+  "altBaslik": "Kadife dokulu, sütlü ve hafif; kış sofralarının zarif çorbası"
  },
  {
   "slug": "sarimsakli-tirit-corbasi",
   "tr": "Sarımsaklı Tirit Çorbası",
-  "en": "garlic broth soup poured over toasted bread cubes"
+  "en": "garlic broth soup poured over toasted bread cubes",
+  "kategori": "corba",
+  "altBaslik": "Bayat ekmeği taçlandıran, salçalı ve sarımsaklı israf önleyici lezzet"
  },
  {
   "slug": "klasik-turk-kahvesi",
   "tr": "Klasik Türk Kahvesi",
-  "en": "Turkish coffee with thick brown foam in a small ornate porcelain cup"
+  "en": "Turkish coffee with thick brown foam in a small ornate porcelain cup",
+  "kategori": "icecek",
+  "altBaslik": "Soğuk suyla başlayan, bol köpüklü ve telvesi dibinde duran geleneksel pişirme"
  },
  {
   "slug": "damla-sakizli-turk-kahvesi",
   "tr": "Damla Sakızlı Türk Kahvesi",
-  "en": "foamy Turkish coffee in a small white cup on a saucer with a glass of water beside"
+  "en": "foamy Turkish coffee in a small white cup on a saucer with a glass of water beside",
+  "kategori": "icecek",
+  "altBaslik": "Cezvede eriyen minik sakız taneleriyle hafif reçineli, kokulu bir fincan"
  },
  {
   "slug": "sutlu-turk-kahvesi",
   "tr": "Sütlü Türk Kahvesi",
-  "en": "light caramel-brown milky Turkish coffee with soft foam in a small decorated cup on a saucer"
+  "en": "light caramel-brown milky Turkish coffee with soft foam in a small decorated cup on a saucer",
+  "kategori": "icecek",
+  "altBaslik": "Su yerine sütle pişen, kadifemsi içimli ve yumuşak telveli fincan"
  },
  {
   "slug": "dibek-tarzi-kahve",
   "tr": "Dibek Tarzı Kahve",
-  "en": "extra creamy frothy stone-ground coffee in a rustic ceramic cup with thick pale foam layer"
+  "en": "extra creamy frothy stone-ground coffee in a rustic ceramic cup with thick pale foam layer",
+  "kategori": "icecek",
+  "altBaslik": "Kalın öğütülmüş kahveyle pişen, yoğun gövdeli ve az telveli yudum"
  },
  {
   "slug": "salep",
   "tr": "Salep",
-  "en": "creamy white hot milk drink dusted with cinnamon in a warm mug"
+  "en": "creamy white hot milk drink dusted with cinnamon in a warm mug",
+  "kategori": "icecek",
+  "altBaslik": "Sütle koyulaşan, üzeri bol tarçınlı, kış akşamlarının kadife içeceği"
  },
  {
   "slug": "tarcinli-kis-cayi",
   "tr": "Tarçınlı Kış Çayı",
-  "en": "amber winter tea with apple slices"
+  "en": "amber winter tea with apple slices",
+  "kategori": "icecek",
+  "altBaslik": "Ihlamur, taze zencefil ve tarçınla demlenen, balla tatlanan boğaz dostu"
  },
  {
   "slug": "kusburnu-cayi",
   "tr": "Kuşburnu Çayı",
-  "en": "deep coral-red rosehip tea in a clear glass cup with small red rosehip berries beside"
+  "en": "deep coral-red rosehip tea in a clear glass cup with small red rosehip berries beside",
+  "kategori": "icecek",
+  "altBaslik": "Kuru kuşburnuyla kısık ateşte pişen, koyu mercan renkli, hafif ekşi kış çayı"
  },
  {
   "slug": "sicak-nane-limon",
   "tr": "Sıcak Nane-Limon",
-  "en": "pale yellow hot mint lemon drink in a glass mug with fresh mint leaves and lemon slice"
+  "en": "pale yellow hot mint lemon drink in a glass mug with fresh mint leaves and lemon slice",
+  "kategori": "icecek",
+  "altBaslik": "Taze nane ve limon dilimleriyle demlenen, ferahlatıcı klasik kış içeceği"
  },
  {
   "slug": "demlikte-cay-demleme",
   "tr": "Demlikte Klasik Çay",
-  "en": "Turkish tea in tulip-shaped glass"
+  "en": "Turkish tea in tulip-shaped glass",
+  "kategori": "icecek",
+  "altBaslik": "Tavşan kanı rengin ve buruk olmayan içimin adım adım 101 rehberi"
  },
  {
   "slug": "buzlu-sutlu-soguk-kahve",
   "tr": "Buzlu Sütlü Soğuk Kahve",
-  "en": "iced milky coffee in a tall glass with ice cubes"
+  "en": "iced milky coffee in a tall glass with ice cubes",
+  "kategori": "icecek",
+  "altBaslik": "Soğutulmuş filtre kahve, soğuk süt ve bol buzla üç dakikalık serinlik"
  },
  {
   "slug": "soguk-demleme-kahve",
   "tr": "Soğuk Demleme Kahve",
-  "en": "dark cold brew coffee in a tall clear glass with ice cubes"
+  "en": "dark cold brew coffee in a tall clear glass with ice cubes",
+  "kategori": "icecek",
+  "altBaslik": "Kalın öğütülmüş kahvenin 12 saatte suya bıraktığı yumuşak, asiditesi düşük içim"
  },
  {
   "slug": "ev-limonatasi",
   "tr": "Ev Limonatası",
-  "en": "pale yellow homemade lemonade in a glass pitcher and glass with lemon slices and ice cubes"
+  "en": "pale yellow homemade lemonade in a glass pitcher and glass with lemon slices and ice cubes",
+  "kategori": "icecek",
+  "altBaslik": "Kabuğu şekerle dinlendirilen limonlardan, aroması derin klasik limonata"
  },
  {
   "slug": "naneli-limonata",
   "tr": "Naneli Limonata",
-  "en": "refreshing mint lemonade"
+  "en": "refreshing mint lemonade",
+  "kategori": "icecek",
+  "altBaslik": "Taze nane yapraklarıyla hafifçe dövülüp yeşillenen ferah yaz klasiği"
  },
  {
   "slug": "cilekli-limonata",
   "tr": "Çilekli Limonata",
-  "en": "pink strawberry lemonade in a tall glass with fresh strawberries"
+  "en": "pink strawberry lemonade in a tall glass with fresh strawberries",
+  "kategori": "icecek",
+  "altBaslik": "Püre edilmiş taze çileklerle pembeleşen, tatlı-ekşi dengeli bahar içeceği"
  },
  {
   "slug": "portakalli-kis-serbeti",
   "tr": "Portakallı Kış Şerbeti",
-  "en": "warm orange winter sherbet drink in a glass mug with orange slice"
+  "en": "warm orange winter sherbet drink in a glass mug with orange slice",
+  "kategori": "icecek",
+  "altBaslik": "Tarçın ve karanfille kaynayan, sıcak servis edilen portakallı Osmanlı esintisi"
  },
  {
   "slug": "su-boregi",
   "tr": "Su Böreği",
-  "en": "layered soft cheese pastry pie with golden top"
+  "en": "layered soft cheese pastry pie with golden top",
+  "kategori": "hamur-isi",
+  "altBaslik": "Haşlanmış el açması yufkalarla katman katman, bol tereyağlı bayram klasiği"
  },
  {
   "slug": "kiymali-pide",
   "tr": "Kıymalı Pide",
-  "en": "boat-shaped baked flatbread topped with spiced minced meat"
+  "en": "boat-shaped baked flatbread topped with spiced minced meat",
+  "kategori": "hamur-isi",
+  "altBaslik": "İncecik mayalı hamur üzerinde sulu kıymalı harç; fırıncı usulü kapalı kenarlı"
  },
  {
   "slug": "kasarli-pide",
   "tr": "Kaşarlı Pide",
-  "en": "boat-shaped baked flatbread filled with bubbling melted yellow cheese"
+  "en": "boat-shaped baked flatbread filled with bubbling melted yellow cheese",
+  "kategori": "hamur-isi",
+  "altBaslik": "Bol kaşarlı, tereyağıyla parlatılmış yumuşacık kayık pide; çocukların favorisi"
  },
  {
   "slug": "ev-usulu-lahmacun",
   "tr": "Ev Usulü Lahmacun",
-  "en": "thin round crispy flatbread topped with red minced meat and tomato spread"
+  "en": "thin round crispy flatbread topped with red minced meat and tomato spread",
+  "kategori": "hamur-isi",
+  "altBaslik": "Tavada ya da fırın tepsisinde incecik açılan hamur ve baharatlı kıymalı harç"
  },
  {
   "slug": "manti",
   "tr": "Mantı",
-  "en": "rows of tiny square dumplings piled in a shallow bowl"
+  "en": "rows of tiny square dumplings piled in a shallow bowl",
+  "kategori": "hamur-isi",
+  "altBaslik": "Minik bohçalar hâlinde kapatılan kıymalı hamur; sarımsaklı yoğurt ve kızgın sos ile"
  },
  {
   "slug": "ev-ekmegi",
   "tr": "Ev Ekmeği",
-  "en": "round rustic homemade bread loaf with golden crackled crust"
+  "en": "round rustic homemade bread loaf with golden crackled crust",
+  "kategori": "hamur-isi",
+  "altBaslik": "Dört malzemeyle çıtır kabuklu, pamuk içli günlük ekmek; tavada ya da fırında"
  },
  {
   "slug": "evde-simit",
   "tr": "Evde Simit",
-  "en": "golden brown ring-shaped bread fully crusted with sesame seeds"
+  "en": "golden brown ring-shaped bread fully crusted with sesame seeds",
+  "kategori": "hamur-isi",
+  "altBaslik": "Pekmezli suya batırılıp bol susama bulanan, fırıncı çıtırlığında ev simidi"
  },
  {
   "slug": "pacanga-boregi",
   "tr": "Paçanga Böreği",
-  "en": "golden fried pastry rolls filled with cured beef and melted cheese"
+  "en": "golden fried pastry rolls filled with cured beef and melted cheese",
+  "kategori": "hamur-isi",
+  "altBaslik": "Pastırmalı, kaşarlı çıtır rulolar; meyhane klasiği ev tavasında"
  },
  {
   "slug": "cig-borek",
   "tr": "Çiğ Börek",
-  "en": "large half-moon fried thin pastry with bubbly golden surface"
+  "en": "large half-moon fried thin pastry with bubbly golden surface",
+  "kategori": "hamur-isi",
+  "altBaslik": "Çiğ kıymalı harçla kapatılıp kızgın yağda pişen incecik yarım ay börek"
  },
  {
   "slug": "ev-usulu-katmer",
   "tr": "Ev Usulü Şekerli Katmer",
-  "en": "thin crispy folded pastry square filled with clotted cream and green crushed pistachio"
+  "en": "thin crispy folded pastry square filled with clotted cream and green crushed pistachio",
+  "kategori": "hamur-isi",
+  "altBaslik": "Sacda ya da tavada kat kat açılan, tereyağlı ve şekerli nostaljik köy katmeri"
  },
  {
   "slug": "patatesli-tepsi-boregi",
   "tr": "Patatesli Tepsi Böreği",
-  "en": "golden layered phyllo pastry pie with soft potato filling"
+  "en": "golden layered phyllo pastry pie with soft potato filling",
+  "kategori": "hamur-isi",
+  "altBaslik": "Soğanla kavrulmuş baharatlı patates harcı ve sütlü sosla yumuşacık yufka katları"
  },
  {
   "slug": "puf-boregi",
   "tr": "Puf Böreği",
-  "en": "puffy pillow-like golden fried half-moon pastries piled on a plate"
+  "en": "puffy pillow-like golden fried half-moon pastries piled on a plate",
+  "kategori": "hamur-isi",
+  "altBaslik": "Kızgın yağda balon gibi kabaran, içi peynirli el açması çarşı böreği"
  },
  {
   "slug": "hashasli-corek",
   "tr": "Haşhaşlı Çörek",
-  "en": "soft swirl bread rolls with dark poppy seed spiral filling"
+  "en": "soft swirl bread rolls with dark poppy seed spiral filling",
+  "kategori": "hamur-isi",
+  "altBaslik": "Mayalı hamurun içinde kat kat dönen tatlı haşhaş ezmesi; çay saatinin baş tacı"
  },
  {
   "slug": "misir-ekmegi",
   "tr": "Mısır Ekmeği",
-  "en": "golden yellow cornbread loaf with dense crumb"
+  "en": "golden yellow cornbread loaf with dense crumb",
+  "kategori": "hamur-isi",
+  "altBaslik": "Karadeniz sofralarının mis kokulu, mısır unundan yapılan glutensiz köy ekmeği"
  },
  {
   "slug": "dereotlu-peynirli-muska-boregi",
   "tr": "Dereotlu Peynirli Muska Böreği",
-  "en": "golden baked triangle phyllo parcels filled with white cheese and dill"
+  "en": "golden baked triangle phyllo parcels filled with white cheese and dill",
+  "kategori": "hamur-isi",
+  "altBaslik": "Üçgen sarılan minik yufka bohçaları; dereotlu peynir dolgusuyla çıtır çıtır"
  },
  {
   "slug": "peynirli-pogaca",
   "tr": "Peynirli Poğaça",
-  "en": "soft golden round buns with glossy tops sprinkled with nigella seeds"
+  "en": "soft golden round buns with glossy tops sprinkled with nigella seeds",
+  "kategori": "hamur-isi",
+  "altBaslik": "Pamuk gibi yumuşak, beyaz peynirli klasik pastane poğaçası"
  },
  {
   "slug": "acma",
   "tr": "Yumuşacık Açma",
-  "en": "soft fluffy ring-shaped glossy golden buns piled in a basket"
+  "en": "soft fluffy ring-shaped glossy golden buns piled in a basket",
+  "kategori": "hamur-isi",
+  "altBaslik": "Pastane usulü, tel tel ayrılan, bir hafta yumuşak kalan açma"
  },
  {
   "slug": "pisi",
   "tr": "Pişi",
-  "en": "puffy golden fried dough pieces piled on a rustic plate"
+  "en": "puffy golden fried dough pieces piled on a rustic plate",
+  "kategori": "hamur-isi",
+  "altBaslik": "Kızgın yağda balon gibi kabaran, kahvaltıların vazgeçilmezi mayalı pişi"
  },
  {
   "slug": "bazlama",
   "tr": "Bazlama",
-  "en": "thick round griddle flatbreads with browned spots"
+  "en": "thick round griddle flatbreads with browned spots",
+  "kategori": "hamur-isi",
+  "altBaslik": "Tavada pişen, köy usulü kalın ve yumuşacık mayalı ekmek"
  },
  {
   "slug": "ispanakli-tepsi-boregi",
   "tr": "Ispanaklı Tepsi Böreği",
-  "en": "golden layered phyllo pastry pie with green spinach filling"
+  "en": "golden layered phyllo pastry pie with green spinach filling",
+  "kategori": "hamur-isi",
+  "altBaslik": "Hazır yufkayla yapılan, sosuyla yumuşacık, çıtır üstlü tepsi böreği"
  },
  {
   "slug": "kalan-yufkadan-kol-boregi",
   "tr": "Kalan Yufkadan Kol Böreği",
-  "en": "long rolled pastry coiled into a spiral"
+  "en": "long rolled pastry coiled into a spiral",
+  "kategori": "hamur-isi",
+  "altBaslik": "Buzdolabında kalan yufkaları değerlendiren, peynirli pratik kol böreği"
  },
  {
   "slug": "kiymali-gozleme",
   "tr": "Kıymalı Gözleme",
-  "en": "thin folded griddle flatbread with browned spots filled with minced meat"
+  "en": "thin folded griddle flatbread with browned spots filled with minced meat",
+  "kategori": "hamur-isi",
+  "altBaslik": "Sacda ya da tavada pişen, el açması incecik hamurlu köy gözlemesi"
  },
  {
   "slug": "peynirli-sigara-boregi",
   "tr": "Peynirli Sigara Böreği",
-  "en": "crispy golden fried cigar-shaped pastry rolls filled with white cheese"
+  "en": "crispy golden fried cigar-shaped pastry rolls filled with white cheese",
+  "kategori": "hamur-isi",
+  "altBaslik": "Dışı çıtır çıtır, içi peynirli, çay saatlerinin klasik ikramı"
  },
  {
   "slug": "kaygana-otlu",
   "tr": "Otlu Kaygana",
-  "en": "golden herb pancake flecked with green dill and parsley"
+  "en": "golden herb pancake flecked with green dill and parsley",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Bol yeşillikli, tavada kabaran Karadeniz usulü yumuşacık yumurtalı kahvaltı böreği"
  },
  {
   "slug": "pastirmali-sahanda-yumurta",
   "tr": "Pastırmalı Sahanda Yumurta",
-  "en": "sunny fried eggs with thin cured beef slices in a small copper pan"
+  "en": "sunny fried eggs with thin cured beef slices in a small copper pan",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Tereyağında yumuşayan çemenli pastırma üzerine göz yumurta; pazar kahvaltısının yıldızı"
  },
  {
   "slug": "cilbir-klasik",
   "tr": "Klasik Çılbır",
-  "en": "two poached eggs on a thin garlic yogurt bed"
+  "en": "two poached eggs on a thin garlic yogurt bed",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Sarımsaklı yoğurt yatağında poşe yumurta, üzerinde pul biberli kızgın tereyağı"
  },
  {
   "slug": "acuka",
   "tr": "Acuka",
-  "en": "deep red spicy walnut and pepper paste spread in a small bowl with olive oil drizzle and walnuts"
+  "en": "deep red spicy walnut and pepper paste spread in a small bowl with olive oil drizzle and walnuts",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Cevizli, salçalı ve baharatlı ekmek üstü ezme; kahvaltının iddialı mezesi"
  },
  {
   "slug": "cilek-receli",
   "tr": "Çilek Reçeli",
-  "en": "glossy red strawberry jam with whole berries in a glass jar"
+  "en": "glossy red strawberry jam with whole berries in a glass jar",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Tane tane, parlak kırmızı klasik çilek reçeli; bir gece şekerde dinlenerek kıvam bulur"
  },
  {
   "slug": "kayisi-receli",
   "tr": "Kayısı Reçeli",
-  "en": "golden orange apricot jam with soft fruit halves in a glass jar"
+  "en": "golden orange apricot jam with soft fruit halves in a glass jar",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Yaz kayısısının kokusunu kavanoza hapseden, iri parçalı altın sarısı klasik reçel"
  },
  {
   "slug": "kahvaltilik-patates-kavurmasi",
   "tr": "Kahvaltılık Patates Kavurması",
-  "en": "golden pan-fried potato cubes with herbs and red pepper flakes in a small skillet"
+  "en": "golden pan-fried potato cubes with herbs and red pepper flakes in a small skillet",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Dışı çıtır içi yumuşak, kekikli pul biberli tava patatesi; serpme kahvaltının yıldızı"
  },
  {
   "slug": "peynirli-sahanda-yumurta",
   "tr": "Peynirli Sahanda Yumurta",
-  "en": "two sunny fried eggs in a small pan"
+  "en": "two sunny fried eggs in a small pan",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Tereyağında eriyen beyaz peynir üzerine göz yumurta; iki malzemeyle mahalle kahvaltısı"
  },
  {
   "slug": "menemen",
   "tr": "Menemen",
-  "en": "soft scrambled eggs with tomatoes and green peppers"
+  "en": "soft scrambled eggs with tomatoes and green peppers",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Bol domatesli, sivri biberli klasik kahvaltı sofrası yıldızı"
  },
  {
   "slug": "sucuklu-yumurta",
   "tr": "Sucuklu Yumurta",
-  "en": "sunny fried eggs with sliced red spicy sausage rounds in a small pan"
+  "en": "sunny fried eggs with sliced red spicy sausage rounds in a small pan",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Kendi yağında kızaran sucuk üzerine göz yumurta"
  },
  {
   "slug": "mihlama",
   "tr": "Mıhlama",
-  "en": "copper pan filled with golden cornmeal cheese fondue"
+  "en": "copper pan filled with golden cornmeal cheese fondue",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Karadeniz usulü mısır unlu, bol kaşarlı tereyağı şöleni"
  },
  {
   "slug": "patatesli-omlet",
   "tr": "Patatesli Omlet",
-  "en": "golden folded omelet filled with diced potatoes"
+  "en": "golden folded omelet filled with diced potatoes",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Kıtır kızarmış patates küpleriyle doyurucu kahvaltı omleti"
  },
  {
   "slug": "zerde",
   "tr": "Zerde",
-  "en": "bright yellow saffron rice pudding in glass bowls topped with pomegranate seeds"
+  "en": "bright yellow saffron rice pudding in glass bowls topped with pomegranate seeds",
+  "kategori": "tatli",
+  "altBaslik": "Osmanlı saray düğünlerinde pilavla birlikte ikram edilen safranlı pirinç tatlısı."
  },
  {
   "slug": "elmasiye",
   "tr": "Elmasiye",
-  "en": "glistening translucent rosy fruit jelly cut into diamond shapes"
+  "en": "glistening translucent rosy fruit jelly cut into diamond shapes",
+  "kategori": "tatli",
+  "altBaslik": "Berrak görünüşü elması andırdığı için bu adla anılan Osmanlı sarayının meyve jölesi."
  },
  {
   "slug": "saray-lokmasi",
   "tr": "Saray Lokması",
-  "en": "small round golden fried dough balls soaked in syrup"
+  "en": "small round golden fried dough balls soaked in syrup",
+  "kategori": "tatli",
+  "altBaslik": "Osmanlı saray mutfağından, şenliklerde tepsilerle dağıtılan şerbetli mayalı kızartma."
  },
  {
   "slug": "asure-saray",
   "tr": "Saray Usulü Aşure",
-  "en": "creamy grain pudding topped with pomegranate seeds"
+  "en": "creamy grain pudding topped with pomegranate seeds",
+  "kategori": "tatli",
+  "altBaslik": "Muharrem ayında saray helvahanesinde kazanlarla pişirilip dağıtılan zengin tahıl tatlısı."
  },
  {
   "slug": "gul-sulu-muhallebi",
   "tr": "Gül Sulu Su Muhallebisi",
-  "en": "silky white milk pudding with pink rose syrup drizzle and dried rose petals"
+  "en": "silky white milk pudding with pink rose syrup drizzle and dried rose petals",
+  "kategori": "tatli",
+  "altBaslik": "Osmanlı saray mutfağından, gül suyuyla kokulandırılan hafif nişasta muhallebisi."
  },
  {
   "slug": "kaygana-saray",
   "tr": "Ballı Saray Kayganası",
-  "en": "fluffy golden egg pancakes drizzled with honey and chopped walnuts"
+  "en": "fluffy golden egg pancakes drizzled with honey and chopped walnuts",
+  "kategori": "tatli",
+  "altBaslik": "Osmanlı saray mutfağında ballı ve cevizli çeşitleri yapılan yumurtalı tava tatlısı."
  },
  {
   "slug": "hosmerim",
   "tr": "Höşmerim",
-  "en": "warm golden crumbly cheese dessert in a small pan"
+  "en": "warm golden crumbly cheese dessert in a small pan",
+  "kategori": "tatli",
+  "altBaslik": "Adının \"hoş mu erim\" sorusundan geldiği rivayet edilen taze peynirli Anadolu tatlısı."
  },
  {
   "slug": "ayva-receli",
   "tr": "Ayva Reçeli",
-  "en": "pink-red translucent quince jam with thin fruit slices in a glass jar"
+  "en": "pink-red translucent quince jam with thin fruit slices in a glass jar",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Osmanlı saray mutfağının kış kahvaltılarında yer bulan, çekirdeğiyle renklenen reçel."
  },
  {
   "slug": "badem-ezmesi",
   "tr": "Ev Usulü Badem Ezmesi",
-  "en": "soft white almond paste rolls dusted with powdered sugar"
+  "en": "soft white almond paste rolls dusted with powdered sugar",
+  "kategori": "tatli",
+  "altBaslik": "Osmanlı saray mutfağından günümüze ulaşan, gül suyuyla yoğrulan incelikli şekerleme."
  },
  {
   "slug": "safranli-irmik-tatlisi",
   "tr": "Safranlı Sütlü İrmik Tatlısı",
-  "en": "golden yellow saffron semolina pudding scoops topped with pine nuts and cinnamon"
+  "en": "golden yellow saffron semolina pudding scoops topped with pine nuts and cinnamon",
+  "kategori": "tatli",
+  "altBaslik": "Osmanlı saray mutfağından, safranla altın rengini alan sütlü irmik tatlısının ev hâli."
  },
  {
   "slug": "cevizli-sucuk",
   "tr": "Cevizli Sucuk",
-  "en": "walnut grape molasses candy ropes"
+  "en": "walnut grape molasses candy ropes",
+  "kategori": "tatli",
+  "altBaslik": "Anadolu'da köme ya da bandırma adıyla da bilinen, pekmezle kaplanan cevizli kış tatlısı."
  },
  {
   "slug": "kabak-receli",
   "tr": "Kabak Reçeli",
-  "en": "bright orange translucent candied pumpkin jam strips in a glass jar"
+  "en": "bright orange translucent candied pumpkin jam strips in a glass jar",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Osmanlı saray mutfağının kehribar renkli kış reçellerinden bal kabaklı bir klasik."
  },
  {
   "slug": "mutancana",
   "tr": "Mutancana",
-  "en": "glossy lamb stew with dried apricots"
+  "en": "glossy lamb stew with dried apricots",
+  "kategori": "ana-yemek",
+  "altBaslik": "Osmanlı saray mutfağından, kuru erik ve kayısıyla tatlandırılan tarihi et yemeği."
  },
  {
   "slug": "mahmudiye",
   "tr": "Mahmudiye",
-  "en": "chicken pieces stewed with dried apricots"
+  "en": "chicken pieces stewed with dried apricots",
+  "kategori": "ana-yemek",
+  "altBaslik": "Osmanlı saray mutfağından, tavuğu kayısı ve bademle buluşturan tatlı-tuzlu klasik."
  },
  {
   "slug": "nirbac",
   "tr": "Nirbaç",
-  "en": "lamb stew with carrot slices in dark pomegranate glaze"
+  "en": "lamb stew with carrot slices in dark pomegranate glaze",
+  "kategori": "ana-yemek",
+  "altBaslik": "Osmanlı saray mutfağından, havuçla pişen ekşili-tatlı dengesiyle anılan et yemeği."
  },
  {
   "slug": "badem-corbasi",
   "tr": "Badem Çorbası",
-  "en": "creamy white almond soup with slivered almonds and gentle cream swirl"
+  "en": "creamy white almond soup with slivered almonds and gentle cream swirl",
+  "kategori": "corba",
+  "altBaslik": "Osmanlı saray mutfağından, dövülmüş bademle koyulaşan ipeksi ve zarif çorba."
  },
  {
   "slug": "perde-pilavi",
   "tr": "Perde Pilavı",
-  "en": "golden dome-shaped pastry crust cut open revealing spiced rice with chicken"
+  "en": "golden dome-shaped pastry crust cut open revealing spiced rice with chicken",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Osmanlı sofra geleneğinden, iç pilavı ince hamur perdesiyle örten gösterişli tarif."
  },
  {
   "slug": "patlicanli-osmanli-pilavi",
   "tr": "Patlıcanlı Osmanlı Pilavı",
-  "en": "buttery rice pilaf mixed with golden fried eggplant cubes"
+  "en": "buttery rice pilaf mixed with golden fried eggplant cubes",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Osmanlı saray mutfağından, kızarmış patlıcanla harmanlanan baharatlı pilav."
  },
  {
   "slug": "kavun-dolmasi",
   "tr": "Kavun Dolması",
-  "en": "roasted melon half stuffed with spiced rice"
+  "en": "roasted melon half stuffed with spiced rice",
+  "kategori": "ana-yemek",
+  "altBaslik": "Osmanlı saray mutfağından, kavunun içine etli-pirinçli iç doldurulan şaşırtıcı dolma."
  },
  {
   "slug": "visneli-yaprak-sarma",
   "tr": "Vişneli Yaprak Sarma",
-  "en": "grape leaf rice rolls topped with glossy dark sour cherries"
+  "en": "grape leaf rice rolls topped with glossy dark sour cherries",
+  "kategori": "ana-yemek",
+  "altBaslik": "Osmanlı saray mutfağından, pirinçli içi vişneyle ekşilendirilen zarif sarma."
  },
  {
   "slug": "piruhi",
   "tr": "Piruhi",
-  "en": "boiled pasta parcels filled with cheese"
+  "en": "boiled pasta parcels filled with cheese",
+  "kategori": "ana-yemek",
+  "altBaslik": "Osmanlı mutfak geleneğinden, peynirli içle kapatılıp haşlanan hamur yemeği."
  },
  {
   "slug": "yalanci-dolma",
   "tr": "Yalancı Dolma",
-  "en": "grape leaf rolls stuffed with herbed rice"
+  "en": "grape leaf rolls stuffed with herbed rice",
+  "kategori": "ana-yemek",
+  "altBaslik": "Osmanlı saray mutfağından, etsiz iç harçla doldurulan zarif soğan dolması."
  },
  {
   "slug": "sogan-yahnisi",
   "tr": "Soğan Yahnisi",
-  "en": "caramelized whole pearl onions and lamb chunks in glossy dark tomato gravy"
+  "en": "caramelized whole pearl onions and lamb chunks in glossy dark tomato gravy",
+  "kategori": "ana-yemek",
+  "altBaslik": "Osmanlı saray mutfağından, bol soğanı sirke ve balla dengelenen etli yahni."
  },
  {
   "slug": "sebzeli-saray-guveci",
   "tr": "Sebzeli Saray Güveci",
-  "en": "colorful vegetable casserole with eggplant"
+  "en": "colorful vegetable casserole with eggplant",
+  "kategori": "ana-yemek",
+  "altBaslik": "Osmanlı saray mutfağından, yaz sebzeleriyle etin ağır ateşte buluştuğu güveç."
  },
  {
   "slug": "tavuklu-safranli-pilav",
   "tr": "Tavuklu Safranlı Pilav",
-  "en": "golden yellow saffron rice pilaf with tender chicken pieces and almonds"
+  "en": "golden yellow saffron rice pilaf with tender chicken pieces and almonds",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Osmanlı saray mutfağından, safranla sararan pirince tavuk ve bademin eşlik ettiği pilav."
  },
  {
   "slug": "sade-bulgur-pilavi",
   "tr": "Sade Bulgur Pilavı",
-  "en": "fluffy golden-brown bulgur pilaf mounded on a rustic plate with butter sheen"
+  "en": "fluffy golden-brown bulgur pilaf mounded on a rustic plate with butter sheen",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Tereyağında kavrulan pilavlık bulgurla tane tane açılan en temel Anadolu pilavı."
  },
  {
   "slug": "domatesli-bulgur-pilavi",
   "tr": "Domatesli Bulgur Pilavı",
-  "en": "reddish bulgur pilaf cooked with tomato and pepper"
+  "en": "reddish bulgur pilaf cooked with tomato and pepper",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Rendelenmiş taze domates ve salçayla pişen, kırmızısı iştah açan sulu bulgur klasiği."
  },
  {
   "slug": "sebzeli-bulgur-pilavi",
   "tr": "Sebzeli Bulgur Pilavı",
-  "en": "bulgur pilaf with colorful diced peppers"
+  "en": "bulgur pilaf with colorful diced peppers",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Havuç, kabak ve biberle renklenen, tek başına ana yemek olacak kadar doyurucu pilav."
  },
  {
   "slug": "ic-pilav",
   "tr": "İç Pilav",
-  "en": "spiced rice pilaf with currants"
+  "en": "spiced rice pilaf with currants",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Kuş üzümü, çam fıstığı ve ciğerli klasik saray pilavı; tarçınla dengelenen kadim tat."
  },
  {
   "slug": "sehriyeli-pirinc-pilavi",
   "tr": "Şehriyeli Pirinç Pilavı",
-  "en": "white rice pilaf speckled with browned orzo pieces"
+  "en": "white rice pilaf speckled with browned orzo pieces",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Kavrulmuş arpa şehriyesiyle nar gibi, Türk sofrasının değişmez tane tane pilavı."
  },
  {
   "slug": "nohutlu-pilav",
   "tr": "Nohutlu Pilav",
-  "en": "buttery white rice pilaf studded with golden chickpeas"
+  "en": "buttery white rice pilaf studded with golden chickpeas",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Haşlanmış nohutla zenginleşen esnaf lokantası klasiği; tek başına da yakışır"
  },
  {
   "slug": "mercimekli-bulgur-pilavi",
   "tr": "Mercimekli Bulgur Pilavı",
-  "en": "bulgur pilaf mixed with green lentils and caramelized onions"
+  "en": "bulgur pilaf mixed with green lentils and caramelized onions",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Müceddere tarzı yeşil mercimekli bulgur; üzerinde tatlı tatlı yanmış soğanlarla."
  },
  {
   "slug": "firik-pilavi",
   "tr": "Firik Pilavı",
-  "en": "smoky green freekeh grain pilaf with chickpeas"
+  "en": "smoky green freekeh grain pilaf with chickpeas",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Antep sofralarının isli kokulu firik bulguruyla, nohutlu ve bol yeşillikli yöresel pilav."
  },
  {
   "slug": "ozbek-pilavi",
   "tr": "Özbek Pilavı",
-  "en": "rice pilaf with lamb chunks"
+  "en": "rice pilaf with lamb chunks",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Kuşbaşı et, havuç ve bütün sarımsakla katmanlanan, düğün sofralarının etli pilavı."
  },
  {
   "slug": "barbunya-pilaki",
   "tr": "Barbunya Pilaki",
-  "en": "pink-speckled borlotti beans stewed with carrots in olive oil tomato sauce"
+  "en": "pink-speckled borlotti beans stewed with carrots in olive oil tomato sauce",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Havuç ve patatesle zeytinyağında pişip soğuk servis edilen nazlı Ege klasiği."
  },
  {
   "slug": "salcali-nohut",
   "tr": "Salçalı Nohut Yemeği",
-  "en": "golden chickpeas in rich red tomato paste sauce"
+  "en": "golden chickpeas in rich red tomato paste sauce",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Etsiz ama bol soslu; iki salçayla derinleşen, pilav üstü efsanesi ev yemeği."
  },
  {
   "slug": "yesil-mercimek-yemegi",
   "tr": "Yeşil Mercimek Yemeği",
-  "en": "green lentil stew with onions and carrot bits in light tomato broth"
+  "en": "green lentil stew with onions and carrot bits in light tomato broth",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Havuçlu, patatesli ve bol sebzeli; kaşık kaşık yedirten hafif ama doyurucu tencere yemeği."
  },
  {
   "slug": "meyhane-pilavi",
   "tr": "Meyhane Pilavı",
-  "en": "spicy bulgur pilaf with tomatoes"
+  "en": "spicy bulgur pilaf with tomatoes",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Bulgur ve yeşil mercimeğin acılı, naneli buluşması; Güneydoğu meyhane kültürü klasiği."
  },
  {
   "slug": "kiymali-besamelli-firin-makarna",
   "tr": "Kıymalı Beşamelli Fırın Makarna",
-  "en": "baked pasta casserole with minced meat and creamy bechamel"
+  "en": "baked pasta casserole with minced meat and creamy bechamel",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kıymalı harç ve ipeksi beşamelle katmanlanan, üzeri kaşarlı nostaljik fırın makarna"
  },
  {
   "slug": "yogurtlu-kiymali-makarna",
   "tr": "Yoğurtlu Makarna",
-  "en": "shallow bowl of pasta with browned minced meat"
+  "en": "shallow bowl of pasta with browned minced meat",
+  "kategori": "ana-yemek",
+  "altBaslik": "Sarımsaklı yoğurt ve kıymalı salça sosuyla mantı tadında, yarım saatlik hafta içi klasiği"
  },
  {
   "slug": "tereyagli-peynirli-eriste",
   "tr": "Tereyağlı Peynirli Erişte",
-  "en": "homemade egg noodles tossed with melted butter"
+  "en": "homemade egg noodles tossed with melted butter",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kızdırılmış tereyağı, beyaz peynir ve dövülmüş cevizle 15 dakikada Anadolu klasiği"
  },
  {
   "slug": "domates-soslu-kiymali-makarna",
   "tr": "Domates Soslu Kıymalı Makarna",
-  "en": "pasta with rich red minced meat tomato sauce and parsley sprinkle"
+  "en": "pasta with rich red minced meat tomato sauce and parsley sprinkle",
+  "kategori": "ana-yemek",
+  "altBaslik": "Rendelenmiş taze domates ve kekikli kıyma sosuyla herkesin sevdiği aile makarnası"
  },
  {
   "slug": "sebzeli-firin-makarna",
   "tr": "Sebzeli Fırın Makarna",
-  "en": "baked pasta casserole with colorful peppers"
+  "en": "baked pasta casserole with colorful peppers",
+  "kategori": "ana-yemek",
+  "altBaslik": "Soteli kabak, biber ve mantarla renklenen sütlü soslu etsiz fırın makarna"
  },
  {
   "slug": "piyaz",
   "tr": "Piyaz",
-  "en": "white bean salad with red onion slices"
+  "en": "white bean salad with red onion slices",
+  "kategori": "salata",
+  "altBaslik": "Sirkeli soslu, bol maydanozlu kuru fasulye salatası; köftenin vazgeçilmez eşi"
  },
  {
   "slug": "haydari",
   "tr": "Haydari",
-  "en": "thick white strained yogurt dip with garlic and dill"
+  "en": "thick white strained yogurt dip with garlic and dill",
+  "kategori": "salata",
+  "altBaslik": "Naneli tereyağıyla tatlanan sarımsaklı süzme yoğurt mezesi"
  },
  {
   "slug": "acili-ezme",
   "tr": "Acılı Ezme",
-  "en": "finely chopped spicy red tomato pepper salad glistening with pomegranate molasses and olive oil"
+  "en": "finely chopped spicy red tomato pepper salad glistening with pomegranate molasses and olive oil",
+  "kategori": "salata",
+  "altBaslik": "Nar ekşili, bol domatesli kebapçı usulü acı meze; bıçakla incecik kıyılır"
  },
  {
   "slug": "kabak-mucveri",
   "tr": "Kabak Mücveri",
-  "en": "golden fried zucchini fritters with green flecks stacked on a plate"
+  "en": "golden fried zucchini fritters with green flecks stacked on a plate",
+  "kategori": "salata",
+  "altBaslik": "Dereotlu, beyaz peynirli çıtır kabak mücveri; yoğurt eşliğinde servis edilir"
  },
  {
   "slug": "yogurtlu-semizotu-mezesi",
   "tr": "Yoğurtlu Semizotu Mezesi",
-  "en": "fresh green purslane leaves folded into garlicky white yogurt"
+  "en": "fresh green purslane leaves folded into garlicky white yogurt",
+  "kategori": "salata",
+  "altBaslik": "Çiğ semizotu yapraklarının sarımsaklı süzme yoğurtla buluştuğu yaz mezesi"
  },
  {
   "slug": "patates-salatasi",
   "tr": "Patates Salatası",
-  "en": "potato salad with parsley"
+  "en": "potato salad with parsley",
+  "kategori": "salata",
+  "altBaslik": "Limonlu zeytinyağı sosuyla, taze soğanlı ve sumaklı klasik patates salatası"
  },
  {
   "slug": "rus-salatasi",
   "tr": "Rus Salatası",
-  "en": "creamy diced potato salad with peas"
+  "en": "creamy diced potato salad with peas",
+  "kategori": "salata",
+  "altBaslik": "Haşlanmış sebzeler, kornişon ve mayonezle hazırlanan klasik garnitür salata"
  },
  {
   "slug": "mercimek-koftesi",
   "tr": "Mercimek Köftesi",
-  "en": "orange-red lentil bulgur patties shaped by hand"
+  "en": "orange-red lentil bulgur patties shaped by hand",
+  "kategori": "salata",
+  "altBaslik": "Kırmızı mercimek ve ince bulgurla yoğrulan, marul yaprağında sunulan ekşili köfte"
  },
  {
   "slug": "saksuka",
   "tr": "Şakşuka",
-  "en": "fried eggplant and zucchini cubes in garlicky red tomato sauce"
+  "en": "fried eggplant and zucchini cubes in garlicky red tomato sauce",
+  "kategori": "salata",
+  "altBaslik": "Kızarmış patlıcanın sarımsaklı domates sosuyla buluştuğu klasik zeytinyağlı meze"
  },
  {
   "slug": "havuc-tarator",
   "tr": "Havuç Tarator",
-  "en": "bowl of thick carrot yogurt dip with visible shredded orange carrot strands"
+  "en": "bowl of thick carrot yogurt dip with visible shredded orange carrot strands",
+  "kategori": "salata",
+  "altBaslik": "Zeytinyağında öldürülmüş rendelenmiş havucun yoğurtla harmanlandığı cevizli meze"
  },
  {
   "slug": "cacik",
   "tr": "Cacık",
-  "en": "cold white yogurt and grated cucumber dip with dill and dried mint"
+  "en": "cold white yogurt and grated cucumber dip with dill and dried mint",
+  "kategori": "salata",
+  "altBaslik": "Salatalıklı, naneli yoğurt serinliği; sofranın en pratik yardımcısı"
  },
  {
   "slug": "kozlenmis-patlican-salatasi",
   "tr": "Közlenmiş Patlıcan Salatası",
-  "en": "smoky roasted eggplant salad with chopped peppers"
+  "en": "smoky roasted eggplant salad with chopped peppers",
+  "kategori": "salata",
+  "altBaslik": "İsli közlenmiş patlıcanın limonlu zeytinyağıyla buluştuğu hafif yaz mezesi"
  },
  {
   "slug": "mevsim-salatasi",
   "tr": "Mevsim Salatası",
-  "en": "fresh mixed salad of lettuce"
+  "en": "fresh mixed salad of lettuce",
+  "kategori": "salata",
+  "altBaslik": "Bol yeşillikli, nar ekşili klasik yeşil salata; her sofraya yakışan taze başlangıç"
  },
  {
   "slug": "nohut-salatasi",
   "tr": "Nohut Salatası",
-  "en": "chickpea salad with diced tomato"
+  "en": "chickpea salad with diced tomato",
+  "kategori": "salata",
+  "altBaslik": "Haşlanmış nohudun sumaklı limon sosu ve taze sebzelerle buluştuğu doyurucu salata"
  },
  {
   "slug": "coban-salata",
   "tr": "Çoban Salata",
-  "en": "chopped tomato"
+  "en": "chopped tomato",
+  "kategori": "salata",
+  "altBaslik": "Domates, salatalık ve sivri biberle klasik yaz salatası"
  },
  {
   "slug": "kisir",
   "tr": "Kısır",
-  "en": "orange-red fine bulgur salad with herbs"
+  "en": "orange-red fine bulgur salad with herbs",
+  "kategori": "salata",
+  "altBaslik": "Nar ekşili, bol yeşillikli klasik ince bulgur salatası"
  },
  {
   "slug": "gavurdagi-salatasi",
   "tr": "Gavurdağı Salatası",
-  "en": "finely chopped tomato and pepper salad with walnut pieces and pomegranate molasses"
+  "en": "finely chopped tomato and pepper salad with walnut pieces and pomegranate molasses",
+  "kategori": "salata",
+  "altBaslik": "Cevizli, nar ekşili Antep usulü ince doğranmış salata"
  },
  {
   "slug": "yesil-mercimekli-salata",
   "tr": "Yeşil Mercimekli Salata",
-  "en": "green lentil salad with diced tomato"
+  "en": "green lentil salad with diced tomato",
+  "kategori": "salata",
+  "altBaslik": "Haşlanmış yeşil mercimek, bol yeşillik ve limonlu zeytinyağı sosu"
  },
  {
   "slug": "etli-biber-dolmasi",
   "tr": "Etli Biber Dolması",
-  "en": "stuffed green peppers standing upright filled with rice and minced meat"
+  "en": "stuffed green peppers standing upright filled with rice and minced meat",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kıymalı-pirinçli iç harcıyla doldurulmuş, salçalı suda ağır ateşte pişen klasik dolma"
  },
  {
   "slug": "etli-yaprak-sarma",
   "tr": "Etli Yaprak Sarma",
-  "en": "tightly rolled grape leaf rolls filled with meat and rice"
+  "en": "tightly rolled grape leaf rolls filled with meat and rice",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kıymalı iç harcıyla incecik sarılan asma yaprakları; limonla servis edilen misafir klasiği"
  },
  {
   "slug": "kiymali-kabak-dolmasi",
   "tr": "Kabak Dolması (Kıymalı)",
-  "en": "hollowed zucchini pieces stuffed with rice and minced meat"
+  "en": "hollowed zucchini pieces stuffed with rice and minced meat",
+  "kategori": "ana-yemek",
+  "altBaslik": "Oyulmuş taze kabakların kıymalı harçla doldurulup salçalı suda pişirildiği yaz dolması"
  },
  {
   "slug": "kiymali-karnabahar-yemegi",
   "tr": "Kıymalı Karnabahar Yemeği",
-  "en": "cauliflower florets stewed with minced meat in light tomato sauce"
+  "en": "cauliflower florets stewed with minced meat in light tomato sauce",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kavrulmuş kıymayla salçalı suda pişen karnabahar; kış sofralarının hafif ana yemeği"
  },
  {
   "slug": "kiymali-pirasa",
   "tr": "Kıymalı Pırasa",
-  "en": "sliced leek pieces stewed with minced meat and carrot in light tomato broth"
+  "en": "sliced leek pieces stewed with minced meat and carrot in light tomato broth",
+  "kategori": "ana-yemek",
+  "altBaslik": "Havuçlu, az pirinçli ve salçalı sosta yumuşacık pişen pırasanın kıymalı kış hali"
  },
  {
   "slug": "kiymali-lahana-sarma",
   "tr": "Lahana Sarma (Kıymalı)",
-  "en": "pale green cabbage leaf rolls stuffed with meat and rice"
+  "en": "pale green cabbage leaf rolls stuffed with meat and rice",
+  "kategori": "ana-yemek",
+  "altBaslik": "Haşlanmış beyaz lahana yapraklarına sarılan kıymalı harç; tereyağlı naneli sosuyla"
  },
  {
   "slug": "kiymali-taze-kabak",
   "tr": "Kıymalı Taze Kabak Yemeği",
-  "en": "diced zucchini stewed with minced meat"
+  "en": "diced zucchini stewed with minced meat",
+  "kategori": "ana-yemek",
+  "altBaslik": "Domatesli kıymalı sosta hafifçe pişen taze kabak; dereotuyla tazelenen yaz yemeği"
  },
  {
   "slug": "zeytinyagli-biber-dolmasi",
   "tr": "Zeytinyağlı Biber Dolması",
-  "en": "green peppers stuffed with herbed rice"
+  "en": "green peppers stuffed with herbed rice",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Çam fıstıklı, kuş üzümlü ve tarçınlı iç pilavla doldurulan soğuk servis dolma"
  },
  {
   "slug": "soganli-ispanak-yemegi",
   "tr": "Soğanlı Ispanak Yemeği",
-  "en": "dark green spinach stew with onions and rice in olive oil"
+  "en": "dark green spinach stew with onions and rice in olive oil",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Bol soğanla yumuşatılan ıspanağın az pirinçli, salçalı klasik hali; etsiz ve hafif"
  },
  {
   "slug": "zeytinyagli-sebzeli-turlu",
   "tr": "Zeytinyağlı Sebzeli Türlü",
-  "en": "mixed vegetable stew with eggplant"
+  "en": "mixed vegetable stew with eggplant",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Patlıcan, kabak, taze fasulye ve patatesin tek tencerede buluştuğu etsiz yaz türlüsü"
  },
  {
   "slug": "zeytinyagli-kereviz",
   "tr": "Zeytinyağlı Kereviz",
-  "en": "celeriac slices with diced carrots and peas in lemony olive oil sauce"
+  "en": "celeriac slices with diced carrots and peas in lemony olive oil sauce",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Portakal suyuyla pişen havuçlu-patatesli kereviz; dereotuyla soğuk servis kış klasiği"
  },
  {
   "slug": "patlican-silkme",
   "tr": "Patlıcan Silkme (Etsiz)",
-  "en": "eggplant"
+  "en": "eggplant",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Karıştırmadan, tencereyi silkeleyerek pişen bol soğanlı sarımsaklı patlıcan yemeği"
  },
  {
   "slug": "sarimsakli-brokoli-sote",
   "tr": "Sarımsaklı Brokoli Sote",
-  "en": "bright green broccoli florets sauteed with golden garlic slices and olive oil"
+  "en": "bright green broccoli florets sauteed with golden garlic slices and olive oil",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Önce diri haşlanan, sonra sarımsaklı zeytinyağında çevrilen limonlu pratik brokoli"
  },
  {
   "slug": "zeytinyagli-semizotu",
   "tr": "Zeytinyağlı Semizotu Yemeği",
-  "en": "green purslane stew with rice in light olive oil tomato sauce"
+  "en": "green purslane stew with rice in light olive oil tomato sauce",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Domatesli soğanlı sosta az pirinçle pişen semizotu; yazın en serinleten etsiz yemeği"
  },
  {
   "slug": "zeytinyagli-bakla",
   "tr": "Zeytinyağlı Bakla",
-  "en": "tender green broad beans in olive oil on a serving plate"
+  "en": "tender green broad beans in olive oil on a serving plate",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Dereotlu, hafif tatlı sosta yumuşacık pişen taze bakla; sarımsaklı yoğurtla servis"
  },
  {
   "slug": "cikolata-soslu-islak-kek",
   "tr": "Çikolata Soslu Islak Kek",
-  "en": "moist dark chocolate cake squares soaked in glossy chocolate sauce"
+  "en": "moist dark chocolate cake squares soaked in glossy chocolate sauce",
+  "kategori": "tatli",
+  "altBaslik": "Sıcakken dökülen kakaolu sosuyla içi nemli, pastane kıvamında klasik ıslak kek"
  },
  {
   "slug": "havuclu-cevizli-kek",
   "tr": "Havuçlu Cevizli Kek",
-  "en": "carrot walnut cake slice with orange flecks and cinnamon"
+  "en": "carrot walnut cake slice with orange flecks and cinnamon",
+  "kategori": "tatli",
+  "altBaslik": "Rendelenmiş havuçla günlerce nemli kalan, tarçın kokulu iri cevizli çay saati keki"
  },
  {
   "slug": "limonlu-kek",
   "tr": "Limonlu Kek",
-  "en": "golden lemon loaf cake with white sugar glaze drizzle"
+  "en": "golden lemon loaf cake with white sugar glaze drizzle",
+  "kategori": "tatli",
+  "altBaslik": "Taze limon kabuğu rendesiyle mis kokulu, üzeri limonlu glazürle kaplı ferah bir kek"
  },
  {
   "slug": "un-kurabiyesi",
   "tr": "Un Kurabiyesi",
-  "en": "crumbly pale round shortbread cookies generously dusted with powdered sugar"
+  "en": "crumbly pale round shortbread cookies generously dusted with powdered sugar",
+  "kategori": "tatli",
+  "altBaslik": "Üç malzemeyle ağızda dağılan, üzeri pudra şekerli nostaljik bayram kurabiyesi"
  },
  {
   "slug": "acibadem-kurabiyesi",
   "tr": "Acıbadem Kurabiyesi",
-  "en": "golden domed almond cookies with cracked tops"
+  "en": "golden domed almond cookies with cracked tops",
+  "kategori": "tatli",
+  "altBaslik": "Benmari usulü pişen harcıyla dışı çıtır, içi sakızımsı geleneksel bademli kurabiye"
  },
  {
   "slug": "un-helvasi",
   "tr": "Un Helvası",
-  "en": "golden brown flour halva shaped into soft spoon quenelles"
+  "en": "golden brown flour halva shaped into soft spoon quenelles",
+  "kategori": "tatli",
+  "altBaslik": "Tereyağında sabırla kavrulan unun sütlü şerbetle buluştuğu, kaşık kaşık yenen helva"
  },
  {
   "slug": "ayva-tatlisi",
   "tr": "Ayva Tatlısı",
-  "en": "poached quince halves in deep ruby red syrup topped with clotted cream and crushed walnuts"
+  "en": "poached quince halves in deep ruby red syrup topped with clotted cream and crushed walnuts",
+  "kategori": "tatli",
+  "altBaslik": "Çekirdeğiyle pişirilerek yakut kırmızısı renk alan, karanfil kokulu Osmanlı klasiği"
  },
  {
   "slug": "incir-uyutmasi",
   "tr": "İncir Uyutması",
-  "en": "creamy fig milk pudding with fig pieces"
+  "en": "creamy fig milk pudding with fig pieces",
+  "kategori": "tatli",
+  "altBaslik": "Kuru incirin sütü doğal yolla mayaladığı, şekersiz ve yumuşacık Ege usulü kase tatlısı"
  },
  {
   "slug": "kuru-kayisi-kompostosu",
   "tr": "Kuru Kayısı Kompostosu",
-  "en": "plump golden dried apricots floating in light amber syrup"
+  "en": "plump golden dried apricots floating in light amber syrup",
+  "kategori": "tatli",
+  "altBaslik": "Karanfil ve limonla dengelenmiş, buz gibi içimlik şurubuyla hafif bir iftar kompostosu"
  },
  {
   "slug": "firinda-elma-tatlisi",
   "tr": "Fırında Cevizli Elma Tatlısı",
-  "en": "baked apple halves filled with chopped walnuts and cinnamon"
+  "en": "baked apple halves filled with chopped walnuts and cinnamon",
+  "kategori": "tatli",
+  "altBaslik": "Tarçınlı cevizle doldurulup fırında yumuşacık pişen, şerbetsiz ve hafif bir meyve tatlısı"
  },
  {
   "slug": "mozaik-pasta",
   "tr": "Mozaik Pasta",
-  "en": "chocolate mosaic cake log slice showing biscuit pieces pattern in dark chocolate"
+  "en": "chocolate mosaic cake log slice showing biscuit pieces pattern in dark chocolate",
+  "kategori": "tatli",
+  "altBaslik": "Kırık bisküvilerin kakaolu sosla buluştuğu, dilim dilim mozaik desenli fırınsız pasta"
  },
  {
   "slug": "ev-baklavasi",
   "tr": "Ev Baklavası",
-  "en": "layered golden filo pastry diamonds glistening with syrup"
+  "en": "layered golden filo pastry diamonds glistening with syrup",
+  "kategori": "tatli",
+  "altBaslik": "Hazır yufkayla açma derdi olmadan, bol cevizli ve çıtır katlı pratik baklava"
  },
  {
   "slug": "tulumba-tatlisi",
   "tr": "Tulumba Tatlısı",
-  "en": "ridged oval golden fried dough pieces soaked in syrup"
+  "en": "ridged oval golden fried dough pieces soaked in syrup",
+  "kategori": "tatli",
+  "altBaslik": "Dışı kıtır içi süngerimsi, soğuk yağda kızartma tekniğiyle çarşı lezzetinde tulumba"
  },
  {
   "slug": "kunefe",
   "tr": "Künefe",
-  "en": "round flat golden shredded kadayif pastry disk"
+  "en": "round flat golden shredded kadayif pastry disk",
+  "kategori": "tatli",
+  "altBaslik": "Tel kadayıf arasında uzayan tuzsuz peynir; tavada iki yüzü kızarmış Hatay usulü"
  },
  {
   "slug": "lokma-tatlisi",
   "tr": "Lokma Tatlısı",
-  "en": "small round golden fried doughnut balls soaked in syrup"
+  "en": "small round golden fried doughnut balls soaked in syrup",
+  "kategori": "tatli",
+  "altBaslik": "Mayalı cıvık hamurdan kaşıkla dökülen, dışı çıtır içi boşluklu hayrat lokması"
  },
  {
   "slug": "vezir-parmagi",
   "tr": "Vezir Parmağı",
-  "en": "finger-shaped golden fried pastries soaked in syrup"
+  "en": "finger-shaped golden fried pastries soaked in syrup",
+  "kategori": "tatli",
+  "altBaslik": "Haşlanmış hamurdan parmak biçiminde kesilen, kızarınca şerbetle taçlanan saray tatlısı"
  },
  {
   "slug": "hanim-gobegi",
   "tr": "Hanım Göbeği",
-  "en": "round golden syrup-soaked doughnuts each with a dimple in the center"
+  "en": "round golden syrup-soaked doughnuts each with a dimple in the center",
+  "kategori": "tatli",
+  "altBaslik": "Ortası parmakla çukurlaştırılan haşlama hamur toplarından yumuşacık şerbetli klasik"
  },
  {
   "slug": "kalburabasti",
   "tr": "Kalburabastı",
-  "en": "oval semolina cookies with sieve-textured pattern soaked in syrup"
+  "en": "oval semolina cookies with sieve-textured pattern soaked in syrup",
+  "kategori": "tatli",
+  "altBaslik": "Kalbur izli yumuşak hamurunun içinde ceviz saklayan, fırında kızaran şerbetli tatlı"
  },
  {
   "slug": "sam-tatlisi",
   "tr": "Şam Tatlısı",
-  "en": "golden square syrup-soaked soft cake pieces sprinkled with shredded coconut"
+  "en": "golden square syrup-soaked soft cake pieces sprinkled with shredded coconut",
+  "kategori": "tatli",
+  "altBaslik": "Yoğurtlu irmikli kolay dökme kek tabanı, bol şerbet ve hindistan cevizli örtüsüyle"
  },
  {
   "slug": "kemalpasa-tatlisi",
   "tr": "Kemalpaşa Tatlısı",
-  "en": "small round golden cheese dough discs soaked in glossy syrup"
+  "en": "small round golden cheese dough discs soaked in glossy syrup",
+  "kategori": "tatli",
+  "altBaslik": "Tuzsuz taze peynirli minik hamur topları; fırında kızarıp şerbette pişen Bursa klasiği"
  },
  {
   "slug": "irmik-tatlisi-serbetli",
   "tr": "Şerbetli İrmik Tatlısı",
-  "en": "golden syrup-soaked semolina cake squares with almond on top"
+  "en": "golden syrup-soaked semolina cake squares with almond on top",
+  "kategori": "tatli",
+  "altBaslik": "Şambali usulü yoğurtlu irmik tabanı; fırından çıkar çıkmaz şerbetlenen dilim dilim tatlı"
  },
  {
   "slug": "fistikli-burma-kadayif",
   "tr": "Fıstıklı Burma Kadayıf",
-  "en": "rolled shredded pastry logs filled with green pistachio"
+  "en": "rolled shredded pastry logs filled with green pistachio",
+  "kategori": "tatli",
+  "altBaslik": "Oklavaya sarılıp burulan tel kadayıfın içinde bol antep fıstığı; çıtır şerbetli rulolar"
  },
  {
   "slug": "kazandibi",
   "tr": "Kazandibi",
-  "en": "rolled milk pudding slices with caramelized dark brown top"
+  "en": "rolled milk pudding slices with caramelized dark brown top",
+  "kategori": "tatli",
+  "altBaslik": "Dibi mühürlenip karamelize edilen, rulo yapılarak servis edilen Osmanlı muhallebisi"
  },
  {
   "slug": "sade-muhallebi",
   "tr": "Sade Muhallebi",
-  "en": "silky white milk pudding in a glass bowl dusted with cinnamon"
+  "en": "silky white milk pudding in a glass bowl dusted with cinnamon",
+  "kategori": "tatli",
+  "altBaslik": "Bir tencerede hazırlanan, tarçınla servis edilen en temel sütlü tatlı"
  },
  {
   "slug": "irmikli-muhallebi",
   "tr": "İrmikli Muhallebi",
-  "en": "creamy semolina milk pudding in glass bowls topped with cinnamon and chopped hazelnuts"
+  "en": "creamy semolina milk pudding in glass bowls topped with cinnamon and chopped hazelnuts",
+  "kategori": "tatli",
+  "altBaslik": "İrmiğin dokusuyla doyurucu hâle gelen, hindistan cevizli klasik kase tatlısı"
  },
  {
   "slug": "gullac",
   "tr": "Güllaç",
-  "en": "delicate white milky pastry layers topped with pomegranate seeds and crushed walnuts"
+  "en": "delicate white milky pastry layers topped with pomegranate seeds and crushed walnuts",
+  "kategori": "tatli",
+  "altBaslik": "Gül suyu kokulu ılık sütle ıslanan yapraklar arasına ceviz serilen Ramazan klasiği"
  },
  {
   "slug": "profiterol",
   "tr": "Profiterol",
-  "en": "pile of round choux pastry balls in a glass bowl"
+  "en": "pile of round choux pastry balls in a glass bowl",
+  "kategori": "tatli",
+  "altBaslik": "Krema dolgulu minik hamur topları, üzerinde parlak bitter çikolata sosu"
  },
  {
   "slug": "keskul",
   "tr": "Keşkül",
-  "en": "white almond milk pudding in small cups topped with shredded coconut and crushed pistachio"
+  "en": "white almond milk pudding in small cups topped with shredded coconut and crushed pistachio",
+  "kategori": "tatli",
+  "altBaslik": "Öğütülmüş bademle koyulaşan, fıstık ve hindistan ceviziyle süslenen saray muhallebisi"
  },
  {
   "slug": "supangle",
   "tr": "Supangle",
-  "en": "thick glossy dark chocolate pudding in glass cups topped with pistachio"
+  "en": "thick glossy dark chocolate pudding in glass cups topped with pistachio",
+  "kategori": "tatli",
+  "altBaslik": "Bitter çikolatayla zenginleşen yoğun kakaolu puding; soğuk servis edilir"
  },
  {
   "slug": "tavukgogsu",
   "tr": "Tavukgöğsü",
-  "en": "soft white rolled milk pudding slices with fine stringy texture"
+  "en": "soft white rolled milk pudding slices with fine stringy texture",
+  "kategori": "tatli",
+  "altBaslik": "Tel tel ayrılmış tavuk lifleriyle yapılan, tarçınla sunulan efsane saray tatlısı"
  },
  {
   "slug": "sakizli-muhallebi",
   "tr": "Sakızlı Muhallebi",
-  "en": "silky ivory mastic milk pudding in elegant glass bowls"
+  "en": "silky ivory mastic milk pudding in elegant glass bowls",
+  "kategori": "tatli",
+  "altBaslik": "Dövülmüş damla sakızının ferah aromasıyla klasik muhallebinin zarif hâli"
  },
  {
   "slug": "trilece",
   "tr": "Trileçe",
-  "en": "milk-soaked white sponge cake square topped with shiny amber caramel glaze layer"
+  "en": "milk-soaked white sponge cake square topped with shiny amber caramel glaze layer",
+  "kategori": "tatli",
+  "altBaslik": "Sütlü sosu emen pamuk kek üzerine akışkan karamel; Balkan usulü soğuk servis"
  },
  {
   "slug": "krem-karamel",
   "tr": "Krem Karamel",
-  "en": "wobbly caramel custard flan with glossy amber caramel sauce dripping down"
+  "en": "wobbly caramel custard flan with glossy amber caramel sauce dripping down",
+  "kategori": "tatli",
+  "altBaslik": "Benmaride pişen ipeksi yumurtalı krema, ters çevrilince akan karamel örtüsü"
  },
  {
   "slug": "firin-sutlac",
   "tr": "Fırın Sütlaç",
-  "en": "baked rice pudding in clay bowls with browned spotted caramelized tops"
+  "en": "baked rice pudding in clay bowls with browned spotted caramelized tops",
+  "kategori": "tatli",
+  "altBaslik": "Üzeri kiremit rengi kızarmış, kıvamı tam ayarında klasik fırın sütlacı"
  },
  {
   "slug": "revani",
   "tr": "Revani",
-  "en": "golden syrup-soaked semolina cake squares topped with shredded coconut and pistachio"
+  "en": "golden syrup-soaked semolina cake squares topped with shredded coconut and pistachio",
+  "kategori": "tatli",
+  "altBaslik": "İrmikli pamuk gibi kekin soğuk şerbetle buluştuğu, misafir sofralarının klasiği"
  },
  {
   "slug": "sekerpare",
   "tr": "Şekerpare",
-  "en": "small round golden semolina cookies soaked in syrup"
+  "en": "small round golden semolina cookies soaked in syrup",
+  "kategori": "tatli",
+  "altBaslik": "Ağızda dağılan, bol şerbetli ve fındık taçlı geleneksel çay saati tatlısı"
  },
  {
   "slug": "irmik-helvasi",
   "tr": "İrmik Helvası",
-  "en": "golden semolina halva scoops shaped with a spoon"
+  "en": "golden semolina halva scoops shaped with a spoon",
+  "kategori": "tatli",
+  "altBaslik": "Kavrulmuş irmiğin tereyağı ve çam fıstığıyla buluştuğu, en köklü ev tatlısı"
  },
  {
   "slug": "kabak-tatlisi",
   "tr": "Kabak Tatlısı",
-  "en": "deep orange candied pumpkin slices glistening with syrup"
+  "en": "deep orange candied pumpkin slices glistening with syrup",
+  "kategori": "tatli",
+  "altBaslik": "Kendi suyunda pişen bal kabağının cevizle taçlandığı hafif kış tatlısı"
  },
  {
   "slug": "cevizli-ev-kadayifi",
   "tr": "Cevizli Ev Kadayıfı",
-  "en": "golden crispy shredded pastry squares filled with walnuts"
+  "en": "golden crispy shredded pastry squares filled with walnuts",
+  "kategori": "tatli",
+  "altBaslik": "Tel tel kızarmış, bol cevizli ve şerbetini tam çekmiş tepsi kadayıfı"
  },
  {
   "slug": "asure",
   "tr": "Aşure",
-  "en": "creamy grain pudding with beans and wheat"
+  "en": "creamy grain pudding with beans and wheat",
+  "kategori": "tatli",
+  "altBaslik": "Bir kazanda buluşan baklagil, kuru meyve ve cevizle paylaşmanın tatlısı"
  },
  {
   "slug": "ekmek-tatlisi",
   "tr": "Ekmek Tatlısı",
-  "en": "golden syrup-soaked bread dessert slices topped with clotted cream and crushed pistachio"
+  "en": "golden syrup-soaked bread dessert slices topped with clotted cream and crushed pistachio",
+  "kategori": "tatli",
+  "altBaslik": "Bayat ekmeği şerbetle taçlandıran, israfı lezzete çeviren nostaljik tatlı"
  },
  {
   "slug": "izgara-tavuklu-bulgur-kase",
   "tr": "Izgara Tavuklu Bulgur Kase",
-  "en": "grilled chicken slices over bulgur in a bowl with cherry tomatoes"
+  "en": "grilled chicken slices over bulgur in a bowl with cherry tomatoes",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kekikli ızgara tavuk dilimleri, limonlu bulgur ve bol yeşillikle doyurucu fit kase"
  },
  {
   "slug": "firinda-baharatli-tavuk-sebze",
   "tr": "Fırında Baharatlı Tavuk ve Sebze",
-  "en": "roasted spiced chicken pieces with colorful zucchini"
+  "en": "roasted spiced chicken pieces with colorful zucchini",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tek tepside baharatlı tavuk göğsü ve renkli sebzeler; haftalık öğün hazırlığına uygun"
  },
  {
   "slug": "ton-balikli-yumurtali-fit-kase",
   "tr": "Ton Balıklı Yumurtalı Fit Kase",
-  "en": "healthy bowl of tuna flakes"
+  "en": "healthy bowl of tuna flakes",
+  "kategori": "salata",
+  "altBaslik": "Haşlanmış yumurta, ton balığı ve çıtır sebzelerle limon soslu pratik protein kasesi"
  },
  {
   "slug": "firinda-mercimekli-fit-kofte",
   "tr": "Fırında Mercimekli Fit Köfte",
-  "en": "baked orange-brown lentil patties on a tray with fresh green salad and lemon wedges beside"
+  "en": "baked orange-brown lentil patties on a tray with fresh green salad and lemon wedges beside",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kırmızı mercimek ve yulafla hazırlanan, fırında pişen etsiz köfte; hafif ve doyurucu"
  },
  {
   "slug": "kavanozda-nohutlu-salata",
   "tr": "Kavanozda Nohutlu Salata",
-  "en": "colorful layered salad in a glass jar with chickpeas"
+  "en": "colorful layered salad in a glass jar with chickpeas",
+  "kategori": "salata",
+  "altBaslik": "Nar ekşili sos, nohut ve taze sebzelerle katman katman dizilen dayanıklı kavanoz salatası"
  },
  {
   "slug": "kavanozda-bulgurlu-sebzeli-salata",
   "tr": "Kavanozda Bulgurlu Sebzeli Salata",
-  "en": "layered bulgur salad in a glass jar with diced peppers"
+  "en": "layered bulgur salad in a glass jar with diced peppers",
+  "kategori": "salata",
+  "altBaslik": "Limon soslu bulgur, rendelenmiş havuç ve renkli sebzelerle taşınabilir öğle yemeği"
  },
  {
   "slug": "kavanozda-ton-balikli-makarna",
   "tr": "Kavanozda Ton Balıklı Makarna",
-  "en": "pasta salad layered in a glass jar with tuna"
+  "en": "pasta salad layered in a glass jar with tuna",
+  "kategori": "salata",
+  "altBaslik": "Yoğurtlu hafif sos, ton balığı ve turşulu makarna salatası; ofis öğünü için ideal"
  },
  {
   "slug": "uc-peynirli-tost",
   "tr": "Üç Peynirli Tost",
-  "en": "golden grilled toast sandwich halves on a wooden board"
+  "en": "golden grilled toast sandwich halves on a wooden board",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Kaşar, beyaz peynir ve cheddar üçlüsüyle dışı çıtır içi uzayan peynirli tost"
  },
  {
   "slug": "sucuklu-kasarli-firin-tost",
   "tr": "Sucuklu Kaşarlı Fırın Tost",
-  "en": "oven-baked toast halves topped with red sausage slices and bubbling melted yellow cheese"
+  "en": "oven-baked toast halves topped with red sausage slices and bubbling melted yellow cheese",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Salçalı tereyağı sürülmüş ekmekte bol kaşarlı sucuklu, fırında pişen kalabalık tostu"
  },
  {
   "slug": "akdeniz-usulu-sebzeli-sandvic",
   "tr": "Akdeniz Usulü Sebzeli Sandviç",
-  "en": "rustic sandwich filled with tomato"
+  "en": "rustic sandwich filled with tomato",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Labne sürülmüş ekmekte zeytinli, domatesli ve rokalı ferah vejetaryen sandviç"
  },
  {
   "slug": "tek-kasede-yulafli-muzlu-kek",
   "tr": "Tek Kasede Yulaflı Muzlu Kek",
-  "en": "rustic oat banana cake slice topped with banana slices and walnuts"
+  "en": "rustic oat banana cake slice topped with banana slices and walnuts",
+  "kategori": "tatli",
+  "altBaslik": "Tek kasede karışan, rafine şekersiz ballı yulaflı muzlu kek; mikser gerektirmez"
  },
  {
   "slug": "tek-tavada-sebzeli-brunch-tavasi",
   "tr": "Sebzeli Yumurtalı Brunch Tavası",
-  "en": "one-pan brunch skillet with sunny eggs nestled among sauteed peppers"
+  "en": "one-pan brunch skillet with sunny eggs nestled among sauteed peppers",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Tek tavada kızaran patates ve sebzelerin üzerinde göz yumurtalarla hafta sonu tavası"
  },
  {
   "slug": "bes-malzemeli-tavuk-noodle-tava",
   "tr": "5 Malzemeli Tavuk Noodle Tava",
-  "en": "stir-fried noodles with chicken strips"
+  "en": "stir-fried noodles with chicken strips",
+  "kategori": "ana-yemek",
+  "altBaslik": "Soya soslu tavuk, biber ve noodle ile yağ ve tuz hariç 5 malzemeyle hızlı wok tavası"
  },
  {
   "slug": "airfryer-elma-dilim-patates",
   "tr": "Çıtır Elma Dilim Patates",
-  "en": "crispy golden thick-cut potato wedges piled in a paper-lined basket with dipping sauce beside"
+  "en": "crispy golden thick-cut potato wedges piled in a paper-lined basket with dipping sauce beside",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Mısır unu hilesiyle dışı çıtır içi yumuşak, bir tas yağa bulaşmadan patates keyfi"
  },
  {
   "slug": "airfryer-aci-soslu-tavuk-kanat",
   "tr": "Acı Soslu Tavuk Kanat",
-  "en": "glossy red hot-sauce glazed chicken wings piled on a plate with sesame and green onion sprinkle"
+  "en": "glossy red hot-sauce glazed chicken wings piled on a plate with sesame and green onion sprinkle",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bal ile yumuşatılmış acı sosla kaplanan, derisi çıtır çıtır kanatlar"
  },
  {
   "slug": "airfryer-citir-karnabahar",
   "tr": "Çıtır Karnabahar",
-  "en": "crispy golden-breaded cauliflower bites piled in a bowl with creamy white dip beside"
+  "en": "crispy golden-breaded cauliflower bites piled in a bowl with creamy white dip beside",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Galeta ununa bulanan çiçekler airfryer'da kızarır; et yemeklerine gösterişli eş"
  },
  {
   "slug": "airfryer-sarimsakli-mantar",
   "tr": "Sarımsaklı Mantar",
-  "en": "glossy roasted button mushrooms with garlic and parsley in a small bowl"
+  "en": "glossy roasted button mushrooms with garlic and parsley in a small bowl",
+  "kategori": "zeytinyagli",
+  "altBaslik": "On dakikada kekikli, sarımsaklı, suyu içinde kalmış diri mantarlar"
  },
  {
   "slug": "airfryer-soya-balli-somon",
   "tr": "Soya-Ballı Somon Fileto",
-  "en": "glazed salmon fillet with glossy amber honey-soy coating and sesame seeds"
+  "en": "glazed salmon fillet with glossy amber honey-soy coating and sesame seeds",
+  "kategori": "ana-yemek",
+  "altBaslik": "Dokuz dakikada parlak glazeli, ortası pembe kalan somon; hafta içi kurtarıcısı"
  },
  {
   "slug": "airfryer-kofte",
   "tr": "Airfryer Köfte",
-  "en": "evenly browned round meatballs in an air fryer basket"
+  "en": "evenly browned round meatballs in an air fryer basket",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tava başında durmadan, damlayan yağı sepette bırakan yumuşacık ev köftesi"
  },
  {
   "slug": "airfryer-citir-tavuk-parcalari",
   "tr": "Çıtır Tavuk Parçaları",
-  "en": "crispy golden breaded chicken nugget pieces piled on a plate with ketchup dip beside"
+  "en": "crispy golden breaded chicken nugget pieces piled on a plate with ketchup dip beside",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kızartma tadında ama fritöz yağı olmadan; çocukların bayıldığı ev usulü nugget"
  },
  {
   "slug": "airfryer-patlican-cips",
   "tr": "Patlıcan Cips",
-  "en": "thin crispy golden eggplant chips stacked on a plate with white yogurt dip in a bowl"
+  "en": "thin crispy golden eggplant chips stacked on a plate with white yogurt dip in a bowl",
+  "kategori": "zeytinyagli",
+  "altBaslik": "İncecik dilimlenip mısır unuyla kızaran patlıcan; çıtır çıtır bir akşam atıştırması"
  },
  {
   "slug": "airfryer-sebzeli-tavuk-sis",
   "tr": "Sebzeli Tavuk Şiş",
-  "en": "skewers of grilled chicken cubes with red and green pepper and onion pieces"
+  "en": "skewers of grilled chicken cubes with red and green pepper and onion pieces",
+  "kategori": "ana-yemek",
+  "altBaslik": "Salçalı marineli tavuk ve renkli sebzeler mini şişlerde; mangal tadı balkonsuz"
  },
  {
   "slug": "airfryer-falafel",
   "tr": "Airfryer Falafel",
-  "en": "golden brown falafel balls"
+  "en": "golden brown falafel balls",
+  "kategori": "ana-yemek",
+  "altBaslik": "Islatılmış nohut ve bol yeşillikle klasik doku; kızartma yağına hiç girmeden"
  },
  {
   "slug": "airfryer-kok-sebze-kavurmasi",
   "tr": "Fırın Kök Sebze Kavurması",
-  "en": "roasted root vegetable chunks of carrot"
+  "en": "roasted root vegetable chunks of carrot",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Patates, havuç ve soğan kekikli zeytinyağıyla karamelize; her yemeğin yanına gider"
  },
  {
   "slug": "cilbir-modern",
   "tr": "Modern Çılbır",
-  "en": "single poached egg with runny yolk on a thin herbed yogurt bed"
+  "en": "single poached egg with runny yolk on a thin herbed yogurt bed",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Sarımsaklı süzme yoğurt üzerinde poşe yumurta, kızgın tereyağlı pul biber sosuyla"
  },
  {
   "slug": "avokadolu-yumurtali-tost",
   "tr": "Avokadolu Yumurtalı Tost",
-  "en": "toasted bread topped with mashed green avocado and a sunny fried egg"
+  "en": "toasted bread topped with mashed green avocado and a sunny fried egg",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Limonlu avokado ezmesi ve üzerinde göz yumurta ile kafe usulü kızarmış ekmek"
  },
  {
   "slug": "kabarik-amerikan-pancake",
   "tr": "Kabarık Amerikan Pancake",
-  "en": "tall stack of fluffy golden pancakes with butter pat and syrup dripping down the sides"
+  "en": "tall stack of fluffy golden pancakes with butter pat and syrup dripping down the sides",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Klasik oranla hazırlanan puf puf pancake; üzerine bal ve tereyağı ile"
  },
  {
   "slug": "tarcinli-fransiz-tostu",
   "tr": "Tarçınlı Fransız Tostu",
-  "en": "golden French toast slices dusted with cinnamon and powdered sugar"
+  "en": "golden French toast slices dusted with cinnamon and powdered sugar",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Sütlü yumurtaya batırılan dilimler tereyağında kızarır; bal ve çilekle taçlanır"
  },
  {
   "slug": "krem-peynirli-bazlama-tost",
   "tr": "Krem Peynirli Bazlama Tost",
-  "en": "grilled thick flatbread toast halves with golden browned spots"
+  "en": "grilled thick flatbread toast halves with golden browned spots",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Sıcak sandviç ekmeğinin içine krem peynir ve kremamsı sıvı yumurta dolgusu"
  },
  {
   "slug": "firinda-yumurtali-avokado",
   "tr": "Fırında Yumurtalı Avokado",
-  "en": "baked avocado halves each filled with a cooked egg"
+  "en": "baked avocado halves each filled with a cooked egg",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Çekirdek yuvasına kırılan yumurtayla fırınlanan avokado; pratik ve doyurucu"
  },
  {
   "slug": "muzlu-fistik-ezmeli-gece-yulafi",
   "tr": "Muzlu Fıstık Ezmeli Gece Yulafı",
-  "en": "overnight oats in a glass jar layered with banana slices and peanut butter swirl"
+  "en": "overnight oats in a glass jar layered with banana slices and peanut butter swirl",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Akşamdan hazırlanan overnight oats; sabah kaşıklamaya hazır, pişirme yok"
  },
  {
   "slug": "akdeniz-usulu-protein-bowl",
   "tr": "Akdeniz Usulü Protein Bowl",
-  "en": "protein bowl with grilled chicken"
+  "en": "protein bowl with grilled chicken",
+  "kategori": "salata",
+  "altBaslik": "Izgara tavuk, haşlanmış nohut ve taze sebzeler limonlu zeytinyağı sosla buluşuyor"
  },
  {
   "slug": "ton-balikli-bowl",
   "tr": "Ton Balıklı Bowl",
-  "en": "tuna bowl with bulgur"
+  "en": "tuna bowl with bulgur",
+  "kategori": "salata",
+  "altBaslik": "Pişirme gerektirmeyen ferah bir kase: ton balığı, mısır, zeytin ve taze yeşillik"
  },
  {
   "slug": "tavuklu-sezar-salata",
   "tr": "Tavuklu Sezar Salata",
-  "en": "Caesar salad with grilled chicken slices"
+  "en": "Caesar salad with grilled chicken slices",
+  "kategori": "salata",
+  "altBaslik": "Çıtır ev krutonu, ızgara tavuk ve parmesanlı klasik sezar sosla doyurucu salata"
  },
  {
   "slug": "bulgurlu-buda-bowl",
   "tr": "Bulgurlu Buda Bowl",
-  "en": "colorful buddha bowl with bulgur"
+  "en": "colorful buddha bowl with bulgur",
+  "kategori": "salata",
+  "altBaslik": "Kinoa yerine bulgurla kurulan yerli buda bowl; renkli sebzeler ve tahinli sosla"
  },
  {
   "slug": "firin-beyaz-peynirli-makarna",
   "tr": "Fırında Beyaz Peynirli Makarna",
-  "en": "baked pasta with softened white cheese block and burst cherry tomatoes stirred creamy"
+  "en": "baked pasta with softened white cheese block and burst cherry tomatoes stirred creamy",
+  "kategori": "ana-yemek",
+  "altBaslik": "Viral feta makarnanın bizim mutfağa uyarlanmış hali: fırında eriyen peynir ve domates"
  },
  {
   "slug": "kremali-mantarli-makarna",
   "tr": "Kremalı Mantarlı Makarna",
-  "en": "pasta in silky cream sauce with sauteed mushroom slices and parsley"
+  "en": "pasta in silky cream sauce with sauteed mushroom slices and parsley",
+  "kategori": "ana-yemek",
+  "altBaslik": "İyice kavrulmuş mantarların kremayla buluştuğu, restoran kıvamında bir klasik"
  },
  {
   "slug": "ev-yapimi-mac-and-cheese",
   "tr": "Ev Yapımı Mac and Cheese",
-  "en": "baking dish of macaroni elbows lightly coated in yellow cheese sauce"
+  "en": "baking dish of macaroni elbows lightly coated in yellow cheese sauce",
+  "kategori": "ana-yemek",
+  "altBaslik": "Beşamel tabanlı, çift peynirli ve üstü çıtır çıtır fırınlanmış Amerikan klasiği"
  },
  {
   "slug": "tek-tencere-domatesli-spagetti",
   "tr": "Tek Tencere Domatesli Spagetti",
-  "en": "spaghetti twirled in glossy red tomato sauce with basil leaves"
+  "en": "spaghetti twirled in glossy red tomato sauce with basil leaves",
+  "kategori": "ana-yemek",
+  "altBaslik": "Spagettinin sosuyla birlikte tek tencerede piştiği, bulaşık dostu pratik akşam yemeği"
  },
  {
   "slug": "sucuklu-makarna",
   "tr": "Sucuklu Makarna",
-  "en": "pasta tossed with red spicy sausage slices in tomato sauce"
+  "en": "pasta tossed with red spicy sausage slices in tomato sauce",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kendi yağında çıtırlaşan sucuk ve salçalı tereyağıyla 15 dakikada doyurucu bir tabak"
  },
  {
   "slug": "tavuklu-kori-soslu-noodle",
   "tr": "Tavuklu Köri Soslu Noodle",
-  "en": "tangle of noodles with chicken strips and colorful peppers"
+  "en": "tangle of noodles with chicken strips and colorful peppers",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tek tavada pişen, kremalı köri sosuyla sarılmış tavuklu noodle; sipariş vermeye son"
  },
  {
   "slug": "citir-parmesanli-firin-makarna",
   "tr": "Çıtır Parmesanlı Fırın Makarna",
-  "en": "baked pasta with golden crispy parmesan breadcrumb crust"
+  "en": "baked pasta with golden crispy parmesan breadcrumb crust",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kremalı tabanın üzerinde parmesanlı galeta kabuğuyla çatırdayan nefis fırın makarnası"
  },
  {
   "slug": "roka-pestolu-spagetti",
   "tr": "Roka Pestolu Spagetti",
-  "en": "spaghetti coated in bright green arugula pesto with pine nuts and parmesan shavings"
+  "en": "spaghetti coated in bright green arugula pesto with pine nuts and parmesan shavings",
+  "kategori": "ana-yemek",
+  "altBaslik": "Cevizli ve hafif acımsı roka pestosuyla 20 dakikada hazır, ferah bir spagetti tabağı"
  },
  {
   "slug": "sarimsakli-sehriyeli-pilav-bowl",
   "tr": "Sarımsaklı Tereyağlı Şehriye Bowl",
-  "en": "golden buttery toasted orzo pilaf with garlic in a cozy bowl"
+  "en": "golden buttery toasted orzo pilaf with garlic in a cozy bowl",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tek tencerede önce tavuk sonra sarımsaklı şehriyeli pilav; kaseye kur, üstüne diz"
  },
  {
   "slug": "acili-tavuklu-noodle-corbasi",
   "tr": "Acılı Tavuklu Noodle Çorbası",
-  "en": "spicy red chicken noodle soup with chili oil swirl"
+  "en": "spicy red chicken noodle soup with chili oil swirl",
+  "kategori": "corba",
+  "altBaslik": "Ramen esintili ama ev halinde: zencefilli acılı suda tavuk, noodle ve yumurta"
  },
  {
   "slug": "kremali-misir-corbasi",
   "tr": "Kremalı Mısır Çorbası",
-  "en": "creamy pale yellow corn soup with sweet corn kernels and cream swirl"
+  "en": "creamy pale yellow corn soup with sweet corn kernels and cream swirl",
+  "kategori": "corba",
+  "altBaslik": "Konserve mısırla çeyrek saatte hazırlanan ipeksi, hafif tatlı ve çocuk dostu çorba"
  },
  {
   "slug": "smash-burger",
   "tr": "Smash Burger",
-  "en": "smashed beef patty burger with crispy lacy edges"
+  "en": "smashed beef patty burger with crispy lacy edges",
+  "kategori": "ana-yemek",
+  "altBaslik": "Dantel kenarlı, karamelize kabuklu köftesiyle tek tavada gerçek Amerikan usulü"
  },
  {
   "slug": "citir-tavuk-burger",
   "tr": "Çıtır Tavuk Burger",
-  "en": "crispy golden fried chicken fillet burger with lettuce and creamy sauce in a glossy bun"
+  "en": "crispy golden fried chicken fillet burger with lettuce and creamy sauce in a glossy bun",
+  "kategori": "ana-yemek",
+  "altBaslik": "Yoğurtta dinlenmiş, pul pul kabuklu kızarmış tavuklu ev yapımı burger"
  },
  {
   "slug": "ev-usulu-tavuk-doner",
   "tr": "Ev Usulü Tavuk Döner",
-  "en": "thin sliced marinated chicken doner strips piled on flatbread with tomato"
+  "en": "thin sliced marinated chicken doner strips piled on flatbread with tomato",
+  "kategori": "ana-yemek",
+  "altBaslik": "Fırında kalıpta pişip incecik tıraşlanan, lavaşa sarılan ev döneri"
  },
  {
   "slug": "dana-tantuni",
   "tr": "Dana Tantuni",
-  "en": "finely chopped seasoned beef rolled tightly in thin lavash wrap with parsley and onions"
+  "en": "finely chopped seasoned beef rolled tightly in thin lavash wrap with parsley and onions",
+  "kategori": "ana-yemek",
+  "altBaslik": "Önce suda sonra yağda pişen incecik kıyılmış etiyle Mersin usulü dürüm"
  },
  {
   "slug": "teriyaki-tavuk-sandvic",
   "tr": "Teriyaki Tavuk Sandviç",
-  "en": "sandwich filled with glossy teriyaki glazed chicken slices"
+  "en": "sandwich filled with glossy teriyaki glazed chicken slices",
+  "kategori": "ana-yemek",
+  "altBaslik": "Soya ve balla parlatılmış tavuk parçalarıyla tatlı-tuzlu dengeli sandviç"
  },
  {
   "slug": "balli-hardalli-tavuk-wrap",
   "tr": "Ballı Hardallı Tavuk Wrap",
-  "en": "tortilla wrap sliced showing chicken strips"
+  "en": "tortilla wrap sliced showing chicken strips",
+  "kategori": "ana-yemek",
+  "altBaslik": "Izgara tavada mühürlenmiş tavuk ve çıtır yeşilliklerle tortilla dürümü"
  },
  {
   "slug": "firin-kumpir",
   "tr": "Fırın Kumpir",
-  "en": "large baked jacket potato split open"
+  "en": "large baked jacket potato split open",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kaşarla krema gibi açılmış közlenmiş patates, Ortaköy usulü bol malzeme"
  },
  {
   "slug": "zurna-kofte-durum",
   "tr": "Zurna Köfte Dürüm",
-  "en": "extra long thin wrap filled with grilled meatballs"
+  "en": "extra long thin wrap filled with grilled meatballs",
+  "kategori": "ana-yemek",
+  "altBaslik": "Patates kızartmasıyla doldurulup mühürlenen kol boyu bol malzemeli dürüm"
  },
  {
   "slug": "islak-hamburger",
   "tr": "Islak Hamburger",
-  "en": "small glossy steamed burgers soaked in garlicky tomato sauce"
+  "en": "small glossy steamed burgers soaked in garlicky tomato sauce",
+  "kategori": "ana-yemek",
+  "altBaslik": "Sarımsaklı domates sosuna banılıp buharda bekletilen Taksim klasiği"
  },
  {
   "slug": "cokertme-kebabi",
   "tr": "Çökertme Kebabı",
-  "en": "thin crispy shoestring fried potatoes topped with sliced beef strips"
+  "en": "thin crispy shoestring fried potatoes topped with sliced beef strips",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kibrit patates üstünde yoğurtlu, tereyağlı soslu bonfile; pratik Bodrum usulü"
  },
  {
   "slug": "tavuk-sis-durum",
   "tr": "Tavuk Şiş Dürüm",
-  "en": "grilled marinated chicken skewer cubes wrapped in lavash with onions and parsley"
+  "en": "grilled marinated chicken skewer cubes wrapped in lavash with onions and parsley",
+  "kategori": "ana-yemek",
+  "altBaslik": "Yoğurtlu salçalı marineyle ocakta mangal tadı veren şiş dürüm"
  },
  {
   "slug": "san-sebastian-cheesecake",
   "tr": "San Sebastian Cheesecake",
-  "en": "burnt basque cheesecake with dark caramelized top and creamy soft center"
+  "en": "burnt basque cheesecake with dark caramelized top and creamy soft center",
+  "kategori": "tatli",
+  "altBaslik": "Dışı karamelize, içi akışkan Bask usulü cheesecake — unsuz ve şaşırtıcı derecede kolay"
  },
  {
   "slug": "islak-brownie",
   "tr": "Islak Brownie",
-  "en": "fudgy dark chocolate brownie squares with glossy moist tops"
+  "en": "fudgy dark chocolate brownie squares with glossy moist tops",
+  "kategori": "tatli",
+  "altBaslik": "Yoğun çikolatalı, ortası nemli klasik brownie — çatlak üst yüzeyiyle tam kıvamında"
  },
  {
   "slug": "yumusak-damla-cikolatali-kurabiye",
   "tr": "Yumuşak Damla Çikolatalı Kurabiye",
-  "en": "soft golden cookies studded with melting chocolate chips"
+  "en": "soft golden cookies studded with melting chocolate chips",
+  "kategori": "tatli",
+  "altBaslik": "Kenarı hafif çıtır, ortası yumuşacık Amerikan usulü kurabiye — bol damla çikolatalı"
  },
  {
   "slug": "kedidili-tiramisu",
   "tr": "Kedidili Tiramisu",
-  "en": "layered tiramisu in a glass dish with ladyfinger biscuits"
+  "en": "layered tiramisu in a glass dish with ladyfinger biscuits",
+  "kategori": "tatli",
+  "altBaslik": "Kahveye banılmış kedidili katları ve mascarpone kremasıyla pişirmesiz İtalyan klasiği"
  },
  {
   "slug": "muzlu-magnolia",
   "tr": "Muzlu Magnolia",
-  "en": "creamy banana pudding cups layered with crushed biscuits and banana slices"
+  "en": "creamy banana pudding cups layered with crushed biscuits and banana slices",
+  "kategori": "tatli",
+  "altBaslik": "İpeksi muhallebi, bisküvi kırıkları ve muz dilimleriyle kat kat serinletici kup tatlısı"
  },
  {
   "slug": "cikolatali-sufle",
   "tr": "Çikolatalı Sufle",
-  "en": "chocolate souffle in a ramekin with molten chocolate center flowing out"
+  "en": "chocolate souffle in a ramekin with molten chocolate center flowing out",
+  "kategori": "tatli",
+  "altBaslik": "Kaşığı daldırınca içinden çikolata akan, unsuz ve tam ölçülü restoran klasiği"
  },
  {
   "slug": "tavada-bruksel-waffle",
   "tr": "Tavada Brüksel Waffle",
-  "en": "golden grid-patterned waffle topped with berries"
+  "en": "golden grid-patterned waffle topped with berries",
+  "kategori": "tatli",
+  "altBaslik": "Mayalı hamurla içi petek petek, dışı çıtır waffle — makinesiz, tavada ev versiyonu"
  },
  {
   "slug": "kadayifli-fistikli-kup",
   "tr": "Kadayıflı Fıstıklı Kup",
-  "en": "glass dessert cup layered with crispy golden shredded pastry"
+  "en": "glass dessert cup layered with crispy golden shredded pastry",
+  "kategori": "tatli",
+  "altBaslik": "Tereyağında kavrulmuş çıtır kadayıf, tahinli fıstık ve ipeksi çikolata ganajı bir kupta"
  },
  {
   "slug": "firinsiz-limonlu-cheesecake-kupu",
   "tr": "Fırınsız Limonlu Cheesecake Kupu",
-  "en": "no-bake cheesecake in a glass cup with biscuit crumb base"
+  "en": "no-bake cheesecake in a glass cup with biscuit crumb base",
+  "kategori": "tatli",
+  "altBaslik": "Bisküvi tabanlı, limon kokulu hafif krem peynir dolgusuyla pişirmesiz ferah kup"
  },
  {
   "slug": "tarcinli-rulo-corek",
   "tr": "Tarçınlı Rulo Çörek",
-  "en": "soft cinnamon swirl rolls with white icing glaze drizzle"
+  "en": "soft cinnamon swirl rolls with white icing glaze drizzle",
+  "kategori": "hamur-isi",
+  "altBaslik": "Pamuk gibi mayalı hamur, bol tarçınlı dolgu ve krem peynirli glazürle yumuşacık çörek"
  },
  {
   "slug": "tarcin-sekerli-citir-cubuklar",
   "tr": "Tarçın Şekerli Çıtır Çubuklar",
-  "en": "crispy golden pastry sticks coated in cinnamon sugar"
+  "en": "crispy golden pastry sticks coated in cinnamon sugar",
+  "kategori": "hamur-isi",
+  "altBaslik": "Haşlanmış hamurdan kızgın yağda kabaran, tarçınlı şekere bulanmış çıtır çubuklar"
  },
  {
   "slug": "beyaz-cikolatali-blondie",
   "tr": "Beyaz Çikolatalı Blondie",
-  "en": "golden blondie squares studded with white chocolate chunks"
+  "en": "golden blondie squares studded with white chocolate chunks",
+  "kategori": "tatli",
+  "altBaslik": "Brownie kıvamında ama beyaz çikolatalı: dışı ince kabuklu, içi nemli sarışın kek"
  },
  {
   "slug": "cifte-cikolatali-cookie",
   "tr": "Çifte Çikolatalı Cookie",
-  "en": "dark chocolate cookies with cracked tops and melting chocolate chunks"
+  "en": "dark chocolate cookies with cracked tops and melting chocolate chunks",
+  "kategori": "tatli",
+  "altBaslik": "Kakaolu hamura gömülü bol damla çikolata: kenarı çıtır, ortası yumuşacık kurabiye"
  },
  {
   "slug": "yulafli-fistik-ezmeli-cookie",
   "tr": "Yulaflı Fıstık Ezmeli Cookie",
-  "en": "golden oatmeal peanut butter cookies with crosshatch fork pattern"
+  "en": "golden oatmeal peanut butter cookies with crosshatch fork pattern",
+  "kategori": "tatli",
+  "altBaslik": "Fırın gerektirmeyen üç temel malzemeli pratik kurabiye — tatlı krizine 15 dakikada çözüm"
  },
  {
   "slug": "bardakta-cilekli-cheesecake",
   "tr": "Bardakta Çilekli Cheesecake",
-  "en": "strawberry cheesecake in a glass cup"
+  "en": "strawberry cheesecake in a glass cup",
+  "kategori": "tatli",
+  "altBaslik": "Tek kişilik bardaklarda bisküvi tabanlı, fırınsız çilekli cheesecake sunumu"
  },
  {
   "slug": "bardakta-cikolatali-mus",
   "tr": "Bardakta Çikolatalı Mus",
-  "en": "airy dark chocolate mousse in a glass cup topped with whipped cream swirl and chocolate shavings"
+  "en": "airy dark chocolate mousse in a glass cup topped with whipped cream swirl and chocolate shavings",
+  "kategori": "tatli",
+  "altBaslik": "Yalnızca çikolata ve kremayla hazırlanan havadar bitter mus — iki malzemeli lüks"
  },
  {
   "slug": "karamelize-biskuvili-kup",
   "tr": "Karamelize Bisküvili Kup",
-  "en": "glass dessert cup layered with caramel biscuit crumbs"
+  "en": "glass dessert cup layered with caramel biscuit crumbs",
+  "kategori": "tatli",
+  "altBaslik": "Sütte yumuşayan karamelize bisküvi katları ve yoğun kremalı fırınsız bardak tatlısı"
  },
  {
   "slug": "kahveli-latte-kupu",
   "tr": "Kahveli Latte Kupu",
-  "en": "coffee latte dessert in a glass cup with layered coffee cream"
+  "en": "coffee latte dessert in a glass cup with layered coffee cream",
+  "kategori": "tatli",
+  "altBaslik": "Soğuk kahveye bandırılmış kedidili ve mascarpone kremasıyla latte tadında kup"
  },
  {
   "slug": "firinsiz-cikolatali-salam",
   "tr": "Fırınsız Çikolatalı Salam",
-  "en": "chocolate salami log dusted with powdered sugar"
+  "en": "chocolate salami log dusted with powdered sugar",
+  "kategori": "tatli",
+  "altBaslik": "Rulo yapıp dilimlenen bisküvili çikolata; pudra şekerli, salam görünümlü tatlı"
  },
  {
   "slug": "limon-kremali-mini-tart",
   "tr": "Limon Kremalı Mini Tart",
-  "en": "mini golden tart shells filled with bright yellow lemon cream"
+  "en": "mini golden tart shells filled with bright yellow lemon cream",
+  "kategori": "hamur-isi",
+  "altBaslik": "Kum gibi dağılan tart kabuğunda ipeksi ev yapımı limon kreması — ferah bir kapanış tatlısı"
  },
  {
   "slug": "kat-kat-pankek-keki",
   "tr": "Kat Kat Pankek Keki",
-  "en": "tall layered pancake cake with cream spread between many thin pancake layers"
+  "en": "tall layered pancake cake with cream spread between many thin pancake layers",
+  "kategori": "tatli",
+  "altBaslik": "Üst üste dizilen ince pankekler ve krem peynirli kremayla fırınsız kat pastası"
  },
  {
   "slug": "tahinli-cevizli-rulo-corek",
   "tr": "Tahinli Cevizli Rulo Çörek",
-  "en": "swirled buns with dark tahini and walnut spiral filling"
+  "en": "swirled buns with dark tahini and walnut spiral filling",
+  "kategori": "hamur-isi",
+  "altBaslik": "Mayalı yumuşak hamurun tahin ve cevizle sarıldığı, dilim dilim açılan spiral çörekler"
  },
  {
   "slug": "akiskan-cikolatali-kurabiye",
   "tr": "Akışkan Çikolatalı Kurabiye",
-  "en": "golden cookie broken open with molten chocolate center flowing out"
+  "en": "golden cookie broken open with molten chocolate center flowing out",
+  "kategori": "tatli",
+  "altBaslik": "İkiye bölününce içinden sıcak çikolata akan dolgulu kakaolu kurabiye"
  },
  {
   "slug": "zeytinyagli-yaprak-sarma",
   "tr": "Zeytinyağlı Yaprak Sarma",
-  "en": "glossy dark green grape leaf rolls filled with rice"
+  "en": "glossy dark green grape leaf rolls filled with rice",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Çam fıstıklı, kuş üzümlü iç pirinçle sarılan incecik klasik; soğuk servis edilir."
  },
  {
   "slug": "imam-bayildi",
   "tr": "İmam Bayıldı",
-  "en": "whole braised eggplant split open filled with caramelized onions and tomatoes"
+  "en": "whole braised eggplant split open filled with caramelized onions and tomatoes",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Bol soğanlı, sarımsaklı domates dolgusuyla zeytinyağında pişen Osmanlı klasiği."
  },
  {
   "slug": "zeytinyagli-taze-fasulye",
   "tr": "Zeytinyağlı Taze Fasulye",
-  "en": "green beans stewed with tomatoes and onions in olive oil"
+  "en": "green beans stewed with tomatoes and onions in olive oil",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Domatesli, kendi suyunda kısık ateşte pişen yaz sofralarının vazgeçilmezi."
  },
  {
   "slug": "zeytinyagli-enginar",
   "tr": "Zeytinyağlı Enginar",
-  "en": "artichoke bottoms filled with peas"
+  "en": "artichoke bottoms filled with peas",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Havuç ve patatesle doldurulmuş, limonlu suda pişen zarif bahar yemeği."
  },
  {
   "slug": "zeytinyagli-pirasa",
   "tr": "Zeytinyağlı Pırasa",
-  "en": "sliced leeks stewed with carrot rounds and rice in lemony olive oil"
+  "en": "sliced leeks stewed with carrot rounds and rice in lemony olive oil",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Havuçlu, bir avuç pirinçle bağlanan hafif ve sulu kış klasiği."
  },
  {
   "slug": "zeytinyagli-barbunya",
   "tr": "Zeytinyağlı Barbunya",
-  "en": "pink-speckled borlotti beans in olive oil tomato sauce with carrot slices"
+  "en": "pink-speckled borlotti beans in olive oil tomato sauce with carrot slices",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Havuçlu, domatesli tencere klasiği; kuru fasulyeyle de aynı usulde pişer."
  },
  {
   "slug": "karalahana-corbasi",
   "tr": "Karalahana Çorbası",
-  "en": "hearty dark green collard soup with cranberry beans and cornmeal"
+  "en": "hearty dark green collard soup with cranberry beans and cornmeal",
+  "kategori": "corba",
+  "altBaslik": "Barbunyalı, mısır unuyla kıvam alan Karadeniz sofralarının kış klasiği"
  },
  {
   "slug": "karalahana-sarmasi",
   "tr": "Karalahana Sarması",
-  "en": "rolled dark green collard leaf wraps lined in a pan"
+  "en": "rolled dark green collard leaf wraps lined in a pan",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kıymalı pirinç içiyle sarılan, salçalı suyunda pişen Karadeniz usulü sarma"
  },
  {
   "slug": "karalahana-diblesi",
   "tr": "Karalahana Diblesi",
-  "en": "soft braised dark collard greens with rice grains"
+  "en": "soft braised dark collard greens with rice grains",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Pirinçle harmanlanıp kendi suyunda pişen, Rize mutfağının mütevazı lezzeti"
  },
  {
   "slug": "taze-fasulye-diblesi",
   "tr": "Taze Fasulye Diblesi",
-  "en": "braised green beans with rice grains and diced tomato"
+  "en": "braised green beans with rice grains and diced tomato",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Yaz fasulyesinin pirinçle buluştuğu, az sulu Karadeniz usulü sebze yemeği"
  },
  {
   "slug": "hamsili-pilav",
   "tr": "Hamsili Pilav",
-  "en": "golden dome-shaped rice cake crusted with small silver anchovy fillets arranged in rays"
+  "en": "golden dome-shaped rice cake crusted with small silver anchovy fillets arranged in rays",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "İç pilavı hamsi zırhıyla saran, fırından ters çevrilerek çıkan kıyı klasiği"
  },
  {
   "slug": "hamsi-bugulama",
   "tr": "Hamsi Buğulama",
-  "en": "small silver anchovies arranged over tomato"
+  "en": "small silver anchovies arranged over tomato",
+  "kategori": "ana-yemek",
+  "altBaslik": "Domates ve biber yatağında kendi buharıyla pişen en hafif hamsi hali"
  },
  {
   "slug": "hamsili-misir-ekmegi",
   "tr": "Mısır Unlu Hamsili Ekmek",
-  "en": "golden cornbread loaf slices studded with small anchovy fillets and greens"
+  "en": "golden cornbread loaf slices studded with small anchovy fillets and greens",
+  "kategori": "hamur-isi",
+  "altBaslik": "İçine hamsi gömülü, mısır unlu fırın ekmeği — Doğu Karadeniz ev hali"
  },
  {
   "slug": "laz-boregi",
   "tr": "Laz Böreği",
-  "en": "golden layered phyllo pastry squares with creamy custard filling"
+  "en": "golden layered phyllo pastry squares with creamy custard filling",
+  "kategori": "tatli",
+  "altBaslik": "Muhallebi dolgulu, hafif şerbetli katlı tatlı börek — üzerine bir tutam karabiber"
  },
  {
   "slug": "trabzon-kuru-fasulyesi",
   "tr": "Trabzon Kuru Fasulyesi",
-  "en": "creamy white beans in rich buttery tomato stew"
+  "en": "creamy white beans in rich buttery tomato stew",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bol tereyağlı, çift salçalı ve tane tane — güveç tadında Karadeniz fasulyesi"
  },
  {
   "slug": "isirgan-corbasi",
   "tr": "Isırgan Çorbası",
-  "en": "vibrant green nettle soup thickened with cornmeal"
+  "en": "vibrant green nettle soup thickened with cornmeal",
+  "kategori": "corba",
+  "altBaslik": "Bahar ısırganıyla, mısır unuyla koyulaşan şifalı Karadeniz çorbası"
  },
  {
   "slug": "pazi-sarmasi",
   "tr": "Pazı Sarması",
-  "en": "rolled green chard leaf wraps lined in a pot"
+  "en": "rolled green chard leaf wraps lined in a pot",
+  "kategori": "ana-yemek",
+  "altBaslik": "Yumuşacık pazı yapraklarında kıymalı iç — Karadeniz usulü, yoğurt eşliğinde"
  },
  {
   "slug": "pazili-misir-yemegi",
   "tr": "Pazılı Mısır Yemeği",
-  "en": "sauteed green chard leaves with yellow corn kernels"
+  "en": "sauteed green chard leaves with yellow corn kernels",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Taze mısır taneleriyle pazının aynı tencerede buluştuğu yayla yemeği"
  },
  {
   "slug": "taze-misir-haslama",
   "tr": "Taze Mısır Haşlama",
-  "en": "boiled yellow corn cobs brushed with melted butter"
+  "en": "boiled yellow corn cobs brushed with melted butter",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Sütlü suda haşlanan yaz mısırı — sokak klasiğinin evde en lezzetli hali"
  },
  {
   "slug": "keskek-dugun-usulu",
   "tr": "Keşkek",
-  "en": "creamy pounded wheat and shredded meat porridge"
+  "en": "creamy pounded wheat and shredded meat porridge",
+  "kategori": "ana-yemek",
+  "altBaslik": "Ege düğünlerinin baş tacı; dövme buğdayla saatlerce pişen, tereyağlı tel tel et keyfi"
  },
  {
   "slug": "izmir-boyozu",
   "tr": "İzmir Boyozu",
-  "en": "round golden flaky swirled pastry buns piled on a plate"
+  "en": "round golden flaky swirled pastry buns piled on a plate",
+  "kategori": "hamur-isi",
+  "altBaslik": "İzmir'in Sefarad mirası çıtır katlı hamur; ev fırınında sabah kahvaltısının yıldızı"
  },
  {
   "slug": "ev-usulu-kumru",
   "tr": "Ev Usulü Kumru",
-  "en": "toasted oval sandwich bun filled with grilled sausage slices"
+  "en": "toasted oval sandwich bun filled with grilled sausage slices",
+  "kategori": "hamur-isi",
+  "altBaslik": "Çeşme'nin efsane sandviçi evde: kızgın tavada sucuk, eriyen kaşar ve közlenmiş biber"
  },
  {
   "slug": "yumurtali-ot-kavurmasi",
   "tr": "Yumurtalı Ot Kavurması",
-  "en": "sauteed wild greens with sunny-side-up eggs nested on top"
+  "en": "sauteed wild greens with sunny-side-up eggs nested on top",
+  "kategori": "ana-yemek",
+  "altBaslik": "Ege pazarlarının bahar otları ısırgan ve pazı, soğanla kavrulup yumurtayla buluşuyor"
  },
  {
   "slug": "ege-usulu-enginar-dolmasi",
   "tr": "Ege Usulü Enginar Dolması",
-  "en": "artichoke bowls filled with herbed rice"
+  "en": "artichoke bowls filled with herbed rice",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Çanak enginar, fıstıklı üzümlü iç pilavla doldurulup zeytinyağında pişiyor"
  },
  {
   "slug": "naneli-sakiz-kabagi-sote",
   "tr": "Naneli Sakız Kabağı Sote",
-  "en": "sauteed pale green zucchini slices with fresh mint leaves"
+  "en": "sauteed pale green zucchini slices with fresh mint leaves",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Açık yeşil sakız kabağı yüksek ateşte diri sote edilip naneli süzme yoğurtla buluşuyor"
  },
  {
   "slug": "sebzeli-levrek-bugulama",
   "tr": "Sebzeli Levrek Buğulama",
-  "en": "whole white sea bass on a bed of tomato"
+  "en": "whole white sea bass on a bed of tomato",
+  "kategori": "ana-yemek",
+  "altBaslik": "Ege koylarının klasiği: domates, biber ve limonla kendi buharında pişen yumuşacık levrek"
  },
  {
   "slug": "pazili-ege-boregi",
   "tr": "Pazılı Ege Böreği",
-  "en": "golden baked layered pastry squares with green chard filling visible"
+  "en": "golden baked layered pastry squares with green chard filling visible",
+  "kategori": "hamur-isi",
+  "altBaslik": "Bol pazılı, lor peynirli tepsi böreği; Ege köy kahvaltılarının zeytinyağlı mirası"
  },
  {
   "slug": "lor-peynirli-ege-salatasi",
   "tr": "Lor Peynirli Ege Salatası",
-  "en": "fresh salad of tomato"
+  "en": "fresh salad of tomato",
+  "kategori": "salata",
+  "altBaslik": "Roka, nane ve zeytinle serin bir Ege sofrası; kekikli zeytinyağıyla tazelenen lor"
  },
  {
   "slug": "cevizli-kuru-incir-tatlisi",
   "tr": "Cevizli Kuru İncir Tatlısı",
-  "en": "glossy syrup-poached dried figs stuffed with walnuts"
+  "en": "glossy syrup-poached dried figs stuffed with walnuts",
+  "kategori": "tatli",
+  "altBaslik": "Aydın inciri ceviz dolgusuyla hafif şerbette pişiyor; şerbeti incirin kendi balından"
  },
  {
   "slug": "zeytinli-ege-keki",
   "tr": "Zeytinli Ege Keki",
-  "en": "sliced savory loaf cake studded with black olives and white cheese"
+  "en": "sliced savory loaf cake studded with black olives and white cheese",
+  "kategori": "hamur-isi",
+  "altBaslik": "Kekikli, beyaz peynirli tuzlu kek; zeytinyağıyla yapılan bu kek çay saatinin Egelisi"
  },
  {
   "slug": "ege-usulu-domates-dolmasi",
   "tr": "Ege Usulü Domates Dolması",
-  "en": "ripe red tomatoes stuffed with herbed rice"
+  "en": "ripe red tomatoes stuffed with herbed rice",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Olgun yaz domatesi naneli iç pilavla dolduruluyor; soğuk servis edilen zeytinyağlı klasik"
  },
  {
   "slug": "yalanci-sogus-durum",
   "tr": "Söğüş Dürüm",
-  "en": "rolled thin flatbread wrap filled with tomato"
+  "en": "rolled thin flatbread wrap filled with tomato",
+  "kategori": "hamur-isi",
+  "altBaslik": "İzmir gece sofralarının söğüş dürümü ev usulü: bol yeşillikli, sumaklı, etsiz ferah dürüm"
  },
  {
   "slug": "icli-kofte-haslama",
   "tr": "Haşlama İçli Köfte",
-  "en": "oval brown bulgur shells with minced meat and walnut filling"
+  "en": "oval brown bulgur shells with minced meat and walnut filling",
+  "kategori": "ana-yemek",
+  "altBaslik": "Antep usulü ince bulgur kabuğunda cevizli kıymalı iç; suda haşlanan hafif klasik"
  },
  {
   "slug": "etsiz-cig-kofte",
   "tr": "Etsiz Çiğ Köfte",
-  "en": "hand-pressed reddish-brown spiced bulgur patties with finger marks"
+  "en": "hand-pressed reddish-brown spiced bulgur patties with finger marks",
+  "kategori": "salata",
+  "altBaslik": "Urfa usulü bol isotlu; patatesle bağlanan, yoğurdukça kıvam alan meze köfte"
  },
  {
   "slug": "beyran-corbasi",
   "tr": "Beyran Çorbası",
-  "en": "spicy red lamb and rice soup with shredded meat"
+  "en": "spicy red lamb and rice soup with shredded meat",
+  "kategori": "corba",
+  "altBaslik": "Gaziantep sabahlarının bol sarımsaklı, acılı kuzu incik çorbası; ev uyarlaması"
  },
  {
   "slug": "anali-kizli",
   "tr": "Analı Kızlı",
-  "en": "stuffed bulgur balls large and small with chickpeas"
+  "en": "stuffed bulgur balls large and small with chickpeas",
+  "kategori": "ana-yemek",
+  "altBaslik": "İçli iri köfteler ve minik yavrularıyla nohutlu salçalı suda pişen Antep klasiği"
  },
  {
   "slug": "yuvalama",
   "tr": "Yuvalama",
-  "en": "tiny white rice and meat dumplings with chickpeas"
+  "en": "tiny white rice and meat dumplings with chickpeas",
+  "kategori": "ana-yemek",
+  "altBaslik": "Gaziantep bayramlarının minik pirinç köfteli, nohutlu, naneli yoğurtlu yemeği"
  },
  {
   "slug": "antep-patlican-kebabi",
   "tr": "Antep Patlıcan Kebabı",
-  "en": "skewered alternating eggplant rounds and meatballs lined in a baking tray"
+  "en": "skewered alternating eggplant rounds and meatballs lined in a baking tray",
+  "kategori": "ana-yemek",
+  "altBaslik": "Fırın uyarlaması: köfte ve patlıcan dizisi, közlenmiş domates ve biberle"
  },
  {
   "slug": "urfa-tepsi-kebabi",
   "tr": "Urfa Usulü Tepsi Kebabı",
-  "en": "baked ground meat kebab in a round tray topped with tomato slices and green peppers"
+  "en": "baked ground meat kebab in a round tray topped with tomato slices and green peppers",
+  "kategori": "ana-yemek",
+  "altBaslik": "Elle yayılan baharatlı kıyma üzerine patates, domates ve biberle fırında ev kebabı"
  },
  {
   "slug": "eksili-ufak-kofte",
   "tr": "Ekşili Ufak Köfte",
-  "en": "small bulgur meatballs"
+  "en": "small bulgur meatballs",
+  "kategori": "ana-yemek",
+  "altBaslik": "Antep sofralarının nar ekşili salçalı suyunda pişen fındık büyüklüğünde bulgur köftesi"
  },
  {
   "slug": "adana-bicak-arasi-ezme",
   "tr": "Adana Bıçak Arası Ezme",
-  "en": "finely chopped tomato"
+  "en": "finely chopped tomato",
+  "kategori": "salata",
+  "altBaslik": "Kebapçı usulü satırla incecik kıyılan domatesli acılı ezme; ateş görmeden hazır"
  },
  {
   "slug": "mardin-sembusek",
   "tr": "Mardin Usulü Sembusek",
-  "en": "golden half-moon stuffed flatbreads with minced meat filling"
+  "en": "golden half-moon stuffed flatbreads with minced meat filling",
+  "kategori": "hamur-isi",
+  "altBaslik": "Kıymalı baharatlı içiyle yarım ay kapatılıp tavada pişen incecik Mardin böreği"
  },
  {
   "slug": "fistikli-sillik",
   "tr": "Fıstıklı Şıllık Tatlısı",
-  "en": "layered thin crepes soaked in syrup topped with bright green ground pistachios"
+  "en": "layered thin crepes soaked in syrup topped with bright green ground pistachios",
+  "kategori": "tatli",
+  "altBaslik": "Antepʼin krep katları arasına bol fıstık serpilen, şerbetle ıslanan tepsi tatlısı"
  },
  {
   "slug": "antep-peynir-helvasi",
   "tr": "Antep Usulü Peynir Helvası",
-  "en": "golden semolina cheese halva with soft stretchy texture"
+  "en": "golden semolina cheese halva with soft stretchy texture",
+  "kategori": "tatli",
+  "altBaslik": "Tuzsuz taze peynirle lif lif çekilen irmikli sıcak tatlı; fıstıkla taçlanır"
  },
  {
   "slug": "sumakli-tepsi-koftesi",
   "tr": "Sumaklı Piyazlı Tepsi Köftesi",
-  "en": "baked tray meatball squares topped with sumac onion and parsley salad"
+  "en": "baked tray meatball squares topped with sumac onion and parsley salad",
+  "kategori": "ana-yemek",
+  "altBaslik": "Fırında tek parça pişen baharatlı köfte; sumaklı soğan piyazı ve lavaş eşliğinde"
  },
  {
   "slug": "kayseri-yaglamasi",
   "tr": "Kayseri Yağlaması",
-  "en": "stacked thin flatbread layers with spiced minced meat between"
+  "en": "stacked thin flatbread layers with spiced minced meat between",
+  "kategori": "hamur-isi",
+  "altBaslik": "Kat kat yufka arasına kıymalı sos ve sarımsaklı yoğurt — Kayseri sofralarının gururu"
  },
  {
   "slug": "testi-kebabi",
   "tr": "Testi Kebabı (Güveçte)",
-  "en": "beef and vegetable stew served from an opened clay jug into a rustic bowl"
+  "en": "beef and vegetable stew served from an opened clay jug into a rustic bowl",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kapadokya klasiğinin toprak güveçte ev uyarlaması — kapağı sofrada açılır"
  },
  {
   "slug": "konya-etli-ekmek",
   "tr": "Konya Etli Ekmek (Ev Usulü)",
-  "en": "long thin crisp flatbread topped with spiced minced meat and peppers"
+  "en": "long thin crisp flatbread topped with spiced minced meat and peppers",
+  "kategori": "hamur-isi",
+  "altBaslik": "Uzun ince açılan hamurda baharatlı kıyma — taş fırın tadını ev fırınına taşıyan tarif"
  },
  {
   "slug": "ankara-tava",
   "tr": "Ankara Tava",
-  "en": "roasted lamb shank on golden orzo pilaf in a round copper tray"
+  "en": "roasted lamb shank on golden orzo pilaf in a round copper tray",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kuzu incik ve etin suyuyla pişen şehriyeli pilav — başkentin düğün klasiği"
  },
  {
   "slug": "nevzine",
   "tr": "Nevzine Tatlısı",
-  "en": "diamond-cut syrup-soaked semolina pastry pieces topped with crushed walnuts"
+  "en": "diamond-cut syrup-soaked semolina pastry pieces topped with crushed walnuts",
+  "kategori": "tatli",
+  "altBaslik": "Kayseri usulü cevizli, yoğurtlu şerbetli hamur tatlısı — baklavanın mütevazı kuzeni"
  },
  {
   "slug": "konya-firin-kebabi",
   "tr": "Konya Fırın Kebabı (Ev Usulü)",
-  "en": "slow-roasted tender lamb pieces with crispy golden edges on flatbread"
+  "en": "slow-roasted tender lamb pieces with crispy golden edges on flatbread",
+  "kategori": "ana-yemek",
+  "altBaslik": "Sadece et, tuz ve sabırla pişen Konya klasiği — ev fırınına uyarlanmış hali"
  },
  {
   "slug": "yag-mantisi",
   "tr": "Yağ Mantısı",
-  "en": "crispy fried golden dumpling parcels"
+  "en": "crispy fried golden dumpling parcels",
+  "kategori": "hamur-isi",
+  "altBaslik": "Kayseri usulü kızartılmış mantı — önce çıtır çıtır kızarır, sonra yoğurtla yumuşar"
  },
  {
   "slug": "sivas-koftesi",
   "tr": "Sivas Köftesi",
-  "en": "plump grilled beef meatballs with charred marks"
+  "en": "plump grilled beef meatballs with charred marks",
+  "kategori": "ana-yemek",
+  "altBaslik": "Baharatı az, eti bol köfte — ızgara tadını tavada yakalayan Sivas usulü"
  },
  {
   "slug": "anadolu-kesme-corbasi",
   "tr": "Kesme Çorbası",
-  "en": "hearty lentil and homemade flat noodle soup"
+  "en": "hearty lentil and homemade flat noodle soup",
+  "kategori": "corba",
+  "altBaslik": "Erişteli, mercimekli, yoğurt terbiyeli İç Anadolu çorbası — naneli tereyağıyla taçlanır"
  },
  {
   "slug": "tahinli-piyaz",
   "tr": "Antalya Usulü Tahinli Piyaz",
-  "en": "white bean salad coated in creamy tahini dressing"
+  "en": "white bean salad coated in creamy tahini dressing",
+  "kategori": "salata",
+  "altBaslik": "Tahinli, sirkeli sosuyla bildiğin piyazdan bambaşka — Antalyaʼnın imza salatası"
  },
  {
   "slug": "hibes",
   "tr": "Hibeş",
-  "en": "creamy pale tahini dip swirled in a shallow bowl"
+  "en": "creamy pale tahini dip swirled in a shallow bowl",
+  "kategori": "salata",
+  "altBaslik": "Antalyaʼnın kimyonlu tahin mezesi — beş dakikada hazır, ekmek doyuran lezzet"
  },
  {
   "slug": "cezerye",
   "tr": "Cezerye",
-  "en": "orange carrot confection cubes coated with shredded coconut"
+  "en": "orange carrot confection cubes coated with shredded coconut",
+  "kategori": "tatli",
+  "altBaslik": "Mersinʼin havuçlu, cevizli lokum kıvamında şekerlemesi — evde şaşırtıcı derecede kolay"
  },
  {
   "slug": "sicak-humus",
   "tr": "Sıcak Humus (Pastırmalı)",
-  "en": "warm golden chickpea puree in an oval baking dish topped with crispy pastrami slices and pine nuts"
+  "en": "warm golden chickpea puree in an oval baking dish topped with crispy pastrami slices and pine nuts",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Hatay usulü fırınlanmış humus — üzerinde tereyağlı pastırma, yanında bol ekmek"
  },
  {
   "slug": "ev-usulu-iskender",
   "tr": "Ev Usulü İskender",
-  "en": "sliced doner beef strips over diced flatbread"
+  "en": "sliced doner beef strips over diced flatbread",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tereyağlı domates sosu ve yoğurduyla lokanta İskender tadı — dönersiz, ev pratikliğinde"
  },
  {
   "slug": "margherita-pizza",
   "tr": "Ev Usulü Margherita Pizza",
-  "en": "round pizza with melted mozzarella"
+  "en": "round pizza with melted mozzarella",
+  "kategori": "ana-yemek",
+  "altBaslik": "Napoli klasiği; evde mayalanan ince hamur, domates sos ve bol mozzarella"
  },
  {
   "slug": "kiymali-besamelli-lazanya",
   "tr": "Kıymalı Beşamelli Lazanya",
-  "en": "square slice of layered lasagna with meat sauce and creamy bechamel"
+  "en": "square slice of layered lasagna with meat sauce and creamy bechamel",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bologna usulü kat kat lazanya; kıymalı domates sos ve ipeksi beşamelle"
  },
  {
   "slug": "mantarli-risotto",
   "tr": "Mantarlı Risotto",
-  "en": "creamy risotto rice with sauteed mushroom slices"
+  "en": "creamy risotto rice with sauteed mushroom slices",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Kuzey İtalya klasiği; baldo pirinçle kademeli pişen kremamsı mantarlı pilav"
  },
  {
   "slug": "pastirmali-carbonara",
   "tr": "Pastırmalı Carbonara",
-  "en": "spaghetti tangled with silky egg sauce and crispy pastrami bits"
+  "en": "spaghetti tangled with silky egg sauce and crispy pastrami bits",
+  "kategori": "ana-yemek",
+  "altBaslik": "Roma klasiğinin Türk usulü hali; guanciale yerine pastırma, yumurtalı ipeksi sos"
  },
  {
   "slug": "minestrone-corbasi",
   "tr": "Minestrone Çorbası",
-  "en": "chunky vegetable soup with beans"
+  "en": "chunky vegetable soup with beans",
+  "kategori": "corba",
+  "altBaslik": "İtalyan köy mutfağının bol sebzeli, makarnalı doyurucu klasik çorbası"
  },
  {
   "slug": "zeytinli-kekikli-focaccia",
   "tr": "Zeytinli Kekikli Focaccia",
-  "en": "golden dimpled focaccia bread slab topped with black olives and thyme"
+  "en": "golden dimpled focaccia bread slab topped with black olives and thyme",
+  "kategori": "hamur-isi",
+  "altBaslik": "Liguria usulü süngerimsi İtalyan ekmeği; bol zeytinyağı, zeytin ve kekikle"
  },
  {
   "slug": "patates-gnocchi",
   "tr": "Tereyağlı Adaçaylı Gnocchi",
-  "en": "soft ridged potato gnocchi pillows glossed with sage butter"
+  "en": "soft ridged potato gnocchi pillows glossed with sage butter",
+  "kategori": "ana-yemek",
+  "altBaslik": "Patates hamurundan minik İtalyan lokmaları; adaçaylı kızgın tereyağı sosuyla"
  },
  {
   "slug": "domatesli-bruschetta",
   "tr": "Domatesli Bruschetta",
-  "en": "toasted bread slices topped with diced tomato"
+  "en": "toasted bread slices topped with diced tomato",
+  "kategori": "salata",
+  "altBaslik": "Kızarmış sarımsaklı ekmek üstünde zeytinyağlı domates; Toskana meze klasiği"
  },
  {
   "slug": "caprese-salata",
   "tr": "Caprese Salata",
-  "en": "alternating red tomato slices and white mozzarella rounds with basil leaves"
+  "en": "alternating red tomato slices and white mozzarella rounds with basil leaves",
+  "kategori": "salata",
+  "altBaslik": "Capri adası klasiği; domates, mozzarella ve fesleğenin üç renkli buluşması"
  },
  {
   "slug": "penne-arrabbiata",
   "tr": "Penne Arrabbiata",
-  "en": "penne pasta tubes"
+  "en": "penne pasta tubes",
+  "kategori": "ana-yemek",
+  "altBaslik": "Roma usulü öfkeli makarna; sarımsaklı, acı pul biberli domates sosla"
  },
  {
   "slug": "firinda-patlican-parmigiana",
   "tr": "Fırında Patlıcan Parmigiana",
-  "en": "baked layered eggplant slices with tomato sauce and melted cheese"
+  "en": "baked layered eggplant slices with tomato sauce and melted cheese",
+  "kategori": "ana-yemek",
+  "altBaslik": "Güney İtalya klasiği; kat kat közlenmiş patlıcan, domates sos ve iki peynir"
  },
  {
   "slug": "cilekli-panna-cotta",
   "tr": "Çilek Soslu Panna Cotta",
-  "en": "white creamy panna cotta dome on a plate"
+  "en": "white creamy panna cotta dome on a plate",
+  "kategori": "tatli",
+  "altBaslik": "Piemonte klasiği; kaşığın yanından titreyen sütlü krema, taze çilek sosuyla"
  },
  {
   "slug": "sebzeli-frittata",
   "tr": "Sebzeli Frittata",
-  "en": "thick golden egg frittata wedge with peppers"
+  "en": "thick golden egg frittata wedge with peppers",
+  "kategori": "kahvaltilik",
+  "altBaslik": "İtalyan usulü fırında kalın omlet; kabak, biber ve parmesanla kahvaltı klasiği"
  },
  {
   "slug": "lorlu-limonlu-krep",
   "tr": "Lorlu Limonlu Tatlı Krep",
-  "en": "rolled thin crepes filled with lemon ricotta cream"
+  "en": "rolled thin crepes filled with lemon ricotta cream",
+  "kategori": "tatli",
+  "altBaslik": "İtalyan crespelle esintisi; ricotta yerine lorlu limonlu dolgu, ince kreplerde"
  },
  {
   "slug": "tavuklu-sebzeli-fried-rice",
   "tr": "Tavuklu Sebzeli Fried Rice",
-  "en": "stir-fried rice with chicken cubes"
+  "en": "stir-fried rice with chicken cubes",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bir gün önceden kalan pilavla en güzel olan, soya soslu tavada kavrulmuş pirinç"
  },
  {
   "slug": "yer-fistigi-ezmeli-pad-thai",
   "tr": "Fıstık Ezmeli Pad Thai",
-  "en": "stir-fried rice noodles with vegetables and crushed peanuts"
+  "en": "stir-fried rice noodles with vegetables and crushed peanuts",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tayland sokaklarının klasiği; yer fıstığı ezmesi ve limonla evdeki hâline çevrildi"
  },
  {
   "slug": "firinda-citir-spring-roll",
   "tr": "Fırında Çıtır Spring Roll",
-  "en": "golden crispy baked spring rolls stacked on a plate"
+  "en": "golden crispy baked spring rolls stacked on a plate",
+  "kategori": "hamur-isi",
+  "altBaslik": "Yufkayla sarılan sebzeli rulolar; kızartma yok, fırında az yağla çıtır çıtır"
  },
  {
   "slug": "galeta-kaplamali-tavuk-katsu",
   "tr": "Tavuk Katsu",
-  "en": "sliced golden breaded chicken cutlet with crispy crust"
+  "en": "sliced golden breaded chicken cutlet with crispy crust",
+  "kategori": "ana-yemek",
+  "altBaslik": "Japonların çıtır kaplamalı tavuk şnitzeli; ev usulü katsu sosuyla birlikte"
  },
  {
   "slug": "tavada-teriyaki-somon",
   "tr": "Teriyaki Soslu Somon",
-  "en": "seared salmon fillet"
+  "en": "seared salmon fillet",
+  "kategori": "ana-yemek",
+  "altBaslik": "Soya ve balla parlatılan somon dilimleri; sos tavada kendiliğinden koyulaşır"
  },
  {
   "slug": "kore-usulu-yapiskan-aci-tavuk",
   "tr": "Kore Usulü Yapışkan Acı Tavuk",
-  "en": "crispy fried chicken bites"
+  "en": "crispy fried chicken bites",
+  "kategori": "ana-yemek",
+  "altBaslik": "Acı sos, bal ve ketçapla parlayan çıtır tavuk lokmaları; Kore sokak lezzeti esintisi"
  },
  {
   "slug": "sebzeli-wok-noodle",
   "tr": "Sebzeli Wok Noodle",
-  "en": "stir-fried noodles tangled with colorful peppers"
+  "en": "stir-fried noodles tangled with colorful peppers",
+  "kategori": "ana-yemek",
+  "altBaslik": "Yüksek ateşte diri kalan sebzeler ve soya soslu noodle; 15 dakikada hazır"
  },
  {
   "slug": "hindistan-cevizli-tavuk-kori",
   "tr": "Hindistan Cevizli Tavuk Köri",
-  "en": "golden chicken curry chunks"
+  "en": "golden chicken curry chunks",
+  "kategori": "ana-yemek",
+  "altBaslik": "Thai usulünden ilhamla; hindistan cevizi sütünde pişen yumuşacık köri soslu tavuk"
  },
  {
   "slug": "manti-hamurlu-tava-gyoza",
   "tr": "Tava Gyoza (Mantı Hamurlu)",
-  "en": "pan-fried pleated dumplings with golden crispy bottoms"
+  "en": "pan-fried pleated dumplings with golden crispy bottoms",
+  "kategori": "ana-yemek",
+  "altBaslik": "Altı çıtır üstü buğulu Japon mantısı; harcı kıymalı lahanalı, hamuru el açması"
  },
  {
   "slug": "sebzeli-yumurtali-pirinc-kasesi",
   "tr": "Sebzeli Yumurtalı Pirinç Kasesi",
-  "en": "white rice bowl topped with sauteed vegetables and a soft fried egg"
+  "en": "white rice bowl topped with sauteed vegetables and a soft fried egg",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Donburi esintili tek kase yemek: soya soslu sebzeler ve yarı akışkan yumurta pilav üstünde"
  },
  {
   "slug": "tatli-eksi-tavuk",
   "tr": "Tatlı Ekşi Tavuk",
-  "en": "crispy battered chicken chunks"
+  "en": "crispy battered chicken chunks",
+  "kategori": "ana-yemek",
+  "altBaslik": "Çin lokantalarının parlak kırmızı soslu klasiği; evdeki ketçap ve sirkeyle"
  },
  {
   "slug": "cin-usulu-sarimsakli-patlican",
   "tr": "Çin Usulü Sarımsaklı Patlıcan",
-  "en": "golden fried eggplant batons"
+  "en": "golden fried eggplant batons",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tavada yumuşacık pişen patlıcanlar, sarımsaklı tatlı-salçalı-soyalı parlak sosla"
  },
  {
   "slug": "zencefilli-balli-cay",
   "tr": "Zencefilli Ballı Çay",
-  "en": "amber ginger tea in a glass cup"
+  "en": "amber ginger tea in a glass cup",
+  "kategori": "icecek",
+  "altBaslik": "Taze zencefil, limon ve balla demlenen içini ısıtan Uzakdoğu esintili sıcak içecek"
  },
  {
   "slug": "kiymali-taco",
   "tr": "Kıymalı Taco",
-  "en": "crisp corn taco shells filled with seasoned ground beef"
+  "en": "crisp corn taco shells filled with seasoned ground beef",
+  "kategori": "ana-yemek",
+  "altBaslik": "Baharatlı kıyma harcı, taze domates ve marulla doldurulan pratik ev tacosu"
  },
  {
   "slug": "tavuklu-burrito",
   "tr": "Tavuklu Burrito",
-  "en": "large flour tortilla burrito cut in half showing chicken"
+  "en": "large flour tortilla burrito cut in half showing chicken",
+  "kategori": "ana-yemek",
+  "altBaslik": "Baharatlı tavuk, pirinç pilavı ve fasulyeyle sıkıca sarılan doyurucu dürüm"
  },
  {
   "slug": "kasarli-quesadilla",
   "tr": "Kaşarlı Quesadilla",
-  "en": "golden grilled tortilla quesadilla wedges with melted cheese pull"
+  "en": "golden grilled tortilla quesadilla wedges with melted cheese pull",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bol peynirli, dışı çıtır içi akışkan; on beş dakikada hazır tava lezzeti"
  },
  {
   "slug": "firinda-nachos",
   "tr": "Fırında Nachos",
-  "en": "tortilla chips topped with melted cheese"
+  "en": "tortilla chips topped with melted cheese",
+  "kategori": "ana-yemek",
+  "altBaslik": "Mısır cipsi üzerinde eriyen cheddar, fasulye ve taze domatesle paylaşmalık tepsi"
  },
  {
   "slug": "chili-con-carne",
   "tr": "Chili Con Carne",
-  "en": "hearty ground beef and red kidney bean chili stew"
+  "en": "hearty ground beef and red kidney bean chili stew",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kıyma ve kuru fasulyenin baharatlı salçalı sosta ağır ağır buluştuğu tek tencere"
  },
  {
   "slug": "guacamole",
   "tr": "Guacamole",
-  "en": "chunky green avocado dip in a stone bowl"
+  "en": "chunky green avocado dip in a stone bowl",
+  "kategori": "salata",
+  "altBaslik": "Olgun avokado, limon ve taze sebzelerle beş dakikada hazırlanan Meksika ezmesi"
  },
  {
   "slug": "bbq-soslu-firin-tavuk",
   "tr": "BBQ Soslu Fırın Tavuk",
-  "en": "roasted chicken drumsticks"
+  "en": "roasted chicken drumsticks",
+  "kategori": "ana-yemek",
+  "altBaslik": "Ketçap, bal ve sirkeyle evde hazırlanan parlak sosla fırınlanmış yumuşak butlar"
  },
  {
   "slug": "sloppy-joe-sandvic",
   "tr": "Sloppy Joe Sandviç",
-  "en": "soft burger bun filled with saucy seasoned ground beef"
+  "en": "soft burger bun filled with saucy seasoned ground beef",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tatlı ekşi soslu sulu kıyma harcının yumuşak ekmeğe dolduğu Amerikan klasiği"
  },
  {
   "slug": "baharatli-patates-wedges",
   "tr": "Baharatlı Patates Wedges",
-  "en": "golden crispy seasoned potato wedges piled on a plate"
+  "en": "golden crispy seasoned potato wedges piled on a plate",
+  "kategori": "ana-yemek",
+  "altBaslik": "Fırında az yağla çıtırlaşan, baharat kabuklu elma dilimi patatesler"
  },
  {
   "slug": "kirmizi-lahanali-coleslaw",
   "tr": "Kırmızı Lahanalı Coleslaw",
-  "en": "shredded purple and white cabbage and carrot slaw in light creamy dressing"
+  "en": "shredded purple and white cabbage and carrot slaw in light creamy dressing",
+  "kategori": "salata",
+  "altBaslik": "İnce kıyılmış lahana ve havucun yoğurtlu mayonezli sosla dinlendiği Amerikan salatası"
  },
  {
   "slug": "meksika-fasulye-misir-salatasi",
   "tr": "Mısırlı Fasulyeli Meksika Salatası",
-  "en": "colorful salad of black beans"
+  "en": "colorful salad of black beans",
+  "kategori": "salata",
+  "altBaslik": "Limonlu kimyonlu sosla harmanlanan renkli, doyurucu ve tamamen bitkisel salata"
  },
  {
   "slug": "muzlu-ekmek-banana-bread",
   "tr": "Muzlu Ekmek (Banana Bread)",
-  "en": "sliced golden-brown banana bread loaf with walnuts"
+  "en": "sliced golden-brown banana bread loaf with walnuts",
+  "kategori": "tatli",
+  "altBaslik": "Fazla olgunlaşan muzları cevizli tarçınlı yumuşacık bir keke dönüştüren Amerikan tarifi"
  },
  {
   "slug": "new-york-cheesecake",
   "tr": "New York Cheesecake",
-  "en": "tall creamy cheesecake slice with golden biscuit base and smooth pale top"
+  "en": "tall creamy cheesecake slice with golden biscuit base and smooth pale top",
+  "kategori": "tatli",
+  "altBaslik": "Bisküvi tabanlı, kremalı ve pürüzsüz dokulu klasik fırın cheesecake"
  },
  {
   "slug": "kesme-corbasi",
   "tr": "Kesme Çorbası",
-  "en": "red lentil soup with flat homemade noodle pieces"
+  "en": "red lentil soup with flat homemade noodle pieces",
+  "kategori": "corba",
+  "altBaslik": "Ev eriştesi ve yeşil mercimekle pişen, yoğurt terbiyeli, naneli yağlı Anadolu klasiği"
  },
  {
   "slug": "tavuklu-eriste-corbasi",
   "tr": "Tavuklu Erişte Çorbası",
-  "en": "chicken noodle soup with shredded chicken"
+  "en": "chicken noodle soup with shredded chicken",
+  "kategori": "corba",
+  "altBaslik": "Kendi suyunda haşlanan tavuk ve sebzelerle doyurucu, iyileştirici ev çorbası"
  },
  {
   "slug": "terbiyeli-balkabagi-corbasi",
   "tr": "Terbiyeli Bal Kabağı Çorbası",
-  "en": "velvety orange pumpkin soup in a bowl"
+  "en": "velvety orange pumpkin soup in a bowl",
+  "kategori": "corba",
+  "altBaslik": "Tatlı bal kabağını yoğurtlu terbiyeyle tuzlu sofraya taşıyan sonbahar sürprizi"
  },
  {
   "slug": "pancar-corbasi",
   "tr": "Pancar Çorbası",
-  "en": "vibrant magenta beet soup in a bowl"
+  "en": "vibrant magenta beet soup in a bowl",
+  "kategori": "corba",
+  "altBaslik": "Tatlı pancarın süzme yoğurtla buluştuğu, göz alıcı pembe renkli kış çorbası"
  },
  {
   "slug": "naneli-bezelye-corbasi",
   "tr": "Naneli Bezelye Çorbası",
-  "en": "smooth bright green pea soup with fresh mint"
+  "en": "smooth bright green pea soup with fresh mint",
+  "kategori": "corba",
+  "altBaslik": "Taze naneyle ferahlayan, canlı yeşil renkli, hafif ve sütsüz bahar çorbası"
  },
  {
   "slug": "sehriyeli-domates-corbasi",
   "tr": "Şehriyeli Domates Çorbası",
-  "en": "red tomato soup with tiny orzo pasta"
+  "en": "red tomato soup with tiny orzo pasta",
+  "kategori": "corba",
+  "altBaslik": "Rendelenmiş taze domatesle pişen, tel şehriyeli, unsuz ve hafif klasik"
  },
  {
   "slug": "kerevizli-elmali-corbasi",
   "tr": "Kerevizli Elmalı Çorba",
-  "en": "pale creamy celeriac and apple soup in a bowl"
+  "en": "pale creamy celeriac and apple soup in a bowl",
+  "kategori": "corba",
+  "altBaslik": "Kerevizin toprağımsı tadını elmanın tatlılığıyla yumuşatan sürprizli kış çorbası"
  },
  {
   "slug": "terbiyeli-ispanak-corbasi",
   "tr": "Terbiyeli Ispanak Çorbası",
-  "en": "green spinach and rice soup with creamy egg-lemon finish"
+  "en": "green spinach and rice soup with creamy egg-lemon finish",
+  "kategori": "corba",
+  "altBaslik": "Pirinçle koyulaşan, sarımsaklı yoğurt terbiyesiyle tamamlanan besleyici kış çorbası"
  },
  {
   "slug": "bulgurlu-kis-corbasi",
   "tr": "Bulgurlu Kış Çorbası",
-  "en": "hearty red bulgur and tomato winter soup"
+  "en": "hearty red bulgur and tomato winter soup",
+  "kategori": "corba",
+  "altBaslik": "Çift salçalı, naneli ve bol bulgurlu; soğuk günlerin bir kepçelik sıcak yorganı"
  },
  {
   "slug": "nohutlu-ezme-corba",
   "tr": "Nohutlu Ezme Çorba",
-  "en": "smooth golden chickpea puree soup"
+  "en": "smooth golden chickpea puree soup",
+  "kategori": "corba",
+  "altBaslik": "Tahinli, limonlu ve kimyonlu; sıcak humusu andıran kadife kıvamlı çorba"
  },
  {
   "slug": "eristeli-yesil-mercimek-corbasi",
   "tr": "Erişteli Yeşil Mercimek Çorbası",
-  "en": "green lentil soup with short noodle pieces"
+  "en": "green lentil soup with short noodle pieces",
+  "kategori": "corba",
+  "altBaslik": "Salçalı ve naneli suyunda erişteyle pişen, yoğurtsuz sevenlere köy usulü çorba"
  },
  {
   "slug": "kremali-patates-corbasi",
   "tr": "Kremalı Patates Çorbası",
-  "en": "creamy pale potato soup in a bowl"
+  "en": "creamy pale potato soup in a bowl",
+  "kategori": "corba",
+  "altBaslik": "Sütlü ve kremalı, ipek gibi pürüzsüz; çocukların da bayılacağı yumuşacık çorba"
  },
  {
   "slug": "misir-unlu-peynirli-corba",
   "tr": "Mısır Unlu Peynirli Çorba",
-  "en": "thick golden cornmeal soup with melted cheese strands"
+  "en": "thick golden cornmeal soup with melted cheese strands",
+  "kategori": "corba",
+  "altBaslik": "Karadeniz esintili; kuymağı andıran, tel tel kaşarlı ve mısır unlu yayla çorbası"
  },
  {
   "slug": "kuru-kofte",
   "tr": "Klasik Kuru Köfte",
-  "en": "classic pan-fried oval beef patties with browned crust"
+  "en": "classic pan-fried oval beef patties with browned crust",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bayat ekmekli, bol baharatlı harçtan tavada kızaran ev köftesinin temel hali"
  },
  {
   "slug": "dalyan-kofte",
   "tr": "Dalyan Köfte",
-  "en": "sliced meatloaf roll revealing boiled egg"
+  "en": "sliced meatloaf roll revealing boiled egg",
+  "kategori": "ana-yemek",
+  "altBaslik": "Haşlanmış yumurta, havuç ve bezelye dolgulu fırın köfte rulosu; sofranın yıldızı"
  },
  {
   "slug": "eksili-kofte",
   "tr": "Ekşili Köfte",
-  "en": "small tender meatballs"
+  "en": "small tender meatballs",
+  "kategori": "ana-yemek",
+  "altBaslik": "Pirinçli minik köfteler limonlu terbiyeyle buluşuyor; kaşık kaşık içilen köfte"
  },
  {
   "slug": "cop-sis",
   "tr": "Çöp Şiş",
-  "en": "small cubes of grilled marinated lamb on thin wooden skewers"
+  "en": "small cubes of grilled marinated lamb on thin wooden skewers",
+  "kategori": "ana-yemek",
+  "altBaslik": "Yoğurtlu marinede beklemiş minik kuşbaşılar; evde döküm tavada, mangal keyfinde"
  },
  {
   "slug": "adana-kofte",
   "tr": "Ev Usulü Adana Köfte",
-  "en": "long grilled minced meat kebab on a flat skewer"
+  "en": "long grilled minced meat kebab on a flat skewer",
+  "kategori": "ana-yemek",
+  "altBaslik": "Zırh yerine yoğurma tekniğiyle; kuyruk yağlı, pul biberli uzun köfteler tavada"
  },
  {
   "slug": "misket-kofte",
   "tr": "Domates Soslu Misket Köfte",
-  "en": "small round browned meatballs"
+  "en": "small round browned meatballs",
+  "kategori": "ana-yemek",
+  "altBaslik": "Fındık büyüklüğünde minik köfteler sarımsaklı domates sosunda pişiyor; pilav dostu"
  },
  {
   "slug": "sebzeli-kebap-dizmesi",
   "tr": "Fırında Sebzeli Kebap Dizmesi",
-  "en": "skewers of marinated meat cubes with pepper"
+  "en": "skewers of marinated meat cubes with pepper",
+  "kategori": "ana-yemek",
+  "altBaslik": "Marine kuşbaşı, patlıcan, kabak ve biber şişlere dizilip fırında közleniyor"
  },
  {
   "slug": "sac-kavurma",
   "tr": "Saç Kavurma",
-  "en": "sizzling diced lamb with green peppers and tomatoes"
+  "en": "sizzling diced lamb with green peppers and tomatoes",
+  "kategori": "ana-yemek",
+  "altBaslik": "Yüksek ateşte mühürlenen kuşbaşı, biber ve domatesle döküm tavada kavruluyor"
  },
  {
   "slug": "ciger-tava",
   "tr": "Soğanlı Sumaklı Ciğer Tava",
-  "en": "crispy fried liver cubes piled on a plate"
+  "en": "crispy fried liver cubes piled on a plate",
+  "kategori": "ana-yemek",
+  "altBaslik": "Sütte dinlenmiş kuzu ciğeri hafif unla çıtır kızarıyor; sumaklı soğan eşliğinde"
  },
  {
   "slug": "kuzu-guvec",
   "tr": "Sebzeli Kuzu Güveç",
-  "en": "lamb chunks with eggplant"
+  "en": "lamb chunks with eggplant",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kuzu kuşbaşı, yaz sebzeleriyle toprak kapta ağır ateşte saatlerce buluşuyor"
  },
  {
   "slug": "et-haslama",
   "tr": "Sebzeli Et Haşlama",
-  "en": "tender boiled beef chunks with whole carrots and potatoes in clear broth"
+  "en": "tender boiled beef chunks with whole carrots and potatoes in clear broth",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kuzu incik köklü sebzelerle kısık ateşte demleniyor; suyu çorba kıvamında şifa"
  },
  {
   "slug": "yogurtlu-kofte-kasesi",
   "tr": "Sarımsaklı Yoğurtlu Köfte Kasesi",
-  "en": "grilled mini meatballs over toasted bread cubes"
+  "en": "grilled mini meatballs over toasted bread cubes",
+  "kategori": "ana-yemek",
+  "altBaslik": "Tereyağlı ekmek küpleri, sarımsaklı yoğurt ve mini köftelerle doyurucu tek kase"
  },
  {
   "slug": "tepsi-koftesi",
   "tr": "Biberli Soğanlı Tepsi Köftesi",
-  "en": "baked round tray of meatballs with onion and green pepper slices between"
+  "en": "baked round tray of meatballs with onion and green pepper slices between",
+  "kategori": "ana-yemek",
+  "altBaslik": "Fırın tepsisinde soğan halkaları ve biberlerle salçalı sosta pişen pratik köfte"
  },
  {
   "slug": "dana-rosto",
   "tr": "Patates Püreli Dana Rosto",
-  "en": "sliced beef roast lightly spooned with brown gravy"
+  "en": "sliced beef roast lightly spooned with brown gravy",
+  "kategori": "ana-yemek",
+  "altBaslik": "Bütün mühürlenen dana bonfile kısık ateşte sosunda pişip ipeksi püreyle servis ediliyor"
  },
  {
   "slug": "midye-dolma",
   "tr": "Midye Dolma",
-  "en": "open black mussel shells filled with spiced rice pilaf"
+  "en": "open black mussel shells filled with spiced rice pilaf",
+  "kategori": "ana-yemek",
+  "altBaslik": "Baharatlı iç pilavla doldurulan ev usulü midyeler; bol limonla tek tek açıp yiyin"
  },
  {
   "slug": "kuru-patlican-dolmasi",
   "tr": "Kuru Patlıcan Dolması",
-  "en": "dark dried eggplant shells stuffed with bulgur filling"
+  "en": "dark dried eggplant shells stuffed with bulgur filling",
+  "kategori": "ana-yemek",
+  "altBaslik": "Güneşte kurutulmuş patlıcanlar, salçalı kıymalı içle Antep sofralarındaki halini buluyor"
  },
  {
   "slug": "kuru-biber-dolmasi",
   "tr": "Bulgurlu Kuru Biber Dolması",
-  "en": "dark red dried pepper shells stuffed with bulgur"
+  "en": "dark red dried pepper shells stuffed with bulgur",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Etsiz, nar ekşili bulgurlu içle doldurulan ipe dizili kuru biberler"
  },
  {
   "slug": "zeytinyagli-lahana-sarmasi",
   "tr": "Zeytinyağlı Lahana Sarması",
-  "en": "thin pale green cabbage leaf rolls lined in rows"
+  "en": "thin pale green cabbage leaf rolls lined in rows",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Fıstıklı, üzümlü, hafif tatlı iç pilavla incecik sarılan kış klasiği; limonla soğuk servis"
  },
  {
   "slug": "etli-pazi-sarmasi",
   "tr": "Etli Pazı Sarması",
-  "en": "rolled green chard wraps with meat filling in a pan"
+  "en": "rolled green chard wraps with meat filling in a pan",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kıymalı pirinçli içle sarılan taze pazı yaprakları; sarımsaklı yoğurtla sıcak servis"
  },
  {
   "slug": "zeytinyagli-pazi-sarmasi",
   "tr": "Zeytinyağlı Pazı Sarması",
-  "en": "slender rolled chard leaf wraps arranged in rows"
+  "en": "slender rolled chard leaf wraps arranged in rows",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Üzümlü fıstıklı iç pilavla sarılan pazılar; limonlu, soğuk servislik zeytinyağlı"
  },
  {
   "slug": "firin-mantar-dolmasi",
   "tr": "Fırında Peynirli Mantar Dolması",
-  "en": "baked mushroom caps filled with melted cheese and herbs"
+  "en": "baked mushroom caps filled with melted cheese and herbs",
+  "kategori": "ana-yemek",
+  "altBaslik": "İri mantar şapkaları iki peynirli, maydanozlu harçla fırında altın rengine kavuşuyor"
  },
  {
   "slug": "etli-domates-dolmasi",
   "tr": "Etli Domates Dolması",
-  "en": "red tomatoes stuffed with minced meat and rice"
+  "en": "red tomatoes stuffed with minced meat and rice",
+  "kategori": "ana-yemek",
+  "altBaslik": "Olgun yaz domatesleri kıymalı pirinçli içle kendi suyunda pişiyor; kapakları da hazineli"
  },
  {
   "slug": "firin-patates-dolmasi",
   "tr": "Fırın Patates Dolması",
-  "en": "baked hollowed potato halves filled with minced meat"
+  "en": "baked hollowed potato halves filled with minced meat",
+  "kategori": "ana-yemek",
+  "altBaslik": "Oyulmuş patatesler kıymalı harçla dolup kaşar şapkayla fırınlanıyor; çatalla dağılan doku"
  },
  {
   "slug": "zeytinyagli-kabak-dolmasi",
   "tr": "Zeytinyağlı Kabak Dolması",
-  "en": "pale green zucchini shells stuffed with bulgur and herbs"
+  "en": "pale green zucchini shells stuffed with bulgur and herbs",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Taze kabaklar naneli bulgurlu içle dolup limonlu zeytinyağlı suda yumuşacık pişiyor"
  },
  {
   "slug": "etli-marul-sarmasi",
   "tr": "Etli Marul Sarması",
-  "en": "rolled lettuce leaf wraps with meat filling lined in a pot"
+  "en": "rolled lettuce leaf wraps with meat filling lined in a pot",
+  "kategori": "ana-yemek",
+  "altBaslik": "Haşlanmış marul yapraklarına sarılan kıymalı iç, limonlu hafif sosla servis edilir"
  },
  {
   "slug": "elma-dolmasi",
   "tr": "Osmanlı Usulü Elma Dolması",
-  "en": "baked whole apples stuffed with spiced rice"
+  "en": "baked whole apples stuffed with spiced rice",
+  "kategori": "ana-yemek",
+  "altBaslik": "Ekşi elmalar tarçınlı kıymalı içle dolup balla fırınlanıyor; saray esintili"
  },
  {
   "slug": "ayva-dolmasi",
   "tr": "Etli Ayva Dolması",
-  "en": "roasted quince halves filled with minced meat"
+  "en": "roasted quince halves filled with minced meat",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kış ayvası kıymalı iç ve pekmezli sosla buluşuyor; Osmanlı mutfağının unutulmuş inceliği"
  },
  {
   "slug": "misir-unlu-lahana-dolmasi",
   "tr": "Mısır Unlu Lahana Dolması",
-  "en": "plump cabbage leaf bundles lined in a pot"
+  "en": "plump cabbage leaf bundles lined in a pot",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Karadeniz esintili etsiz sarma: mısır unlu pirinçli iç, pul biberli sosla"
  },
  {
   "slug": "cilekli-yas-pasta",
   "tr": "Çilekli Yaş Pasta",
-  "en": "round layered sponge cake covered in white whipped cream"
+  "en": "round layered sponge cake covered in white whipped cream",
+  "kategori": "tatli",
+  "altBaslik": "Pamuk gibi pandispanya, krem şantili dolgu ve taze çilekle klasik kutlama pastası"
  },
  {
   "slug": "ev-usulu-ekler",
   "tr": "Ev Usulü Ekler",
-  "en": "oblong choux eclairs glazed with dark chocolate"
+  "en": "oblong choux eclairs glazed with dark chocolate",
+  "kategori": "tatli",
+  "altBaslik": "Su hamurundan fırında kabaran, muhallebi dolgulu ve çikolata kaplı pastane klasiği"
  },
  {
   "slug": "kakaolu-rulo-pasta",
   "tr": "Kakaolu Rulo Pasta",
-  "en": "chocolate swiss roll cake slices showing white cream spiral"
+  "en": "chocolate swiss roll cake slices showing white cream spiral",
+  "kategori": "tatli",
+  "altBaslik": "İnce kakaolu kek, krem şantili iç ve parlak çikolata kaplamasıyla çay saati pastası"
  },
  {
   "slug": "salepli-ev-dondurmasi",
   "tr": "Salepli Ev Dondurması",
-  "en": "scoops of stretchy white salep ice cream in a metal cup"
+  "en": "scoops of stretchy white salep ice cream in a metal cup",
+  "kategori": "tatli",
+  "altBaslik": "Salep ve damla sakızıyla uzayan, makine gerektirmeyen Maraş tipi ev dondurması"
  },
  {
   "slug": "cilekli-ev-dondurmasi",
   "tr": "Çilekli Ev Dondurması",
-  "en": "pink strawberry ice cream scoops in a glass bowl"
+  "en": "pink strawberry ice cream scoops in a glass bowl",
+  "kategori": "tatli",
+  "altBaslik": "Mevsim çileğiyle üç malzemeli, makinesiz kremalı yaz dondurması"
  },
  {
   "slug": "portakalli-islak-kek",
   "tr": "Portakallı Islak Kek",
-  "en": "moist orange syrup cake squares with glistening tops"
+  "en": "moist orange syrup cake squares with glistening tops",
+  "kategori": "tatli",
+  "altBaslik": "Taze sıkılmış portakal şurubuyla ıslatılan, mis kokulu kış keki"
  },
  {
   "slug": "damla-cikolatali-kek",
   "tr": "Damla Çikolatalı Kek",
-  "en": "sliced golden loaf cake studded with chocolate chips"
+  "en": "sliced golden loaf cake studded with chocolate chips",
+  "kategori": "tatli",
+  "altBaslik": "Her diliminde çikolata damlaları gizli, çaya eşlik eden kabarık klasik kek"
  },
  {
   "slug": "cevizli-kadayif-dolmasi",
   "tr": "Cevizli Kadayıf Dolması",
-  "en": "golden fried shredded pastry rolls soaked in syrup"
+  "en": "golden fried shredded pastry rolls soaked in syrup",
+  "kategori": "tatli",
+  "altBaslik": "Cevizle sarılıp kızartılan, şerbette dinlenen çıtır Erzurum klasiği"
  },
  {
   "slug": "fistikli-kus-yuvasi",
   "tr": "Fıstıklı Kuş Yuvası Kadayıfı",
-  "en": "round golden shredded pastry nests filled with bright green pistachios"
+  "en": "round golden shredded pastry nests filled with bright green pistachios",
+  "kategori": "tatli",
+  "altBaslik": "Tek tek sarılan kadayıf yuvalarının ortasında Antep fıstığı saklayan şerbetli zarif tatlı"
  },
  {
   "slug": "gul-sulu-ev-lokumu",
   "tr": "Gül Sulu Ev Lokumu",
-  "en": "pink rose turkish delight cubes dusted with powdered sugar"
+  "en": "pink rose turkish delight cubes dusted with powdered sugar",
+  "kategori": "tatli",
+  "altBaslik": "Nişasta ve sabırla ağır ateşte pişen, gül kokulu geleneksel Türk lokumu"
  },
  {
   "slug": "kaymakli-kuru-kayisi-tatlisi",
   "tr": "Kaymaklı Kuru Kayısı Tatlısı",
-  "en": "glossy syrup-poached orange apricots filled with white clotted cream"
+  "en": "glossy syrup-poached orange apricots filled with white clotted cream",
+  "kategori": "tatli",
+  "altBaslik": "Şurupta pişen kuru kayısıların kaymakla doldurulup fıstıkla taçlandığı Malatya usulü tatlı"
  },
  {
   "slug": "sutlu-nuriye",
   "tr": "Sütlü Nuriye",
-  "en": "pale golden milky syrup-soaked layered phyllo dessert squares topped with hazelnuts"
+  "en": "pale golden milky syrup-soaked layered phyllo dessert squares topped with hazelnuts",
+  "kategori": "tatli",
+  "altBaslik": "Fındıklı yufka katlarının hafif sütlü şerbetle buluştuğu, baklavanın narin kuzeni"
  },
  {
   "slug": "muhallebili-kadayif",
   "tr": "Muhallebili Kadayıf",
-  "en": "golden crisp shredded pastry layers with white milk pudding between"
+  "en": "golden crisp shredded pastry layers with white milk pudding between",
+  "kategori": "tatli",
+  "altBaslik": "İki çıtır kadayıf katının arasında vanilyalı muhallebi saklayan şerbetli fırın tatlısı"
  },
  {
   "slug": "cilek-muzlu-meyve-kupu",
   "tr": "Çilek-Muzlu Meyve Kupu",
-  "en": "layered dessert cup with cream"
+  "en": "layered dessert cup with cream",
+  "kategori": "tatli",
+  "altBaslik": "Bardakta katman katman bisküvi, krem şanti ve taze meyveyle 15 dakikalık pratik tatlı"
  },
  {
   "slug": "tuzlu-corek-otlu-cay-kurabiyesi",
   "tr": "Çörek Otlu Tuzlu Çay Kurabiyesi",
-  "en": "crumbly golden savory tea cookies sprinkled with black nigella seeds"
+  "en": "crumbly golden savory tea cookies sprinkled with black nigella seeds",
+  "kategori": "hamur-isi",
+  "altBaslik": "Ağızda dağılan, çörek otu kokulu klasik tuzlu kurabiye; demli çayın vazgeçilmez eşi"
  },
  {
   "slug": "peynirli-kurabiye",
   "tr": "Peynirli Kurabiye",
-  "en": "golden cheese cookies with sesame seed tops"
+  "en": "golden cheese cookies with sesame seed tops",
+  "kategori": "hamur-isi",
+  "altBaslik": "Hamuruna beyaz peynir yoğrulan, üstü susamlı, tuzunu peynirden alan çıtır kurabiye"
  },
  {
   "slug": "susamli-cubuk-kraker",
   "tr": "Susamlı Çubuk Kraker",
-  "en": "thin golden sesame-coated cracker sticks bundled upright in a glass jar"
+  "en": "thin golden sesame-coated cracker sticks bundled upright in a glass jar",
+  "kategori": "hamur-isi",
+  "altBaslik": "Ev yapımı, katkısız, kıtır kıtır susamlı çubuklar; paketlisini aratmayan tazelikte"
  },
  {
   "slug": "parmesanli-ev-grissinisi",
   "tr": "Parmesanlı Ev Grissinisi",
-  "en": "long thin golden breadsticks crusted with grated parmesan"
+  "en": "long thin golden breadsticks crusted with grated parmesan",
+  "kategori": "hamur-isi",
+  "altBaslik": "İtalyan usulü ince ekmek çubukları; parmesan ve zeytinyağıyla çay-şarap ortası şıklık"
  },
  {
   "slug": "patates-kroketi",
   "tr": "Patates Kroketi",
-  "en": "golden crispy oval potato croquettes"
+  "en": "golden crispy oval potato croquettes",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Dışı galeta kabuğunda çıtır, içi kaşarlı püre yumuşaklığında fırın kroketleri"
  },
  {
   "slug": "firinda-sogan-halkasi",
   "tr": "Fırında Soğan Halkası",
-  "en": "golden crispy breaded onion rings stacked on a plate"
+  "en": "golden crispy breaded onion rings stacked on a plate",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Yağda yüzdürmeden, fırında ya da airfryerda kızaran çıtır kaplamalı soğan halkaları"
  },
  {
   "slug": "milfoy-peynirli-citir-ucgen",
   "tr": "Milföy Peynirli Çıtır Üçgenler",
-  "en": "golden flaky puff pastry triangles with cheese filling"
+  "en": "golden flaky puff pastry triangles with cheese filling",
+  "kategori": "hamur-isi",
+  "altBaslik": "Hazır milföyle 10 dakikada hazırlanan, kat kat açılan peynirli çıtır üçgen börekler"
  },
  {
   "slug": "firinda-elma-cipsi",
   "tr": "Fırında Elma Cipsi",
-  "en": "thin round baked apple chips with cinnamon dusting"
+  "en": "thin round baked apple chips with cinnamon dusting",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Şekersiz, tarçınla tatlanan incecik elma dilimleri; düşük ısıda kurutulan hafif cips"
  },
  {
   "slug": "baharatli-kavrulmus-nohut",
   "tr": "Baharatlı Kavrulmuş Nohut",
-  "en": "crunchy roasted chickpeas coated with red paprika spices"
+  "en": "crunchy roasted chickpeas coated with red paprika spices",
+  "kategori": "zeytinyagli",
+  "altBaslik": "Fırında çıtırlaşan, kimyon ve tatlı biberle harmanlanmış sağlıklı atıştırmalık nohut"
  },
  {
   "slug": "balli-yulafli-ev-granolasi",
   "tr": "Ballı Yulaflı Ev Granolası",
-  "en": "golden clusters of honey oat granola with nuts and seeds"
+  "en": "golden clusters of honey oat granola with nuts and seeds",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Fındık, badem ve kuru üzümle zenginleşen, bal ile kümelenen katkısız kahvaltı granolası"
  },
  {
   "slug": "hurmali-enerji-toplari",
   "tr": "Hurmalı Enerji Topları",
-  "en": "round brown date energy balls rolled in shredded coconut and cocoa"
+  "en": "round brown date energy balls rolled in shredded coconut and cocoa",
+  "kategori": "tatli",
+  "altBaslik": "Pişirme gerektirmeyen, hurma ve fıstık ezmesiyle tatlanan tek lokmalık fit toplar"
  },
  {
   "slug": "kakaolu-yulaf-toplari",
   "tr": "Kakaolu Yulaf Topları",
-  "en": "chocolate oat balls dusted with cocoa"
+  "en": "chocolate oat balls dusted with cocoa",
+  "kategori": "tatli",
+  "altBaslik": "Fırınsız, beş malzemeli kakaolu toplar; çocukların da bayılacağı pratik tatlı atıştırma"
  },
  {
   "slug": "tahinli-susamli-halka-kurabiye",
   "tr": "Tahinli Susamlı Halka Kurabiye",
-  "en": "golden ring-shaped tahini cookies fully coated in sesame seeds"
+  "en": "golden ring-shaped tahini cookies fully coated in sesame seeds",
+  "kategori": "hamur-isi",
+  "altBaslik": "Pastane usulü, tahin kokulu ve bol susamlı çıtır halka kurabiye; yumurtasız ve sütsüz"
  },
  {
   "slug": "sucuklu-peynirli-firin-yumurta",
   "tr": "Sucuklu Peynirli Fırın Yumurta",
-  "en": "baked eggs with sliced spicy sausage and melted cheese in a small clay dish"
+  "en": "baked eggs with sliced spicy sausage and melted cheese in a small clay dish",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Güveçte kaşar yorganının altında pişen sucuklu pazar klasiği"
  },
  {
   "slug": "ispanakli-yumurta",
   "tr": "Ispanaklı Yumurta",
-  "en": "sauteed green spinach with sunny-side-up eggs nested on top"
+  "en": "sauteed green spinach with sunny-side-up eggs nested on top",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Soğanla ölmüş ıspanağın içine gömülen yumurtalarla tavada pratik kahvaltı"
  },
  {
   "slug": "klasik-krep",
   "tr": "Klasik Krep",
-  "en": "stack of thin golden crepes folded in triangles"
+  "en": "stack of thin golden crepes folded in triangles",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Tatlı da tuzlu da sarabileceğin, delik deşik olmayan temel krep hamuru"
  },
  {
   "slug": "mantarli-sahanda-yumurta",
   "tr": "Mantarlı Sahanda Yumurta",
-  "en": "fried eggs with runny yolks and sauteed mushroom slices in a small pan"
+  "en": "fried eggs with runny yolks and sauteed mushroom slices in a small pan",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Suyunu çekip kavrulmuş kekikli mantarların üzerinde sahanda yumurta"
  },
  {
   "slug": "firinda-sucuklu-patates",
   "tr": "Fırında Sucuklu Patates",
-  "en": "roasted potato cubes with spicy sausage slices and melted cheese"
+  "en": "roasted potato cubes with spicy sausage slices and melted cheese",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Kekikli çıtır patatesin üzerinde sucuk ve eriyen kaşarla kahvaltı tepsisi"
  },
  {
   "slug": "muzlu-yulaf-pankeki",
   "tr": "Muzlu Yulaf Pankeki",
-  "en": "stack of small golden oat pancakes topped with banana slices"
+  "en": "stack of small golden oat pancakes topped with banana slices",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Unsuz, şekersiz; tatlılığını ezilmiş muzdan alan fit pankek"
  },
  {
   "slug": "peynirli-omlet-rulosu",
   "tr": "Peynirli Omlet Rulosu",
-  "en": "rolled yellow omelet slices with melted cheese spiral"
+  "en": "rolled yellow omelet slices with melted cheese spiral",
+  "kategori": "kahvaltilik",
+  "altBaslik": "İnce pişen omletin içinde eriyen kaşarla, dilimlenerek servis edilen rulo"
  },
  {
   "slug": "findikli-surulebilir-cikolata",
   "tr": "Ev Usulü Fındıklı Çikolata",
-  "en": "glass jar of glossy hazelnut chocolate spread"
+  "en": "glass jar of glossy hazelnut chocolate spread",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Üç temel malzemeyle, katkısız sürülebilir fındık kreması; kavanozda 2 hafta dayanır"
  },
  {
   "slug": "yumurta-salatali-sandvic",
   "tr": "Yumurta Salatalı Sandviç",
-  "en": "sandwich halves filled with creamy chopped egg salad and greens"
+  "en": "sandwich halves filled with creamy chopped egg salad and greens",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Hardallı mayonezle bağlanan haşlanmış yumurta dolgulu doyurucu sandviç"
  },
  {
   "slug": "avokadolu-kahvalti-tabagi",
   "tr": "Haşlanmış Yumurtalı Avokado Tabağı",
-  "en": "fanned green avocado slices with halved soft-boiled eggs"
+  "en": "fanned green avocado slices with halved soft-boiled eggs",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Limonlu avokado dilimleri, kayısı kıvamında yumurta ve kızarmış ekmekle"
  },
  {
   "slug": "labneli-meyveli-kahvalti-kasesi",
   "tr": "Labneli Meyveli Kahvaltı Kasesi",
-  "en": "white labneh cream bowl topped with fresh berries"
+  "en": "white labneh cream bowl topped with fresh berries",
+  "kategori": "kahvaltilik",
+  "altBaslik": "İpeksi labne üzerinde ballı mevsim meyveleri ve tavada kavrulmuş çıtır yulaf"
  },
  {
   "slug": "kahvaltilik-zeytin-ezmesi",
   "tr": "Kahvaltılık Zeytin Ezmesi",
-  "en": "dark olive tapenade in a small bowl"
+  "en": "dark olive tapenade in a small bowl",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Tapenad tarzı; cevizle zenginleşen kekikli siyah zeytin ezmesi"
  },
  {
   "slug": "balli-cevizli-yogurt-kasesi",
   "tr": "Ballı Cevizli Yoğurt Kasesi",
-  "en": "thick white yogurt bowl topped with walnut halves and golden honey drizzle"
+  "en": "thick white yogurt bowl topped with walnut halves and golden honey drizzle",
+  "kategori": "kahvaltilik",
+  "altBaslik": "Süzme yoğurt, gezdirilmiş bal ve tavada uyanmış cevizle üç dakikalık kahvaltı"
  },
  {
   "slug": "fava",
   "tr": "Fava",
-  "en": "pale yellow fava bean puree slices on a plate"
+  "en": "pale yellow fava bean puree slices on a plate",
+  "kategori": "salata",
+  "altBaslik": "Dereotlu, limonlu bakla ezmesi; kalıpta soğutulup dilimlenen klasik Ege mezesi"
  },
  {
   "slug": "humus",
   "tr": "Humus",
-  "en": "creamy hummus swirled in a shallow bowl"
+  "en": "creamy hummus swirled in a shallow bowl",
+  "kategori": "salata",
+  "altBaslik": "Tahinli, kimyonlu ipeksi nohut ezmesi; üzeri pul biberli kızgın zeytinyağlı"
  },
  {
   "slug": "muhammara",
   "tr": "Muhammara",
-  "en": "textured red roasted pepper and walnut dip in a bowl"
+  "en": "textured red roasted pepper and walnut dip in a bowl",
+  "kategori": "salata",
+  "altBaslik": "Közlenmiş biberli, cevizli Antakya usulü acılı ezme; nar ekşisiyle dengelenir"
  },
  {
   "slug": "atom-mezesi",
   "tr": "Atom",
-  "en": "sizzled whole dried red chilies over thick white garlic yogurt"
+  "en": "sizzled whole dried red chilies over thick white garlic yogurt",
+  "kategori": "salata",
+  "altBaslik": "Sarımsaklı süzme yoğurt üzerine kızgın yağda çevrilmiş kuru acı biberli meze"
  },
  {
   "slug": "pancarli-yogurt-mezesi",
   "tr": "Pancarlı Yoğurt Mezesi",
-  "en": "vivid pink beet yogurt dip swirled in a bowl"
+  "en": "vivid pink beet yogurt dip swirled in a bowl",
+  "kategori": "salata",
+  "altBaslik": "Haşlanmış pancar rendesiyle pembeye bürünen sarımsaklı süzme yoğurt mezesi"
  },
  {
   "slug": "yogurtlu-kabak-mezesi",
   "tr": "Yoğurtlu Kabak Mezesi",
-  "en": "creamy sauteed zucchini and yogurt meze in a bowl"
+  "en": "creamy sauteed zucchini and yogurt meze in a bowl",
+  "kategori": "salata",
+  "altBaslik": "Zeytinyağında sotelenip soğutulan rendelenmiş kabak; sarımsaklı, dereotlu"
  },
  {
   "slug": "yogurtlu-makarna-salatasi",
   "tr": "Yoğurtlu Makarna Salatası",
-  "en": "pasta salad with light creamy yogurt dressing"
+  "en": "pasta salad with light creamy yogurt dressing",
+  "kategori": "salata",
+  "altBaslik": "Mısır, kornişon ve havuçlu; yoğurt-mayonez soslu doyurucu soğuk salata"
  },
  {
   "slug": "rokali-parmesan-salatasi",
   "tr": "Roka Parmesan Salatası",
-  "en": "fresh green arugula salad with parmesan shavings and pomegranate seeds"
+  "en": "fresh green arugula salad with parmesan shavings and pomegranate seeds",
+  "kategori": "salata",
+  "altBaslik": "Nar ekşili zeytinyağı sosuyla harmanlanmış roka, parmesan tirbuşonu ve ceviz"
  },
  {
   "slug": "izgara-hellim-salatasi",
   "tr": "Izgara Hellim Salatası",
-  "en": "golden grilled halloumi slices with grill marks over green salad and cherry tomatoes"
+  "en": "golden grilled halloumi slices with grill marks over green salad and cherry tomatoes",
+  "kategori": "salata",
+  "altBaslik": "Tavada mühürlenmiş hellim dilimleri; rokalı, domatesli, nar ekşili yeşillik"
  },
  {
   "slug": "elmali-kirmizi-lahana-salatasi",
   "tr": "Elmalı Kırmızı Lahana Salatası",
-  "en": "shredded purple red cabbage salad with apple strips and walnuts"
+  "en": "shredded purple red cabbage salad with apple strips and walnuts",
+  "kategori": "salata",
+  "altBaslik": "Tuzla ovulup yumuşatılan kırmızı lahana, rendelenmiş elma ve limonlu sos"
  },
  {
   "slug": "kozlenmis-biber-mezesi",
   "tr": "Közlenmiş Biber Mezesi",
-  "en": "glossy roasted red pepper strips marinated in garlic olive oil"
+  "en": "glossy roasted red pepper strips marinated in garlic olive oil",
+  "kategori": "salata",
+  "altBaslik": "Sarımsaklı, sirkeli zeytinyağı sosunda dinlenen közlenmiş kapya dilimleri"
  },
  {
   "slug": "misirli-citir-salata",
   "tr": "Mısırlı Çıtır Salata",
-  "en": "green salad with yellow corn"
+  "en": "green salad with yellow corn",
+  "kategori": "salata",
+  "altBaslik": "Buz gibi marul, tatlı mısır ve sarımsaklı ev krutonu; limonlu hardal sosla"
  },
  {
   "slug": "cevizli-gavurdagi",
   "tr": "Cevizli Gavurdağı",
-  "en": "finely diced tomato"
+  "en": "finely diced tomato",
+  "kategori": "salata",
+  "altBaslik": "İncecik doğranmış domates, soğan ve cevizin nar ekşisiyle buluştuğu Antep klasiği"
  },
  {
   "slug": "ev-ayrani",
   "tr": "Köpüklü Ev Ayranı",
-  "en": "frothy white ayran yogurt drink in a copper cup"
+  "en": "frothy white ayran yogurt drink in a copper cup",
+  "kategori": "icecek",
+  "altBaslik": "Üç malzemeyle çırpılmış, bakır bardak kıvamında bol köpüklü serinletici ayran"
  },
  {
   "slug": "bitter-sicak-cikolata",
   "tr": "Bitter Sıcak Çikolata",
-  "en": "dark hot chocolate in a ceramic mug"
+  "en": "dark hot chocolate in a ceramic mug",
+  "kategori": "icecek",
+  "altBaslik": "Gerçek bitter çikolatayla koyulaşan, kakao destekli yoğun ve kadifemsi kış içeceği"
  },
  {
   "slug": "muzlu-cilekli-smoothie",
   "tr": "Muzlu Çilekli Smoothie",
-  "en": "pink strawberry banana smoothie in a tall glass"
+  "en": "pink strawberry banana smoothie in a tall glass",
+  "kategori": "icecek",
+  "altBaslik": "Olgun muz ve taze çileğin yoğurtla buluştuğu, bal ile tatlanan kremsi ara öğün"
  },
  {
   "slug": "karpuz-limonatasi",
   "tr": "Karpuz Limonatası",
-  "en": "pink watermelon lemonade in a tall glass with ice cubes"
+  "en": "pink watermelon lemonade in a tall glass with ice cubes",
+  "kategori": "icecek",
+  "altBaslik": "Sıcak yaz günleri için taş gibi soğuk, naneyle ferahlayan çekirdeksiz karpuz içeceği"
  },
  {
   "slug": "adacayi-demleme",
   "tr": "Demlikte Adaçayı",
-  "en": "pale golden sage tea in a glass teacup"
+  "en": "pale golden sage tea in a glass teacup",
+  "kategori": "icecek",
+  "altBaslik": "Haşlamadan, doğru sıcaklıkta demlenen; limonla incelen boğaz dostu bitki çayı"
  },
  {
   "slug": "kahveli-milkshake",
   "tr": "Kahveli Milkshake",
-  "en": "creamy coffee milkshake in a tall glass"
+  "en": "creamy coffee milkshake in a tall glass",
+  "kategori": "icecek",
+  "altBaslik": "Dondurmasız formül: donmuş muz ve soğuk filtre kahveyle kıvam alan sütlü içecek"
  },
  {
   "slug": "etsiz-sebzeli-guvec",
   "tr": "Etsiz Sebzeli Güveç",
-  "en": "colorful baked vegetable stew with eggplant"
+  "en": "colorful baked vegetable stew with eggplant",
+  "kategori": "ana-yemek",
+  "altBaslik": "Fırında ağır ağır pişen patlıcan, kabak ve patatesin salçalı sosla buluştuğu güveç"
  },
  {
   "slug": "kremali-mantar-sote",
   "tr": "Kremalı Mantar Sote",
-  "en": "golden sauteed mushroom slices"
+  "en": "golden sauteed mushroom slices",
+  "kategori": "ana-yemek",
+  "altBaslik": "Yüksek ateşte mühürlenen mantarların kekikli kremayla toplandığı hızlı akşam yemeği"
  },
  {
   "slug": "besamelli-sebze-graten",
   "tr": "Beşamelli Sebze Graten",
-  "en": "baked vegetable gratin with golden cheese crust"
+  "en": "baked vegetable gratin with golden cheese crust",
+  "kategori": "ana-yemek",
+  "altBaslik": "Katman katman dizilen sebzelerin beşamel sos ve kaşar altında kızardığı fırın klasiği"
  },
  {
   "slug": "baharatli-karnabahar-izgara",
   "tr": "Baharatlı Karnabahar Izgara",
-  "en": "roasted cauliflower steaks with charred edges and red spice crust"
+  "en": "roasted cauliflower steaks with charred edges and red spice crust",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kalın dilimlenip baharat yağıyla fırınlanan karnabahar; yanında sarımsaklı yoğurt sosu"
  },
  {
   "slug": "nohutlu-ispanakli-tencere",
   "tr": "Nohutlu Ispanaklı Tencere",
-  "en": "chickpeas and green spinach leaves"
+  "en": "chickpeas and green spinach leaves",
+  "kategori": "ana-yemek",
+  "altBaslik": "Haşlanmış nohut ve taze ıspanağın salçalı zeytinyağlı sosta buluştuğu tek tencere yemeği"
  },
  {
   "slug": "patlicanli-soslu-makarna",
   "tr": "Patlıcanlı Soslu Makarna",
-  "en": "pasta with golden fried eggplant cubes in tomato sauce"
+  "en": "pasta with golden fried eggplant cubes in tomato sauce",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kızarmış patlıcan küplerinin sarımsaklı domates sosuyla makarnaya sarıldığı etsiz tarif"
  },
  {
   "slug": "firinda-peynirli-kabak-sandal",
   "tr": "Fırında Peynirli Kabak Sandal",
-  "en": "baked zucchini boats filled with melted cheese and herbs"
+  "en": "baked zucchini boats filled with melted cheese and herbs",
+  "kategori": "ana-yemek",
+  "altBaslik": "Oyulmuş kabakların dereotlu peynir harcıyla doldurulup kaşarla kızartıldığı hafif yemek"
+ },
+ {
+  "slug": "sokak-usulu-nohutlu-tavuk-pilavi",
+  "tr": "Nohutlu Tavuk Pilav",
+  "en": "buttery white rice pilaf with chickpeas topped with shredded boiled chicken",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Seyyar tezgâhların tereyağlı, tane tane pilavı; üstünde didiklenmiş tavuk"
+ },
+ {
+  "slug": "bezelyeli-pirinc-pilavi",
+  "tr": "Bezelyeli Pirinç Pilavı",
+  "en": "fluffy white rice pilaf studded with bright green peas",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Taze bezelyenin tatlılığıyla renklenen, köftenin ve etin sadık yol arkadaşı"
+ },
+ {
+  "slug": "mantarli-bulgur-pilavi",
+  "tr": "Mantarlı Bulgur Pilavı",
+  "en": "bulgur wheat pilaf with sauteed brown mushroom slices and thyme",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Kavrulmuş mantarın toprak aromasıyla derinleşen, kekikli pilavlık bulgur"
+ },
+ {
+  "slug": "kavurmali-bulgur-pilavi",
+  "tr": "Kavurmalı Bulgur Pilavı",
+  "en": "reddish tomato bulgur pilaf mixed with fried beef cubes and green pepper",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Kış kavurmasının yağıyla pişen, Anadolu sofrasının en doyurucu pilavı"
+ },
+ {
+  "slug": "arpa-sehriyeli-tereyagli-pilav",
+  "tr": "Arpa Şehriyeli Pilav",
+  "en": "golden toasted orzo pasta pilaf glistening with butter",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Kavrulmuş arpa şehriyenin fındıksı tadıyla, pirinç pilavına pratik alternatif"
+ },
+ {
+  "slug": "mucadara",
+  "tr": "Mücadara",
+  "en": "brown lentil and rice pilaf topped with a pile of crispy dark caramelized onions",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Hatay usulü yeşil mercimekli pilav; üzerinde çıtır karamelize soğan"
+ },
+ {
+  "slug": "sulu-kuru-borulce",
+  "tr": "Sulu Kuru Börülce",
+  "en": "black-eyed peas stew in red tomato sauce",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Kuru fasulyenin hafif kardeşi; salçalı, sarımsaklı, pilavla tamamlanan tencere"
+ },
+ {
+  "slug": "domatesli-kuskus-pilavi",
+  "tr": "Domatesli Kuskus Pilavı",
+  "en": "tiny round couscous pearls in reddish tomato with diced red pepper",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Minik kuskus tanelerinin domates ve biberle buluştuğu hızlı garnitür"
+ },
+ {
+  "slug": "artan-pilavdan-pilav-koftesi",
+  "tr": "Artan Pilavdan Pilav Köftesi",
+  "en": "golden crispy fried rice patties with parsley flecks and a small bowl of yogurt",
+  "kategori": "pilav-bakliyat",
+  "altBaslik": "Dünden kalan pilav çıtır köfteye dönüşüyor; içi yumuşak, dışı kıtır"
+ },
+ {
+  "slug": "beyti-kebabi",
+  "tr": "Beyti Kebabı",
+  "en": "sliced beyti kebab rolls of lavash wrapped around minced meat",
+  "kategori": "ana-yemek",
+  "altBaslik": "Lavaşa sarılı zırh kıyması, üstünde tereyağlı domates sos ve süzme yoğurt"
+ },
+ {
+  "slug": "etli-bamya-yemegi",
+  "tr": "Etli Bamya",
+  "en": "small green okra pods and beef chunks stewed in red tomato sauce with lemon",
+  "kategori": "ana-yemek",
+  "altBaslik": "Limonla sümüksüz pişen minik bamyalar, kuşbaşı etle ekşili domates sosunda"
+ },
+ {
+  "slug": "firinda-limonlu-cipura",
+  "tr": "Fırında Limonlu Çipura",
+  "en": "whole roasted sea bream fish with scored crispy skin",
+  "kategori": "ana-yemek",
+  "altBaslik": "Karnı kekik ve limonla dolu bütün balık; altında fırında çıtırlaşan patates"
+ },
+ {
+  "slug": "tereyagli-tavada-biftek",
+  "tr": "Tereyağlı Tavada Biftek",
+  "en": "sliced pink medium beef tenderloin steak with dark seared crust",
+  "kategori": "ana-yemek",
+  "altBaslik": "Döküm tavada mühürlenen bonfile; sarımsaklı, kekikli tereyağıyla harlanır"
+ },
+ {
+  "slug": "spagetti-bolonez",
+  "tr": "Spagetti Bolonez",
+  "en": "spaghetti topped with rich red meat bolognese sauce and grated parmesan",
+  "kategori": "ana-yemek",
+  "altBaslik": "Havuç ve kerevizle ağır ağır pişen kıymalı ragù; parmesanla tamamlanır"
+ },
+ {
+  "slug": "tavuklu-fettuccine-alfredo",
+  "tr": "Tavuklu Fettuccine Alfredo",
+  "en": "creamy fettuccine alfredo pasta with golden seared chicken strips and parsley",
+  "kategori": "ana-yemek",
+  "altBaslik": "Kremalı parmesan sosa sarılan geniş makarna ve tavada kızarmış tavuk"
+ },
+ {
+  "slug": "ev-usulu-tavuklu-ramen",
+  "tr": "Ev Usulü Tavuklu Ramen",
+  "en": "bowl of chicken ramen with noodles in clear broth",
+  "kategori": "corba",
+  "altBaslik": "Zencefilli, soyalı tavuk suyunda noodle; üstünde rafadan yumurta ve taze soğan"
+ },
+ {
+  "slug": "balkabagi-corbasi",
+  "tr": "Balkabağı Çorbası",
+  "en": "smooth bright orange pumpkin soup with toasted pumpkin seeds on top",
+  "kategori": "corba",
+  "altBaslik": "Kadife kıvamlı, zencefil ve tarçınla ısınan sonbahar çorbası"
+ },
+ {
+  "slug": "erzurum-ketesi",
+  "tr": "Erzurum Ketesi",
+  "en": "round golden glazed swirl buns sprinkled with black nigella seeds",
+  "kategori": "hamur-isi",
+  "altBaslik": "Katları arasında tereyağlı un kavurması saklayan, çay saatinin yumuşak çöreği"
+ },
+ {
+  "slug": "kaymakli-ekmek-kadayifi",
+  "tr": "Kaymaklı Ekmek Kadayıfı",
+  "en": "glossy amber syrup soaked bread pudding square topped with thick white clotted cream and green pistachio powder",
+  "kategori": "tatli",
+  "altBaslik": "Şerbeti iliğine kadar çeken Afyon usulü kadayıf; üzerinde bol kaymak"
+ },
+ {
+  "slug": "elmali-tarcinli-turta",
+  "tr": "Elmalı Tarçınlı Turta",
+  "en": "golden lattice-top apple pie with a slice cut out showing cinnamon apple filling",
+  "kategori": "tatli",
+  "altBaslik": "Kıtır tereyağlı hamurun içinde tarçınlı, hafif karamelize elma dilimleri"
+ },
+ {
+  "slug": "kakaolu-ev-pudingi",
+  "tr": "Kakaolu Ev Pudingi",
+  "en": "glossy dark chocolate pudding in small glass bowls",
+  "kategori": "tatli",
+  "altBaslik": "Paket karışımı aratmayan, gerçek kakaolu ve ipeksi 15 dakikalık puding"
+ },
+ {
+  "slug": "bayat-ekmek-pudingi",
+  "tr": "Bayat Ekmek Pudingi",
+  "en": "baked bread pudding with golden custard cubes and raisins",
+  "kategori": "tatli",
+  "altBaslik": "Kurumuş ekmekler sütlü, tarçınlı bir fırın tatlısında yeniden hayat buluyor"
+ },
+ {
+  "slug": "ev-yapimi-boza",
+  "tr": "Ev Yapımı Boza",
+  "en": "thick pale beige boza drink in a tall glass dusted with cinnamon",
+  "kategori": "icecek",
+  "altBaslik": "Bulgur ve pirinçten mayalanan mayhoş kış içeceği; üzerinde tarçın ve leblebi"
+ },
+ {
+  "slug": "visne-serbeti",
+  "tr": "Vişne Şerbeti",
+  "en": "deep ruby red sour cherry sherbet drink in a glass pitcher and glass with ice",
+  "kategori": "icecek",
+  "altBaslik": "Taze vişneden kaynatılan, karanfil kokulu serinletici Osmanlı içeceği"
+ },
+ {
+  "slug": "artan-tavuktan-tavuk-salatasi",
+  "tr": "Artan Tavuktan Tavuk Salatası",
+  "en": "creamy shredded chicken salad with corn",
+  "kategori": "salata",
+  "altBaslik": "Dünkü tavuk; yoğurtlu, hardallı sosla sandviçlik ya da marul yatağında salata"
  }
 ]

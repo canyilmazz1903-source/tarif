@@ -10,7 +10,11 @@ import { Yazi } from '@/components/ui/Yazi';
 import { Bosluk } from '@/constants/theme';
 import { useTema } from '@/hooks/use-tema';
 import { useAyarlar } from '@/stores/ayarlar';
+import { TARIFLER } from '@/data/tarifler';
 import type { BeslenmeEtiketi } from '@/types/tarif';
+
+// Yüzlere yuvarlanır; her yüzlük sayı "yüz" ile bittiği için ek hep -den: 500'den, 600'den.
+const TARIF_YUZLUK = Math.floor(TARIFLER.length / 100) * 100;
 
 const BESLENMELER: Array<{ key: BeslenmeEtiketi; ad: string }> = [
   { key: 'vegan', ad: '🌱 Vegan' },
@@ -60,7 +64,7 @@ export default function Onboarding() {
               Bugün ne pişirsem?
             </Yazi>
             <Yazi varyant="govde" renk="metinIkincil" style={{ textAlign: 'center', fontSize: 17, lineHeight: 26 }}>
-              10 saniyede cevap. Klasiklerden yeni nesil sokak lezzetlerine 100'den fazla
+              10 saniyede cevap. Klasiklerden yöresel ve dünya mutfağına {TARIF_YUZLUK}'den fazla
               denenmiş, ölçülü tarif — hepsi internetsiz çalışır. Eller hamurluyken bile
               kullanılan Pişirme Modu ile.
             </Yazi>

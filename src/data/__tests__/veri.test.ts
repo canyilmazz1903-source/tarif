@@ -6,6 +6,7 @@ import {
   OSMANLI_SARAY_TARIFLER,
   TARIFLER,
   V12_EK_TARIFLER,
+  V13_EK_TARIFLER,
   YENI_NESIL_TARIFLER,
   YORESEL_TARIFLER,
 } from '@/data/tarifler';
@@ -13,7 +14,7 @@ import { maliyetRozeti, porsiyonMaliyeti } from '@/lib/maliyet';
 
 // v1.1 kabul kriterleri: 300 tarif, kısa başlıklar, tutarlı veri (P0-A).
 describe('tarif verisi bütünlüğü', () => {
-  it('paket dağılımı: 300 (v1.1) + 53 yöresel + 40 dünya + 107 çeşit derinliği = 500', () => {
+  it('paket dağılımı: 300 (v1.1) + 53 yöresel + 40 dünya + 107 çeşit derinliği + 25 klasik tamamlayıcı = 525', () => {
     expect(KLASIK_TARIFLER).toHaveLength(50);
     expect(YENI_NESIL_TARIFLER).toHaveLength(80);
     expect(GUNLUK_EK_TARIFLER).toHaveLength(130);
@@ -21,11 +22,12 @@ describe('tarif verisi bütünlüğü', () => {
     expect(YORESEL_TARIFLER).toHaveLength(53);
     expect(DUNYA_TARIFLER).toHaveLength(40);
     expect(V12_EK_TARIFLER).toHaveLength(107);
-    expect(TARIFLER).toHaveLength(500);
+    expect(V13_EK_TARIFLER).toHaveLength(25);
+    expect(TARIFLER).toHaveLength(525);
   });
 
-  it('v1.2 paketlerinin tamamı editör onaylı', () => {
-    for (const t of [...YORESEL_TARIFLER, ...DUNYA_TARIFLER, ...V12_EK_TARIFLER]) {
+  it('v1.2 ve v1.3 paketlerinin tamamı editör onaylı', () => {
+    for (const t of [...YORESEL_TARIFLER, ...DUNYA_TARIFLER, ...V12_EK_TARIFLER, ...V13_EK_TARIFLER]) {
       expect(t.editorOnayli).toBe(true);
     }
   });
