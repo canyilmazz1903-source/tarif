@@ -316,7 +316,7 @@
  },
  {
   "slug": "kapuska",
-  "sahne": "Turkish kapuska: a home-style stew of chopped pale green-white cabbage cooked soft with a little minced beef and onion in a light red tomato sauce, no cheese, no cream, in a deep bowl with a slice of bread beside it",
+  "sahne": "Turkish kapuska: soft, wilted, well-cooked chopped cabbage stewed until tender with small bits of minced beef and onion in a thin red tomato broth, served hot and steaming in a deep ceramic bowl, a slice of crusty bread beside it",
   "kategori": "ana-yemek"
  },
  {
@@ -1126,7 +1126,7 @@
  },
  {
   "slug": "yogurtlu-eriste-corbasi",
-  "sahne": "Turkish yogurt noodle soup: a bowl of creamy white yogurt broth with short flat homemade egg noodles and whole chickpeas, topped with a drizzle of butter sizzled with dried mint",
+  "sahne": "Turkish yogurt noodle soup in a cream bowl: creamy white yogurt broth with short flat homemade egg noodles and whole chickpeas, a swirl of melted butter with dried mint flakes and red pepper on top",
   "kategori": "corba"
  },
  {
@@ -1221,7 +1221,7 @@
  },
  {
   "slug": "zeytinyagli-semizotu",
-  "sahne": "Turkish purslane stew: tender green purslane leaves and stems cooked with a little rice in a light tomato and onion sauce, in a bowl, with a spoonful of garlic yogurt beside it",
+  "sahne": "Turkish olive oil purslane: small round fleshy green purslane leaves on thick reddish succulent stems, cooked with a little rice in a light tomato and onion sauce, in a cream bowl, small bowl of garlic yogurt beside it",
   "kategori": "zeytinyagli"
  },
  {
@@ -1286,7 +1286,7 @@
  },
  {
   "slug": "su-boregi",
-  "sahne": "Turkish su boregi: a square slice of many soft boiled pastry layers with a white cheese and parsley filling, a golden buttery top, on a plate",
+  "sahne": "Turkish su boregi: a square slice showing many thin soft boiled yufka layers stacked flat with white cheese and parsley between them, a flat golden buttery top with light blistering, not puffy or flaky, on a cream plate",
   "kategori": "hamur-isi"
  },
  {
@@ -1301,7 +1301,7 @@
  },
  {
   "slug": "ev-usulu-lahmacun",
-  "sahne": "Turkish lahmacun: a very thin round crispy flatbread covered with a thin layer of spiced red minced meat, served with lemon wedges and parsley on a wooden board",
+  "sahne": "Turkish lahmacun: a very thin, round, crisp flatbread with blistered edges, evenly covered edge to edge with a thin smooth layer of spiced red minced meat and pepper paste, served flat on a wooden board with lemon wedges and parsley",
   "kategori": "hamur-isi"
  },
  {
@@ -1311,7 +1311,7 @@
  },
  {
   "slug": "evde-simit",
-  "sahne": "Turkish simit: ring-shaped breads with a dark golden molasses-glazed crust, thickly coated in toasted sesame seeds, a few stacked on a wooden board with one broken open to show the soft white inside",
+  "sahne": "Turkish simit: thin, crisp, twisted ring breads with a narrow rope-like body and a wide center hole, dark mahogany molasses crust thickly coated in toasted sesame seeds, a few stacked on a wooden board, one broken to show soft white inside",
   "kategori": "hamur-isi"
  },
  {
@@ -1446,7 +1446,7 @@
  },
  {
   "slug": "mercimek-koftesi",
-  "sahne": "Turkish mercimek koftesi: small orange-red oval patties of red lentil and fine bulgur, each pressed with finger marks and flecked with green onion, served on crisp lettuce leaves on a plate with lemon wedges",
+  "sahne": "Turkish mercimek koftesi: uncooked, soft orange-red oblong lentil and fine bulgur patties, each squeezed by hand with visible finger ridges, flecked with chopped green onion and parsley, arranged on crisp romaine lettuce leaves on a plate with lemon wedges, not fried",
   "kategori": "salata"
  },
  {
@@ -1466,7 +1466,7 @@
  },
  {
   "slug": "kozlenmis-patlican-salatasi",
-  "sahne": "Turkish smoked eggplant salad: charred and chopped smoky light-brown eggplant pulp mixed with chopped roasted green peppers, garlic, lemon and olive oil, topped with parsley, in a shallow bowl",
+  "sahne": "Smoky charred eggplant pulp, light brown and roughly chopped, mixed with chopped roasted green peppers, garlic, lemon juice and olive oil, topped with chopped parsley, in a shallow white ceramic bowl, no meat",
   "kategori": "salata"
  },
  {
@@ -1526,12 +1526,12 @@
  },
  {
   "slug": "ev-baklavasi",
-  "sahne": "Turkish baklava: square slices of golden flaky layered pastry soaked in syrup, cut to show a thick walnut filling, glistening on top, arranged on a plate",
+  "sahne": "Turkish baklava: neat diamond-shaped pieces of many paper-thin, crisp golden phyllo layers with a thin layer of finely ground walnuts in between, glossy with syrup, sprinkled with green pistachio, arranged in rows on a plate",
   "kategori": "tatli"
  },
  {
   "slug": "tulumba-tatlisi",
-  "sahne": "Turkish tulumba tatlisi: short ridged golden fried dough fingers glistening with syrup, crisp outside with spongy inside visible where one is cut, piled on a plate",
+  "sahne": "Turkish tulumba tatlisi: short thumb-length ridged golden fried dough pieces soaked and glistening with clear syrup, glossy wet surface, one cut to show spongy inside, piled neatly on a terracotta plate",
   "kategori": "tatli"
  },
  {
@@ -1541,7 +1541,7 @@
  },
  {
   "slug": "lokma-tatlisi",
-  "sahne": "Turkish lokma: small round golden fried dough balls with crisp irregular surfaces, glistening with syrup, piled high on a plate, one torn open to show an airy inside",
+  "sahne": "Turkish lokma: a heap of small, bite-sized, irregular golden fried dough puffs with crisp craggy surfaces, glistening with clear sugar syrup, on a shallow ceramic plate; one puff torn open showing an airy, hollow, pale dough inside, no breadcrumb coating",
   "kategori": "tatli"
  },
  {
@@ -1556,7 +1556,7 @@
  },
  {
   "slug": "fistikli-burma-kadayif",
-  "sahne": "Turkish burma kadayif: golden crisp rolls of twisted shredded pastry stuffed with bright green pistachio, cut into short pieces to show the green center, glistening with syrup, on a plate",
+  "sahne": "Turkish burma kadayif: golden crisp cylinders of tightly twisted shredded kadayif strands wrapped around a bright green pistachio core, cut into short thick pieces showing the green center, glistening with syrup, arranged on a round ceramic plate",
   "kategori": "tatli"
  },
  {
@@ -1631,7 +1631,7 @@
  },
  {
   "slug": "sogan-yahnisi",
-  "sahne": "Turkish sogan yahnisi: tender beef cubes with plenty of whole small peeled pearl onions in a glossy reddish sweet-sour sauce with whole cloves, served in a terracotta casserole",
+  "sahne": "Turkish sogan yahnisi: tender beef cubes with many whole peeled pale golden pearl shallots, translucent and soft, in a glossy reddish tomato sauce with whole cloves, in a terracotta casserole",
   "kategori": "ana-yemek"
  },
  {
@@ -1946,12 +1946,12 @@
  },
  {
   "slug": "fistikli-sillik",
-  "sahne": "Turkish sillik dessert from Antep: thin pale crepes folded and layered in a tray, soaked in clear syrup and thickly covered with bright green ground pistachio, a neat square portion served on a small plate",
+  "sahne": "Antep sillik: thin pale golden crepes folded into neat layers in a shallow tray, soaked in clear syrup, thickly blanketed with bright green finely ground pistachio, one square portion lifted onto a small ceramic plate",
   "kategori": "tatli"
  },
  {
   "slug": "antep-peynir-helvasi",
-  "sahne": "Turkish Antep cheese halva (peynir helvasi): warm pale golden semolina and fresh unsalted cheese pudding with a stretchy, stringy texture, mounded on a small copper plate and topped with crushed bright green pistachios",
+  "sahne": "Turkish Antep cheese halva: a warm, glossy, smooth pale-ivory mound of semolina cooked with melted unsalted cheese, soft and slightly stretchy like thick dough, no separate strands, topped with crushed bright green pistachios on a small copper plate",
   "kategori": "tatli"
  },
  {
@@ -1991,7 +1991,7 @@
  },
  {
   "slug": "yag-mantisi",
-  "sahne": "Turkish Kayseri fried manti (yag mantisi): tiny meat-filled dumplings fried golden and crunchy, piled in a shallow bowl, topped with white garlic yogurt and drizzled with red pepper butter",
+  "sahne": "Turkish Kayseri yag mantisi: dozens of tiny square meat-filled dumplings fried golden and crunchy, piled in a shallow white bowl, topped with garlic yogurt and drizzled with red pepper butter, small and bite-sized, not meatballs",
   "kategori": "hamur-isi"
  },
  {
@@ -2026,7 +2026,7 @@
  },
  {
   "slug": "kaburga-dolmasi",
-  "sahne": "Turkish kaburga dolmasi: a roasted rack of lamb ribs stuffed with spiced rice pilaf, glossy brown, sliced between the ribs to reveal rice with minced meat and almonds, on a serving platter",
+  "sahne": "A roasted rack of lamb ribs, glossy dark brown, with clearly visible rib bones, cut between the ribs to reveal a stuffing of spiced rice with minced meat and almonds, on an oval terracotta serving platter",
   "kategori": "ana-yemek"
  },
  {
@@ -2631,7 +2631,7 @@
  },
  {
   "slug": "ev-usulu-ekler",
-  "sahne": "Homemade eclairs: long choux pastries filled with vanilla custard and topped with glossy dark chocolate glaze, three on a plate, one cut to show the creamy filling",
+  "sahne": "Homemade eclairs: three long, closed, oval choux pastry fingers with smooth puffed sides and glossy dark chocolate glaze on top, one sliced in half lengthwise to reveal pale vanilla custard inside, on a white plate",
   "kategori": "tatli"
  },
  {
@@ -2661,7 +2661,7 @@
  },
  {
   "slug": "cevizli-kadayif-dolmasi",
-  "sahne": "Turkish kadayif dolmasi: rolls of golden shredded pastry wrapped around walnut filling, fried crisp and soaked in syrup, cut into pieces on a plate showing the walnut center",
+  "sahne": "Turkish kadayif dolmasi: short thick rolls made of fine shredded wire-like kadayif pastry strands, deep golden and crisp, wrapped around a walnut filling, syrup-soaked, cut ends showing the walnut core, on a round plate",
   "kategori": "tatli"
  },
  {
@@ -2686,7 +2686,7 @@
  },
  {
   "slug": "muhallebili-kadayif",
-  "sahne": "Turkish muhallebili kadayif: a square slice of two crisp golden shredded pastry layers with a thick layer of creamy white vanilla pudding in between, syrup-soaked, on a plate",
+  "sahne": "Turkish muhallebili kadayif: a square slice of crisp golden shredded tel kadayif in thin wiry strands, top and bottom layers, with a thick layer of white vanilla pudding between them, syrup-glossed, sprinkled with ground pistachio, on a ceramic plate",
   "kategori": "tatli"
  },
  {
@@ -2771,7 +2771,7 @@
  },
  {
   "slug": "firinda-sucuklu-patates",
-  "sahne": "Turkish baked potatoes with sucuk: crispy thyme-roasted potato cubes topped with round slices of spicy red Turkish sausage and melted kashar cheese, on a baking tray",
+  "sahne": "Golden crispy roasted potato cubes clearly visible, scattered with a few round slices of dark red Turkish sucuk and small patches of melted kashar cheese, sprinkled with thyme, on a dark metal baking tray, not a pizza",
   "kategori": "kahvaltilik"
  },
  {
@@ -3326,7 +3326,7 @@
  },
  {
   "slug": "lor-tatlisi",
-  "sahne": "Turkish lor tatlisi: small round soft domed cakes with golden tops and paler sides, soaked and glistening in light syrup, arranged in a shallow dish, one on a plate cut to show a soft crumb",
+  "sahne": "Turkish lor tatlisi: small round domed soft cakes with shiny golden-brown tops and paler sides, sitting in a pool of light golden syrup in a shallow rectangular dish, one cake on the side cut open showing a moist dense crumb",
   "kategori": "tatli"
  },
  {
@@ -3366,7 +3366,7 @@
  },
  {
   "slug": "churros",
-  "sahne": "Golden fried churros with ridged star-shaped surface, rolled in cinnamon sugar, piled on a plate beside a small cup of thick glossy dark chocolate dipping sauce",
+  "sahne": "Spanish churros: several long straight sticks of fried choux dough with deep star-shaped ridges along their length, golden brown and coated in cinnamon sugar, piled on a white plate beside a small cup of thick dark chocolate sauce",
   "kategori": "tatli"
  },
  {
@@ -3501,7 +3501,7 @@
  },
  {
   "slug": "hasselback-patates",
-  "sahne": "Hasselback potatoes: whole potatoes sliced thinly into fans with crisp golden ridges and garlic butter between the slices, sprinkled with parmesan, thyme and parsley, on a small baking dish",
+  "sahne": "Four whole small potatoes, each cut into many thin accordion slices still joined at the base, fanned open with crisp golden ridges, garlic butter and herbs between the slices, parmesan sprinkled on top, in a small oval baking dish",
   "kategori": "ana-yemek"
  },
  {
@@ -3586,7 +3586,7 @@
  },
  {
   "slug": "deniz-borulcesi",
-  "sahne": "Turkish samphire meze: a pile of bright green, thin, jointed succulent sea bean stems glistening with olive oil, mixed with sliced garlic, served on a small plate with a lemon wedge",
+  "sahne": "Turkish samphire meze: a heap of very thin, bright green, branching succulent sea bean stems with visible jointed segments and no pods, glistening with olive oil and sliced garlic, on a small white plate with a lemon wedge",
   "kategori": "salata"
  },
  {
