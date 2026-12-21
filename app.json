@@ -2,14 +2,14 @@
   "expo": {
     "name": "Tencere",
     "slug": "tencere",
-    "version": "1.3.0",
+    "version": "2.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "tencere",
     "userInterfaceStyle": "automatic",
     "ios": {
       "bundleIdentifier": "com.canyilmaz.tencere",
-      "buildNumber": "9",
+      "buildNumber": "10",
       "supportsTablet": true,
       "infoPlist": {
         "CFBundleDevelopmentRegion": "tr",
@@ -18,7 +18,7 @@
     },
     "android": {
       "package": "com.canyilmaz.tencere",
-      "versionCode": 9,
+      "versionCode": 10,
       "adaptiveIcon": {
         "backgroundColor": "#E8590C",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -44,7 +44,8 @@
             "backgroundColor": "#1A1614"
           }
         }
-      ]
+      ],
+      "expo-image"
     ],
     "experiments": {
       "typedRoutes": true,

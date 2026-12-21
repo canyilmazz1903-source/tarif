@@ -10,17 +10,24 @@ Expo (React Native) ile geliştirildi. **500 denenmiş, ölçülü tarif** uygul
 - **Yeni Nesil / Trend (80):** sokak lezzetleri, one-pot makarnalar, airfryer, brunch, fit & meal-prep, viral tatlılar
 - **Demlik & Fincan (15):** Türk kahvesi çeşitleri, salep, kış çayları, limonatalar
 
-## Özellikler
+## Özellikler (v2)
 
-- **Keşfet** — saat + mevsim + beslenme tercihine göre günlük 3 öneri; "15 Dakikada", "Tek Tencere", "Mevsiminde", "Artanı Değerlendir", "Osmanlı Mutfağı", "Editör Onaylı" koleksiyon rayları
-- **Pişirme Modu** — kararmayan ekran (keep-awake), adım başına gömülü zamanlayıcı, sesli adım okuma (TR), unlu parmak dostu ≥64pt butonlar
-- **Ölçü motoru** — su bardağı ↔ gram dönüşümü (un 1 bardak = 130 g, şeker = 180 g, pirinç = 200 g…), porsiyon ayarında akıllı kesir yuvarlama (1⅓ su bardağı)
-- **Dolapta Ne Var** — evdeki malzemeleri işaretle, "3/4 malzeme sende var, eksik: krema" formatında sonuç
-- **Artanı Değerlendir** — kalan malzemeden israf-önleme tarifleri (tirit, ekmek köftesi, kol böreği, ekmek tatlısı…)
-- **Maliyet motoru** — malzeme fiyatlarından porsiyon başına tahmini TL + ₺/₺₺/₺₺₺ rozetleri
-- **Haftalık Planlayıcı** — öğünlere tarif ekle, haftanın tahmini maliyetini gör, tek dokunuşla birleştirilmiş alışveriş listesi (reyona göre gruplu)
-- **Defterim** — kayıtlı tarifler tamamen offline
-- **Koyu mod** — sistem takipli + manuel; Fraunces + Inter tipografi
+v2 ile uygulama baştan tasarlandı. Beş sekme tek bir döngüyü kapatır: **Plan → Market listesi → Dolap → Pişir → dolaptan düş → eksilen tekrar Market.**
+
+- **Bugün** — saate göre öğün ("Bu akşam ne pişirsem?"), dolabındaki malzeme, bozulmak üzere olanlar, mevsim, beslenme tercihi, zevk profili ve yakın zamanda pişirdiklerine bakan öneri motoru; her önerinin *neden* seçildiği rozetle yazar
+- **Tarifler** — arama + filtreler (dolabıma uygun, süre, zorluk, beslenme), kategori ızgarası, ihtiyaca göre listeler (20 dk'da hazır, ekonomik, tek tencere…) ve koleksiyonlar
+- **Dolap** — gram bazlı stok, saklama yeri (buzdolabı/dondurucu/kiler), otomatik raf ömrü ve "bozulmadan değerlendir" uyarıları, azalan/biten işaretleme, "N tarif hemen pişer"
+- **Market** — reyona göre gruplu liste, market diline çevrilmiş miktarlar (1 kg, 2 adet, ½ demet), tahmini tutar, paylaşma; **alınanlar tek dokunuşla dolaba aktarılır**
+- **Plan** — 7 günlük öğün planı, tek dokunuşla haftalık menü önerisi (dolaptakileri önce kullanır), haftanın eksiklerini stoktan düşerek market listesine ekler
+- **Tarif detayı** — porsiyon ve ölçü/gram çevirici, malzeme satırlarında dolap durumu (var / ikame / yetersiz / eksik), eksikleri markete ekle, plana ekle
+- **Pişirme modu** — kararmayan ekran, adım başına zamanlayıcı, sesli okuma; bitince **kullanılan malzemeler dolaptan düşülür** (tahmin tek dokunuşla düzeltilir)
+- **Defterim / Ayarlar** — kayıtlı ve pişirilen tarifler; hane büyüklüğü, yiyemediklerim, tema, son kullanma hatırlatmaları
+- Tamamı çevrimdışı; açık/koyu tema; Fraunces + Inter tipografi
+
+### Mimari notu
+
+- `src/lib/stok.ts` (dolap kalemleri, raf ömrü, kullanım tahmini), `src/lib/eslesme.ts` (dolap ↔ tarif eşleşmesi, ikameler), `src/lib/oneri.ts` (öneri motoru), `src/lib/alisveris-motoru.ts` (ihtiyaç birleştirme, stok düşme, reyonlar), `src/lib/menu-oner.ts` (haftalık menü) saf fonksiyonlardır ve `src/lib/__tests__` altında testlidir.
+- Durum `src/stores` altında zustand + AsyncStorage ile tutulur; dolap ve market depoları v1 verisini `migrate` ile v2'ye taşır.
 
 ## Kurulum (yerel geliştirme)
 

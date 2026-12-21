@@ -1,6 +1,6 @@
 import Ionicons from '@expo/vector-icons/Ionicons';
 import * as Haptics from 'expo-haptics';
-import { useKeepAwake } from 'expo-keep-awake';
+import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import * as Speech from 'expo-speech';
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -9,19 +9,21 @@ import PagerView from 'react-native-pager-view';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { BosDurum } from '@/components/BosDurum';
+import { PisirmeSonu } from '@/components/PisirmeSonu';
 import { Kapak } from '@/components/TarifKarti';
 import { Buton } from '@/components/ui/Buton';
 import { Ekran } from '@/components/ui/Ekran';
 import { Rozet } from '@/components/ui/Rozet';
 import { Yazi } from '@/components/ui/Yazi';
-import { Bosluk, DokunmaHedefi, PisirmeDokunmaHedefi, Yaricap } from '@/constants/theme';
+import { Bosluk, DokunmaHedefi, PisirmeDokunmaHedefi, Yaricap, golge } from '@/constants/theme';
 import { tarifBul } from '@/data/tarifler';
 import { useSimdi } from '@/hooks/use-simdi';
 import { useTema } from '@/hooks/use-tema';
 import { normalize } from '@/lib/ara';
+import { varsayilanPorsiyon } from '@/lib/menu-oner';
 import { miktarYazi, porsiyonla } from '@/lib/olcu-motoru';
 import { useAyarlar, type PisirmeGorunumu } from '@/stores/ayarlar';
-import { useKayitli } from '@/stores/kayitli';
+import { useGecmis } from '@/stores/gecmis';
 import { kalanSaniye, useSayac } from '@/stores/sayac';
 import type { Tarif, TarifAdim } from '@/types/tarif';
 
@@ -119,7 +121,7 @@ function Sayac({ tarif, adimIdx, adim, kucuk = false }: { tarif: Tarif; adimIdx:
         varyant="devBaslik"
         style={{ fontSize: 44, lineHeight: 52, color: doldu ? palet.ikincil : palet.birincil }}
       >
-        {doldu ? 'Süre doldu ✓' : sureYazi(kalan)}
+        {doldu ? 'Süre doldu' : sureYazi(kalan)}
       </Yazi>
       {!doldu ? (
         <Pressable
@@ -137,8 +139,8 @@ function Sayac({ tarif, adimIdx, adim, kucuk = false }: { tarif: Tarif; adimIdx:
             gap: Bosluk.s,
           }}
         >
-          <Ionicons name={calisiyor ? 'pause' : 'play'} size={22} color="#FFFFFF" />
-          <Yazi varyant="altBaslik" style={{ color: '#FFFFFF' }}>
+          <Ionicons name={calisiyor ? 'pause' : 'play'} size={22} color={palet.birincilUstu} />
+          <Yazi varyant="altBaslik" style={{ color: palet.birincilUstu }}>
             {calisiyor ? 'Duraklat' : durum ? 'Devam et' : 'Zamanlayıcıyı başlat'}
           </Yazi>
         </Pressable>
@@ -152,13 +154,20 @@ function Sayac({ tarif, adimIdx, adim, kucuk = false }: { tarif: Tarif; adimIdx:
 }
 
 export default function PisirmeModu() {
-  useKeepAwake();
+  // Ekran pişirme boyunca açık kalır. Tarayıcı kilidi vermezse (gizli sekme vb.) sessizce geçilir.
+  useEffect(() => {
+    const etiket = 'tencere-pisirme';
+    activateKeepAwakeAsync(etiket).catch(() => {});
+    return () => {
+      deactivateKeepAwake(etiket).catch(() => {});
+    };
+  }, []);
   const { id, porsiyon: porsiyonParam } = useLocalSearchParams<{ id: string; porsiyon?: string }>();
   const tarif = tarifBul(id ?? '');
   const { palet } = useTema();
   const router = useRouter();
   const insets = useSafeAreaInsets();
-  const kayitli = useKayitli();
+  const pisirildi = useGecmis((s) => s.pisirildi);
   const ayarlar = useAyarlar();
   const sayacSifirla = useSayac((s) => s.sifirla);
 
@@ -169,7 +178,7 @@ export default function PisirmeModu() {
   const [isaretliler, setIsaretliler] = useState<Set<number>>(new Set());
   const pager = useRef<PagerView>(null);
 
-  const porsiyon = Number(porsiyonParam) || tarif?.porsiyon || 4;
+  const porsiyon = Number(porsiyonParam) || (tarif ? varsayilanPorsiyon(tarif, ayarlar.kisiSayisi) : 4);
 
   useEffect(() => {
     return () => {
@@ -191,7 +200,7 @@ export default function PisirmeModu() {
   if (!tarif || !adim) {
     return (
       <Ekran>
-        <BosDurum emoji="🤔" baslik="Tarif bulunamadı" aciklama="Pişirme modu açılamadı." />
+        <BosDurum ikon="help-circle-outline" baslik="Tarif bulunamadı" aciklama="Pişirme modu açılamadı." />
       </Ekran>
     );
   }
@@ -205,11 +214,17 @@ export default function PisirmeModu() {
     pager.current?.setPage(i);
   };
 
+  const bitir = () => {
+    Speech.stop();
+    sayacSifirla();
+    pisirildi(tarif.id);
+    Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success).catch(() => {});
+    setBitti(true);
+  };
+
   const ileri = () => {
     if (son) {
-      Speech.stop();
-      sayacSifirla();
-      setBitti(true);
+      bitir();
     } else {
       adimaGit(adimIdx + 1);
     }
@@ -229,23 +244,7 @@ export default function PisirmeModu() {
     });
 
   if (bitti) {
-    return (
-      <Ekran>
-        <View style={{ flex: 1, justifyContent: 'center', padding: Bosluk.xl, gap: Bosluk.l }}>
-          <BosDurum
-            emoji="🎉"
-            baslik="Afiyet olsun!"
-            aciklama={`${tarif.baslik} hazır. Beğendiysen deftere kaydet, bir dahaki sefere elinin altında olsun.`}
-          />
-          {!kayitli.kayitliMi(tarif.id) ? (
-            <Buton baslik="🔖 Deftere kaydet" varyant="yumusak" onPress={() => kayitli.kaydet(tarif.id)} />
-          ) : (
-            <Buton baslik="✓ Defterinde kayıtlı" varyant="yumusak" onPress={() => {}} disabled />
-          )}
-          <Buton baslik="Kapat" buyuk onPress={() => router.dismissTo('/(tabs)')} />
-        </View>
-      </Ekran>
-    );
+    return <PisirmeSonu tarif={tarif} porsiyon={porsiyon} />;
   }
 
   return (
@@ -284,8 +283,8 @@ export default function PisirmeModu() {
           >
             {(
               [
-                { key: 'sayfa', ad: '☰ Sayfa' },
-                { key: 'adim', ad: '▸ Adım' },
+                { key: 'sayfa', ad: 'Sayfa' },
+                { key: 'adim', ad: 'Adım adım' },
               ] as Array<{ key: PisirmeGorunumu; ad: string }>
             ).map((m) => (
               <Pressable
@@ -337,7 +336,7 @@ export default function PisirmeModu() {
             </Yazi>
             <View style={{ flexDirection: 'row', gap: Bosluk.s }}>
               <Buton
-                baslik="☰ Tek sayfada"
+                baslik="Tek sayfada"
                 varyant="cizgili"
                 style={{ flex: 1 }}
                 onPress={() => {
@@ -347,7 +346,7 @@ export default function PisirmeModu() {
                 }}
               />
               <Buton
-                baslik="▸ Adım adım"
+                baslik="Adım adım"
                 varyant="cizgili"
                 style={{ flex: 1 }}
                 onPress={() => {
@@ -382,9 +381,8 @@ export default function PisirmeModu() {
             <View
               style={{
                 backgroundColor: palet.kart,
-                borderRadius: Yaricap.m,
-                borderWidth: 1,
-                borderColor: palet.cizgi,
+                borderRadius: Yaricap.l,
+                boxShadow: golge(palet, 's'),
                 padding: Bosluk.l,
                 gap: Bosluk.s,
               }}
@@ -429,9 +427,8 @@ export default function PisirmeModu() {
                     flexDirection: 'row',
                     gap: Bosluk.m,
                     backgroundColor: palet.kart,
-                    borderRadius: Yaricap.m,
-                    borderWidth: 1,
-                    borderColor: palet.cizgi,
+                    borderRadius: Yaricap.l,
+                    boxShadow: golge(palet, 's'),
                     padding: Bosluk.l,
                   }}
                 >
@@ -451,7 +448,7 @@ export default function PisirmeModu() {
               ))}
             </View>
 
-            <Buton baslik="Bitir 🎉" buyuk onPress={() => { sayacSifirla(); setBitti(true); }} />
+            <Buton baslik="Pişirdim, bitir" ikon="checkmark" buyuk onPress={bitir} />
           </ScrollView>
         ) : (
           /* ————— ADIM ADIM MODU: pager + swipe ————— */
@@ -491,9 +488,9 @@ export default function PisirmeModu() {
                   <View
                     style={{
                       backgroundColor: palet.kart,
-                      borderRadius: Yaricap.l,
-                      borderWidth: 1,
-                      borderColor: palet.cizgi,
+                      borderRadius: Yaricap.xl,
+                      boxShadow: golge(palet, 'm'),
+                      marginTop: 2,
                       padding: Bosluk.xl,
                       gap: Bosluk.l,
                     }}
@@ -506,7 +503,7 @@ export default function PisirmeModu() {
                       {a.aciklama}
                     </Yazi>
                     {a.beklemeAdimi ? (
-                      <Rozet metin="☕ Bekleme sırasında tezgahı toparla, bulaşıkları hallet" ton="amber" />
+                      <Rozet metin="Beklerken tezgâhı toparlayabilirsin" ton="amber" ikon="cafe" />
                     ) : null}
                     <Sayac tarif={tarif} adimIdx={i} adim={a} />
                   </View>
@@ -576,10 +573,10 @@ export default function PisirmeModu() {
                   gap: Bosluk.s,
                 }}
               >
-                <Yazi varyant="altBaslik" style={{ color: '#FFFFFF', fontSize: 18 }}>
-                  {son ? 'Bitir 🎉' : 'Sıradaki adım'}
+                <Yazi varyant="altBaslik" style={{ color: palet.birincilUstu, fontSize: 18 }}>
+                  {son ? 'Pişirdim, bitir' : 'Sıradaki adım'}
                 </Yazi>
-                {!son ? <Ionicons name="chevron-forward" size={24} color="#FFFFFF" /> : null}
+                {!son ? <Ionicons name="chevron-forward" size={24} color={palet.birincilUstu} /> : null}
               </Pressable>
             </View>
           </>

@@ -1,13 +1,14 @@
-import Ionicons from '@expo/vector-icons/Ionicons';
 import { Redirect, Tabs } from 'expo-router';
 
-import { Font } from '@/constants/theme';
+import { SekmeCubugu } from '@/components/SekmeCubugu';
+import { useSktBildirimleri } from '@/hooks/use-skt-bildirimleri';
 import { useTema } from '@/hooks/use-tema';
 import { useAyarlar } from '@/stores/ayarlar';
 
 export default function SekmeLayout() {
   const { palet } = useTema();
   const onboardingTamam = useAyarlar((s) => s.onboardingTamam);
+  useSktBildirimleri();
 
   if (!onboardingTamam) {
     return <Redirect href="/onboarding" />;
@@ -15,49 +16,14 @@ export default function SekmeLayout() {
 
   return (
     <Tabs
-      screenOptions={{
-        headerShown: false,
-        tabBarActiveTintColor: palet.birincil,
-        tabBarInactiveTintColor: palet.metinIkincil,
-        tabBarStyle: { backgroundColor: palet.kart, borderTopColor: palet.cizgi },
-        tabBarLabelStyle: { fontFamily: Font.govdeOrta, fontSize: 11 },
-      }}
+      tabBar={(props) => <SekmeCubugu {...props} />}
+      screenOptions={{ headerShown: false, sceneStyle: { backgroundColor: palet.zemin } }}
     >
-      <Tabs.Screen
-        name="index"
-        options={{
-          title: 'Keşfet',
-          tabBarIcon: ({ color, size }) => <Ionicons name="restaurant" size={size} color={color} />,
-        }}
-      />
-      <Tabs.Screen
-        name="ara"
-        options={{
-          title: 'Ara',
-          tabBarIcon: ({ color, size }) => <Ionicons name="search" size={size} color={color} />,
-        }}
-      />
-      <Tabs.Screen
-        name="planlayici"
-        options={{
-          title: 'Planlayıcı',
-          tabBarIcon: ({ color, size }) => <Ionicons name="calendar" size={size} color={color} />,
-        }}
-      />
-      <Tabs.Screen
-        name="kayitli"
-        options={{
-          title: 'Defterim',
-          tabBarIcon: ({ color, size }) => <Ionicons name="bookmark" size={size} color={color} />,
-        }}
-      />
-      <Tabs.Screen
-        name="profil"
-        options={{
-          title: 'Profil',
-          tabBarIcon: ({ color, size }) => <Ionicons name="person" size={size} color={color} />,
-        }}
-      />
+      <Tabs.Screen name="index" options={{ title: 'Bugün' }} />
+      <Tabs.Screen name="tarifler" options={{ title: 'Tarifler' }} />
+      <Tabs.Screen name="dolap" options={{ title: 'Dolap' }} />
+      <Tabs.Screen name="market" options={{ title: 'Market' }} />
+      <Tabs.Screen name="plan" options={{ title: 'Plan' }} />
     </Tabs>
   );
 }

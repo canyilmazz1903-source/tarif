@@ -2,21 +2,18 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 
+import { kalemleriBirlestir, type AlisverisKalemi, type YeniKalem } from '@/lib/alisveris-motoru';
+import { gramaCevir } from '@/lib/olcu-motoru';
+import { adAnahtari } from '@/lib/stok';
 import type { Birim } from '@/types/tarif';
 
-export interface AlisverisKalemi {
-  id: string;
-  ad: string;
-  miktar?: number;
-  birim?: Birim;
-  alindi: boolean;
-  kaynakTarifId?: string;
-}
+export type { AlisverisKalemi } from '@/lib/alisveris-motoru';
 
 interface AlisverisState {
   kalemler: AlisverisKalemi[];
-  ekle: (k: Omit<AlisverisKalemi, 'id' | 'alindi'>) => void;
-  topluEkle: (kalemler: Array<Omit<AlisverisKalemi, 'id' | 'alindi'>>) => void;
+  /** Elle tek kalem ekle (miktarsız). */
+  ekle: (ad: string) => void;
+  topluEkle: (kalemler: YeniKalem[]) => void;
   toggle: (id: string) => void;
   sil: (id: string) => void;
   alinanlariTemizle: () => void;
@@ -29,31 +26,38 @@ function yeniId(): string {
   return `k${Date.now().toString(36)}-${sayac}`;
 }
 
-/** Aynı ad+birim kalemleri birleştirir, miktarları toplar. */
-function birlestir(
-  mevcut: AlisverisKalemi[],
-  yeni: Array<Omit<AlisverisKalemi, 'id' | 'alindi'>>,
-): AlisverisKalemi[] {
-  const sonuc = [...mevcut];
-  for (const k of yeni) {
-    const ayni = sonuc.find(
-      (x) => !x.alindi && x.ad.toLocaleLowerCase('tr') === k.ad.toLocaleLowerCase('tr') && x.birim === k.birim,
-    );
-    if (ayni && ayni.miktar != null && k.miktar != null) {
-      ayni.miktar = Math.round((ayni.miktar + k.miktar) * 100) / 100;
-    } else {
-      sonuc.push({ ...k, id: yeniId(), alindi: false });
-    }
-  }
-  return sonuc;
+interface EskiKalem {
+  id: string;
+  ad: string;
+  miktar?: number;
+  birim?: Birim;
+  alindi: boolean;
+  kaynakTarifId?: string;
+}
+
+/** v1 → v2: ham ölçüler grama çevrilir, tek kaynak id'si diziye taşınır. */
+export function alisverisGocu(eski: unknown): { kalemler: AlisverisKalemi[] } {
+  const kalemler = ((eski as { kalemler?: EskiKalem[] })?.kalemler ?? []).map((k): AlisverisKalemi => {
+    const gram = k.miktar != null && k.birim ? gramaCevir(k.miktar, k.birim, k.ad) : null;
+    return {
+      id: k.id,
+      ad: adAnahtari(k.ad),
+      gram: gram != null ? Math.round(gram) : null,
+      ...(gram == null && k.miktar != null && k.birim ? { miktar: k.miktar, birim: k.birim } : {}),
+      alindi: k.alindi,
+      kaynaklar: k.kaynakTarifId ? [k.kaynakTarifId] : [],
+    };
+  });
+  return { kalemler };
 }
 
 export const useAlisveris = create<AlisverisState>()(
   persist(
     (set) => ({
       kalemler: [],
-      ekle: (k) => set((s) => ({ kalemler: birlestir(s.kalemler, [k]) })),
-      topluEkle: (kalemler) => set((s) => ({ kalemler: birlestir(s.kalemler, kalemler) })),
+      ekle: (ad) =>
+        set((s) => ({ kalemler: kalemleriBirlestir(s.kalemler, [{ ad, gram: null, kaynaklar: [] }], yeniId) })),
+      topluEkle: (kalemler) => set((s) => ({ kalemler: kalemleriBirlestir(s.kalemler, kalemler, yeniId) })),
       toggle: (id) =>
         set((s) => ({
           kalemler: s.kalemler.map((k) => (k.id === id ? { ...k, alindi: !k.alindi } : k)),
@@ -62,6 +66,11 @@ export const useAlisveris = create<AlisverisState>()(
       alinanlariTemizle: () => set((s) => ({ kalemler: s.kalemler.filter((k) => !k.alindi) })),
       hepsiniTemizle: () => set({ kalemler: [] }),
     }),
-    { name: 'tencere-alisveris', storage: createJSONStorage(() => AsyncStorage) },
+    {
+      name: 'tencere-alisveris',
+      storage: createJSONStorage(() => AsyncStorage),
+      version: 2,
+      migrate: (eski, surum) => (surum < 2 ? alisverisGocu(eski) : (eski as AlisverisState)),
+    },
   ),
 );

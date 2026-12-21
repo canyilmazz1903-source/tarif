@@ -1,381 +1,431 @@
+import Ionicons from '@expo/vector-icons/Ionicons';
+import { LinearGradient } from 'expo-linear-gradient';
 import { useRouter } from 'expo-router';
-import { type ReactNode, useMemo, useState } from 'react';
-import { FlatList, Image, Pressable, ScrollView, View } from 'react-native';
+import { useEffect, useMemo } from 'react';
+import { ScrollView, View, useWindowDimensions } from 'react-native';
 
 import { BolumBasligi } from '@/components/BolumBasligi';
-import { MiniKapak, MiniTarifKarti, TarifKarti } from '@/components/TarifKarti';
+import { Ray } from '@/components/Ray';
+import { Kapak, MalzemeGorseli, MiniKapak, MiniTarifKarti, VitrinKarti, sureYazi, tarifSuresi } from '@/components/TarifKarti';
+import { Basilir } from '@/components/ui/Basilir';
+import { Buton, type IkonAdi } from '@/components/ui/Buton';
 import { Cip } from '@/components/ui/Cip';
-import { Yazi } from '@/components/ui/Yazi';
 import { Ekran } from '@/components/ui/Ekran';
-import { Bosluk, Yaricap } from '@/constants/theme';
-import { KATEGORI_GORSELLERI } from '@/data/gorseller';
-import { DUNYA_TARIFLER, KATEGORILER, TARIFLER, YORESEL_TARIFLER, tarifBul } from '@/data/tarifler';
-import { useTarifler } from '@/hooks/use-tarifler';
+import { IkonDugme } from '@/components/ui/IkonDugme';
+import { Kart } from '@/components/ui/Kart';
+import { Rozet } from '@/components/ui/Rozet';
+import { Yazi } from '@/components/ui/Yazi';
+import { Bosluk, Yaricap, golge } from '@/constants/theme';
+import { DUNYA_TARIFLER, YORESEL_TARIFLER, tarifBul } from '@/data/tarifler';
+import { useOneriler } from '@/hooks/use-oneriler';
 import { useTema } from '@/hooks/use-tema';
-import { gunlukOneriler, mevsimindekiler } from '@/lib/oneri';
-import { useAyarlar } from '@/stores/ayarlar';
+import { buyukHarfle } from '@/lib/alisveris-motoru';
+import { dolaplaPisenler, malzemeyiKullananlar } from '@/lib/eslesme';
+import { KOLEKSIYONLAR, NIYETLER } from '@/lib/listeler';
+import { OGUN_ETIKETI } from '@/lib/menu-oner';
+import { OGUN_BASLIGI, cesitliSec, ogunBelirle, tarifMevsimi, zevkUyumu } from '@/lib/oneri';
+import { adAnahtari, azMi, sktBilgisi, yakindaBozulacaklar } from '@/lib/stok';
+import { useAlisveris } from '@/stores/alisveris';
+import { OGUNLER, tarihKey, usePlan } from '@/stores/plan';
 import { useSonBakilanlar } from '@/stores/son-bakilanlar';
-import type { Kategori, Tarif } from '@/types/tarif';
+import type { Tarif } from '@/types/tarif';
 
-// prettier-ignore
-const AY_ADLARI = [
-  'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran',
-  'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık',
-];
+const YORESEL = new Set(YORESEL_TARIFLER.map((t) => t.id));
+const DUNYA = new Set(DUNYA_TARIFLER.map((t) => t.id));
 
-/**
- * Ana akış "ilgi çekme" puanı: uygulamada kalma süresini artıracak şekilde
- * çorba/tatlı gibi tek boyutlu bloklar yerine yüksek etkileşim ihtimali olan
- * (ana yemek, editör onaylı, hızlı hazırlanan) tarifleri öne çıkarır.
- */
-const KATEGORI_ILGI_AGIRLIGI: Record<Kategori, number> = {
-  'ana-yemek': 40,
-  tatli: 34,
-  kahvaltilik: 30,
-  'hamur-isi': 28,
-  'pilav-bakliyat': 24,
-  zeytinyagli: 22,
-  corba: 18,
-  salata: 16,
-  icecek: 10,
-};
-
-function hashla(id: string, tohum: number): number {
-  let h = tohum;
-  for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) | 0;
-  return Math.abs(h);
-}
-
-function ilgiPuani(t: Tarif, gunTohumu: number): number {
-  let p = KATEGORI_ILGI_AGIRLIGI[t.kategori] ?? 12;
-  if (t.editorOnayli) p += 6;
-  if (t.hazirlikDk + t.pisirmeDk <= 25) p += 5; // hızlı karar → akışta kalma
-  if (t.koleksiyonlar.length > 0) p += 2; // vitrin değeri olan koleksiyonlar
-  p += hashla(t.id, gunTohumu) % 9; // günlük rotasyon, aynı tarifler her gün üstte kalmasın
-  return p;
-}
-
-/**
- * Puana göre sıralar, ama aynı kategoriden art arda en fazla 2 kart gösterir —
- * uygulamanın çeşitliliğini (yöresel, dünya, tatlı, çorba…) sürekli görünür
- * kılmak, kaydırma boyunca tekdüzelikten kaynaklı bırakmaları azaltmak için.
- */
-function cesitlilikliDiz(tarifler: Tarif[], gunTohumu: number): Tarif[] {
-  const ARDISIK_SINIR = 2;
-  const kalan = [...tarifler].sort((a, b) => ilgiPuani(b, gunTohumu) - ilgiPuani(a, gunTohumu));
-  const sonuc: Tarif[] = [];
-  while (kalan.length > 0) {
-    let idx = 0;
-    if (sonuc.length >= ARDISIK_SINIR) {
-      const sonKategori = sonuc[sonuc.length - 1].kategori;
-      const oncekiHepsiAyni = sonuc
-        .slice(-ARDISIK_SINIR)
-        .every((t) => t.kategori === sonKategori);
-      if (oncekiHepsiAyni) {
-        const farkli = kalan.findIndex((t) => t.kategori !== sonKategori);
-        if (farkli > 0) idx = farkli;
-      }
-    }
-    sonuc.push(kalan[idx]);
-    kalan.splice(idx, 1);
-  }
-  return sonuc;
-}
-
-function Ray({ baslik, tarifler, sag }: { baslik: string; tarifler: Tarif[]; sag?: ReactNode }) {
-  if (tarifler.length === 0) return null;
-  return (
-    <View style={{ gap: Bosluk.s }}>
-      <View
-        style={{
-          flexDirection: 'row',
-          alignItems: 'center',
-          paddingHorizontal: Bosluk.l,
-        }}
-      >
-        <Yazi varyant="altBaslik" style={{ flex: 1 }}>
-          {baslik}
-        </Yazi>
-        {sag}
-      </View>
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        contentContainerStyle={{ paddingHorizontal: Bosluk.l, gap: Bosluk.m }}
-      >
-        {tarifler.map((t) => (
-          <MiniTarifKarti key={t.id} tarif={t} />
-        ))}
-      </ScrollView>
-    </View>
-  );
-}
-
-const KISA_AD: Record<Kategori, string> = {
-  corba: 'Çorba',
-  'ana-yemek': 'Ana Yemek',
-  'pilav-bakliyat': 'Pilav',
-  'hamur-isi': 'Hamur İşi',
-  tatli: 'Tatlı',
-  zeytinyagli: 'Zeytinyağlı',
-  kahvaltilik: 'Kahvaltı',
-  salata: 'Salata',
-  icecek: 'İçecek',
-};
-
-/** Görselli kategori kısayolları — Keşfet'in en üstünde tek dokunuşla göz atma. */
-function KategoriRayi() {
+/** Dolap · Market · Plan: uygulamanın üç takip alanı tek bakışta. */
+function DurumSeridi({
+  ogeler,
+}: {
+  ogeler: Array<{ ikon: IkonAdi; sayi: number; etiket: string; not?: string; notRengi?: 'amber' | 'ikincil' | 'metinIkincil'; onPress: () => void }>;
+}) {
   const { palet } = useTema();
-  const router = useRouter();
   return (
-    <ScrollView
-      horizontal
-      showsHorizontalScrollIndicator={false}
-      contentContainerStyle={{ paddingHorizontal: Bosluk.l, gap: Bosluk.m }}
-    >
-      {KATEGORILER.map((k) => (
-        <Pressable
-          key={k.key}
-          accessibilityRole="button"
-          accessibilityLabel={k.ad}
-          onPress={() =>
-            router.push({
-              pathname: '/kategori/[slug]',
-              params: { slug: k.key },
-            })
-          }
-          style={({ pressed }) => ({
-            width: 68,
+    <Kart dolgu={0} style={{ flexDirection: 'row', marginHorizontal: Bosluk.l }}>
+      {ogeler.map((o, i) => (
+        <Basilir
+          key={o.etiket}
+          onPress={o.onPress}
+          accessibilityLabel={`${o.etiket}: ${o.sayi}${o.not ? `, ${o.not}` : ''}`}
+          style={{
+            flex: 1,
+            paddingVertical: Bosluk.m + 2,
+            paddingHorizontal: Bosluk.s,
             alignItems: 'center',
-            gap: Bosluk.xs,
-            opacity: pressed ? 0.8 : 1,
-          })}
+            gap: 2,
+            borderLeftWidth: i === 0 ? 0 : 1,
+            borderLeftColor: palet.cizgi,
+          }}
         >
-          <View
-            style={{
-              width: 64,
-              height: 64,
-              borderRadius: 32,
-              overflow: 'hidden',
-              backgroundColor: palet.kartIkincil,
-              borderWidth: 2,
-              borderColor: palet.birincilYumusak,
-              alignItems: 'center',
-              justifyContent: 'center',
-            }}
-          >
-            {KATEGORI_GORSELLERI[k.key] != null ? (
-              <Image
-                source={KATEGORI_GORSELLERI[k.key]}
-                resizeMode="cover"
-                style={{ width: '100%', height: '100%' }}
-                accessibilityIgnoresInvertColors
-              />
-            ) : (
-              <Yazi style={{ fontSize: 28, lineHeight: 34 }}>{k.emoji}</Yazi>
-            )}
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+            <Ionicons name={o.ikon} size={18} color={palet.birincil} />
+            <Yazi varyant="baslik" style={{ fontSize: 22, lineHeight: 26 }}>
+              {o.sayi}
+            </Yazi>
           </View>
-          <Yazi varyant="kucuk" numberOfLines={1} style={{ fontFamily: 'Inter_500Medium' }}>
-            {KISA_AD[k.key]}
+          <Yazi varyant="kucuk" renk="metinIkincil" numberOfLines={1}>
+            {o.etiket}
           </Yazi>
-        </Pressable>
+          {o.not ? (
+            <Yazi varyant="kucuk" renk={o.notRengi ?? 'metinIkincil'} numberOfLines={1} style={{ fontFamily: 'Inter_600SemiBold' }}>
+              {o.not}
+            </Yazi>
+          ) : null}
+        </Basilir>
       ))}
-    </ScrollView>
+    </Kart>
   );
 }
 
-export default function Kesfet() {
+function KoleksiyonKarti({ baslik, aciklama, kapak, onPress }: { baslik: string; aciklama: string; kapak?: Tarif; onPress: () => void }) {
   const { palet } = useTema();
+  return (
+    <Basilir onPress={onPress} accessibilityLabel={`${baslik} koleksiyonu`} style={{ width: 232, borderRadius: Yaricap.l, boxShadow: golge(palet, 's') }}>
+      {kapak ? (
+        <Kapak
+          tarif={kapak}
+          yukseklik={136}
+          yaricap={Yaricap.l}
+          alt={
+            <View style={{ padding: Bosluk.m, gap: 1 }}>
+              <Yazi varyant="altBaslik" style={{ color: '#FFFFFF' }} numberOfLines={1}>
+                {baslik}
+              </Yazi>
+              <Yazi varyant="kucuk" style={{ color: 'rgba(255,255,255,0.82)' }} numberOfLines={1}>
+                {aciklama}
+              </Yazi>
+            </View>
+          }
+        />
+      ) : null}
+    </Basilir>
+  );
+}
+
+export default function Bugun() {
+  const { palet, koyu } = useTema();
   const router = useRouter();
-  const tercihler = useAyarlar((s) => s.beslenmeTercihleri);
-  const [kategori, setKategori] = useState<Kategori | null>(null);
-  const tarifler = useTarifler();
-  const sonIdler = useSonBakilanlar((s) => s.idler);
-  const sonTemizle = useSonBakilanlar((s) => s.temizle);
-  const sonBakilanlar = useMemo(
-    () => sonIdler.map((id) => tarifBul(id)).filter((t): t is Tarif => t != null),
-    [sonIdler],
+  const { width } = useWindowDimensions();
+  const { oneriler, tarifler, simdi, dolap, indeks, zevk } = useOneriler();
+  const sonBakilanlar = useSonBakilanlar((s) => s.idler);
+  const alinacak = useAlisveris((s) => s.kalemler.filter((k) => !k.alindi).length);
+  const planKayitlari = usePlan((s) => s.kayitlar);
+  const eskileriTemizle = usePlan((s) => s.eskileriTemizle);
+
+  const simdiMs = simdi.getTime();
+  const bugunKey = tarihKey(simdi);
+  const ogun = ogunBelirle(simdi);
+  const baslik = OGUN_BASLIGI[ogun];
+
+  useEffect(() => {
+    eskileriTemizle(bugunKey);
+  }, [bugunKey, eskileriTemizle]);
+
+  const vitrin = useMemo(() => cesitliSec(oneriler, 5), [oneriler]);
+  const vitrinIdleri = useMemo(() => new Set(vitrin.map((o) => o.tarif.id)), [vitrin]);
+
+  const bozulacaklar = useMemo(() => yakindaBozulacaklar(dolap, simdiMs), [dolap, simdiMs]);
+  const kurtaranlar = useMemo(() => {
+    if (bozulacaklar.length === 0) return [];
+    const adlar = bozulacaklar.map((k) => k.ad);
+    const hedef = new Set(adlar);
+    return malzemeyiKullananlar(tarifler, adlar, indeks)
+      .filter((e) => e.eksikler.length <= 3)
+      .slice(0, 12)
+      .map((e) => ({
+        tarif: e.tarif,
+        kullanilan: e.tarif.malzemeler.map((m) => adAnahtari(m.ad)).find((a) => hedef.has(a)) ?? adlar[0],
+      }));
+  }, [bozulacaklar, tarifler, indeks]);
+
+  const dolaplaHazir = useMemo(() => dolaplaPisenler(tarifler, dolap, 2).slice(0, 14), [tarifler, dolap]);
+  const azalanSayisi = useMemo(() => dolap.filter(azMi).length, [dolap]);
+
+  const ay = simdi.getMonth() + 1;
+  const mevsimlikler = useMemo(
+    () => oneriler.filter((o) => tarifMevsimi(o.tarif)?.includes(ay) && !vitrinIdleri.has(o.tarif.id)).slice(0, 12),
+    [oneriler, ay, vitrinIdleri],
+  );
+  const seninIcin = useMemo(() => {
+    if (zevk.sinyal < 3) return [];
+    return [...tarifler]
+      .map((t) => ({ t, u: zevkUyumu(t, zevk) }))
+      .filter((x) => x.u > 0.2 && !vitrinIdleri.has(x.t.id))
+      .sort((a, b) => b.u - a.u)
+      .slice(0, 12)
+      .map((x) => x.t);
+  }, [tarifler, zevk, vitrinIdleri]);
+  const yoreseller = useMemo(() => oneriler.filter((o) => YORESEL.has(o.tarif.id)).slice(0, 12), [oneriler]);
+  const dunyadan = useMemo(() => oneriler.filter((o) => DUNYA.has(o.tarif.id)).slice(0, 12), [oneriler]);
+  const sonlar = useMemo(
+    () => sonBakilanlar.map((id) => tarifBul(id)).filter((t): t is Tarif => t != null).slice(0, 10),
+    [sonBakilanlar],
   );
 
-  const simdi = useMemo(() => new Date(), []);
-  const oneriler = useMemo(() => gunlukOneriler(tarifler, simdi, tercihler), [tarifler, simdi, tercihler]);
-  const mevsim = useMemo(() => mevsimindekiler(tarifler, simdi), [tarifler, simdi]);
-  // Akış sıralaması: uygulamada kalma süresini artıracak "ilgi puanı" +
-  // kategori çeşitliliği (art arda en fazla 2 aynı kategori) — bkz. ilgiPuani/cesitlilikliDiz.
-  const akis = useMemo(() => {
-    if (kategori) return tarifler.filter((t) => t.kategori === kategori);
-    const gunTohumu = simdi.getFullYear() * 400 + simdi.getMonth() * 31 + simdi.getDate();
-    return cesitlilikliDiz(tarifler, gunTohumu);
-  }, [tarifler, kategori, simdi]);
-  const kol = (k: string) => tarifler.filter((t) => t.koleksiyonlar.includes(k as never));
-  const aksamOnerileri = useMemo(() => {
-    const gunTohumu = simdi.getDate() + simdi.getMonth() * 31;
-    return tarifler
-      .filter((t) => t.kategori === 'ana-yemek')
-      .sort((a, b) => {
-        const h = (id: string) => {
-          let x = gunTohumu;
-          for (let i = 0; i < id.length; i++) x = (x * 31 + id.charCodeAt(i)) | 0;
-          return Math.abs(x);
-        };
-        return h(a.id) - h(b.id);
-      })
-      .slice(0, 10);
-  }, [tarifler, simdi]);
-  const onbes = tarifler.filter(
-    (t) => t.koleksiyonlar.includes('15-dakika') || t.hazirlikDk + t.pisirmeDk <= 20,
+  const bugununPlani = useMemo(
+    () =>
+      OGUNLER.flatMap((o) =>
+        planKayitlari
+          .filter((k) => k.tarih === bugunKey && k.ogun === o.key)
+          .map((k) => ({ ogun: o.key, tarif: tarifBul(k.tarifId) })),
+      ).filter((x): x is { ogun: (typeof OGUNLER)[number]['key']; tarif: Tarif } => x.tarif != null),
+    [planKayitlari, bugunKey],
   );
+  const haftalikOgun = useMemo(() => planKayitlari.filter((k) => k.tarih >= bugunKey).length, [planKayitlari, bugunKey]);
 
-  const saat = simdi.getHours();
-  const selam = saat < 11 ? 'Günaydın 🌞' : saat < 18 ? 'Merhaba 👋' : 'İyi akşamlar 🌙';
+  const icGenislik = Math.min(width, 720);
+  const vitrinGenislik = Math.min(icGenislik - Bosluk.l * 2 - 26, 520);
+  const vitrinYukseklik = Math.round(Math.min(420, Math.max(330, vitrinGenislik * 1.12)));
+  const listeyeGit = (slug: string) => router.push({ pathname: '/liste/[slug]', params: { slug } });
 
   return (
     <Ekran>
-      <FlatList
-        data={akis}
-        keyExtractor={(t) => t.id}
-        contentContainerStyle={{ paddingBottom: Bosluk.xxl, gap: Bosluk.l }}
-        showsVerticalScrollIndicator={false}
-        renderItem={({ item }) => (
-          <View style={{ paddingHorizontal: Bosluk.l }}>
-            <TarifKarti tarif={item} />
+      <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={{ paddingBottom: Bosluk.xxl, gap: Bosluk.xl }}>
+        {/* Karşılama */}
+        <View style={{ flexDirection: 'row', alignItems: 'flex-start', paddingHorizontal: Bosluk.l, paddingTop: Bosluk.m, gap: Bosluk.m }}>
+          <View style={{ flex: 1, gap: 2 }}>
+            <Yazi varyant="etiket" renk="metinIkincil">
+              {baslik.selam}
+            </Yazi>
+            <Yazi varyant="vitrin" accessibilityRole="header" style={{ fontSize: 30, lineHeight: 36 }}>
+              {baslik.soru}
+            </Yazi>
           </View>
-        )}
-        ListHeaderComponent={
-          <View
-            style={{
-              gap: Bosluk.xl,
-              paddingTop: Bosluk.l,
-              paddingBottom: Bosluk.s,
-            }}
-          >
-            <View style={{ paddingHorizontal: Bosluk.l, gap: Bosluk.xs }}>
-              <Yazi varyant="kucuk" renk="metinIkincil">
-                {selam}
-              </Yazi>
-              <Yazi varyant="devBaslik">Bugün ne pişirsem?</Yazi>
-            </View>
+          <IkonDugme ikon="bookmark-outline" etiket="Defterim" onPress={() => router.push('/defterim')} />
+          <IkonDugme ikon="settings-outline" etiket="Ayarlar" onPress={() => router.push('/ayarlar')} />
+        </View>
 
-            <KategoriRayi />
+        {/* Vitrin: günün önerileri */}
+        <ScrollView
+          horizontal
+          showsHorizontalScrollIndicator={false}
+          decelerationRate="fast"
+          snapToInterval={vitrinGenislik + Bosluk.m}
+          snapToAlignment="start"
+          contentContainerStyle={{ paddingHorizontal: Bosluk.l, gap: Bosluk.m, paddingBottom: Bosluk.s }}
+          style={{ marginTop: -Bosluk.s }}
+        >
+          {vitrin.map((o) => (
+            <VitrinKarti key={o.tarif.id} tarif={o.tarif} nedenler={o.nedenler.slice(0, 2)} genislik={vitrinGenislik} yukseklik={vitrinYukseklik} />
+          ))}
+        </ScrollView>
 
-            <Ray
-              baslik="🕘 Son Baktıkların"
-              tarifler={sonBakilanlar}
-              sag={
-                <Pressable
-                  accessibilityRole="button"
-                  accessibilityLabel="Son baktıklarını temizle"
-                  onPress={sonTemizle}
-                  hitSlop={10}
-                >
-                  <Yazi varyant="kucuk" renk="metinIkincil">
-                    Temizle
+        {/* Mutfağın durumu */}
+        {dolap.length === 0 ? (
+          <View style={{ marginHorizontal: Bosluk.l, borderRadius: Yaricap.l, overflow: 'hidden', boxShadow: golge(palet, 's') }}>
+            <LinearGradient
+              colors={koyu ? ['#3B2315', '#2A1A10'] : ['#FFE9DC', '#FFF4E8']}
+              start={{ x: 0, y: 0 }}
+              end={{ x: 1, y: 1 }}
+              style={{ padding: Bosluk.l, gap: Bosluk.m }}
+            >
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: Bosluk.m }}>
+                <View style={{ width: 48, height: 48, borderRadius: 24, backgroundColor: palet.kart, alignItems: 'center', justifyContent: 'center' }}>
+                  <Ionicons name="file-tray-full" size={24} color={palet.birincil} />
+                </View>
+                <View style={{ flex: 1, gap: 2 }}>
+                  <Yazi varyant="baslik" style={{ fontSize: 19, lineHeight: 24 }}>
+                    Dolabında ne var?
                   </Yazi>
-                </Pressable>
-              }
-            />
+                  <Yazi varyant="kucuk" renk="metinIkincil" style={{ fontSize: 13, lineHeight: 18 }}>
+                    Evdekileri bir kez işaretle; ne pişeceğini, neyin eksik olduğunu ve neyin bozulmak üzere olduğunu biz söyleyelim.
+                  </Yazi>
+                </View>
+              </View>
+              <Buton baslik="Dolabımı kur" ikon="add" onPress={() => router.push('/dolap')} />
+            </LinearGradient>
+          </View>
+        ) : (
+          <DurumSeridi
+            ogeler={[
+              {
+                ikon: 'file-tray-full',
+                sayi: dolap.length,
+                etiket: 'dolapta',
+                not: bozulacaklar.length > 0 ? `${bozulacaklar.length} bozulacak` : azalanSayisi > 0 ? `${azalanSayisi} azalıyor` : 'hepsi yerinde',
+                notRengi: bozulacaklar.length > 0 || azalanSayisi > 0 ? 'amber' : 'ikincil',
+                onPress: () => router.push('/dolap'),
+              },
+              {
+                ikon: 'cart',
+                sayi: alinacak,
+                etiket: 'alınacak',
+                not: alinacak > 0 ? 'listeyi aç' : 'liste boş',
+                onPress: () => router.push('/market'),
+              },
+              {
+                ikon: 'calendar',
+                sayi: haftalikOgun,
+                etiket: 'planlı öğün',
+                not: haftalikOgun > 0 ? 'bu hafta' : 'menü öner',
+                onPress: () => router.push('/plan'),
+              },
+            ]}
+          />
+        )}
 
-            {/* Saat + mevsim + tercihe göre 3 öneri */}
-            <View style={{ paddingHorizontal: Bosluk.l }}>
-              <View
-                style={{
-                  backgroundColor: palet.birincilYumusak,
-                  borderRadius: Yaricap.l,
-                  padding: Bosluk.l,
-                  gap: Bosluk.m,
-                }}
-              >
-                <Yazi varyant="etiket" style={{ color: palet.birincil }}>
-                  Sana özel 3 öneri — 10 saniyede karar ver
-                </Yazi>
-                {oneriler.map((t) => (
-                  <Pressable
-                    key={t.id}
-                    accessibilityRole="button"
-                    accessibilityLabel={t.baslik}
-                    onPress={() =>
-                      router.push({
-                        pathname: '/tarif/[id]',
-                        params: { id: t.id },
-                      })
-                    }
-                    style={({ pressed }) => ({
-                      flexDirection: 'row',
-                      alignItems: 'center',
-                      gap: Bosluk.m,
-                      backgroundColor: palet.kart,
-                      borderRadius: Yaricap.m,
-                      padding: Bosluk.m,
-                      opacity: pressed ? 0.9 : 1,
-                    })}
+        {/* Bugünün planı */}
+        {bugununPlani.length > 0 ? (
+          <View style={{ gap: Bosluk.m }}>
+            <BolumBasligi baslik="Bugünün planı" eylem={{ ad: 'Haftayı gör', onPress: () => router.push('/plan') }} />
+            <View style={{ paddingHorizontal: Bosluk.l, gap: Bosluk.s }}>
+              {bugununPlani.map(({ ogun: o, tarif }) => (
+                <Kart key={`${o}-${tarif.id}`} dolgu={Bosluk.s + 2} style={{ flexDirection: 'row', alignItems: 'center', gap: Bosluk.m }}>
+                  <Basilir
+                    onPress={() => router.push({ pathname: '/tarif/[id]', params: { id: tarif.id } })}
+                    accessibilityLabel={`${OGUN_ETIKETI[o]}: ${tarif.baslik}`}
+                    style={{ flex: 1, flexDirection: 'row', alignItems: 'center', gap: Bosluk.m }}
                   >
-                    <MiniKapak tarif={t} boy={44} />
-                    <View style={{ flex: 1 }}>
+                    <MiniKapak tarif={tarif} boy={60} />
+                    <View style={{ flex: 1, gap: 3 }}>
+                      <Yazi varyant="mini" renk="birincil">
+                        {OGUN_ETIKETI[o].toLocaleUpperCase('tr')}
+                      </Yazi>
                       <Yazi varyant="altBaslik" numberOfLines={1}>
-                        {t.baslik}
+                        {tarif.baslik}
                       </Yazi>
                       <Yazi varyant="kucuk" renk="metinIkincil">
-                        ⏱ {t.hazirlikDk + t.pisirmeDk} dk · {t.kaloriPerPorsiyon} kcal
+                        {sureYazi(tarifSuresi(tarif))}
                       </Yazi>
                     </View>
-                    <Yazi varyant="altBaslik" style={{ color: palet.birincil }}>
-                      ›
-                    </Yazi>
-                  </Pressable>
-                ))}
-              </View>
-            </View>
-
-            <Ray baslik="🌙 Bu Akşam Ne Pişirsem" tarifler={aksamOnerileri} />
-            <Ray
-              baslik="🗺 Yöresel Lezzetler"
-              tarifler={(() => {
-                const idler = new Set(YORESEL_TARIFLER.map((t) => t.id));
-                return tarifler.filter((t) => idler.has(t.id));
-              })()}
-            />
-            <Ray
-              baslik="🌍 Dünya Mutfağı"
-              tarifler={(() => {
-                const idler = new Set(DUNYA_TARIFLER.map((t) => t.id));
-                return tarifler.filter((t) => idler.has(t.id));
-              })()}
-            />
-            <Ray baslik="🔥 Yeni Nesil Mutfak" tarifler={kol('yeni-nesil')} />
-            <Ray baslik="⚡ 15 Dakikada" tarifler={onbes} />
-            <Ray baslik="🍲 Tek Tencere" tarifler={kol('tek-tencere')} />
-            <Ray baslik={`🌿 ${AY_ADLARI[simdi.getMonth()]} Mevsiminde`} tarifler={mevsim} />
-            <Ray baslik="♻️ Artanı Değerlendir" tarifler={kol('artan')} />
-            <Ray baslik="🏛 Osmanlı Saray Mutfağı" tarifler={[...kol('osmanli-saray'), ...kol('osmanli')]} />
-            <Ray baslik="☕ Demlik & Fincan" tarifler={kol('demlik-fincan')} />
-            <Ray baslik="✓ Editör Onaylı" tarifler={tarifler.filter((t) => t.editorOnayli).slice(0, 10)} />
-
-            <View style={{ gap: Bosluk.s }}>
-              <View style={{ paddingHorizontal: Bosluk.l }}>
-                <BolumBasligi baslik="Tüm Tarifler" aciklama={`${TARIFLER.length} denenmiş, ölçülü tarif`} />
-              </View>
-              <ScrollView
-                horizontal
-                showsHorizontalScrollIndicator={false}
-                contentContainerStyle={{
-                  paddingHorizontal: Bosluk.l,
-                  gap: Bosluk.s,
-                }}
-              >
-                <Cip baslik="Hepsi" secili={kategori === null} onPress={() => setKategori(null)} />
-                {KATEGORILER.map((k) => (
-                  <Cip
-                    key={k.key}
-                    baslik={k.ad}
-                    secili={kategori === k.key}
-                    onPress={() => setKategori(kategori === k.key ? null : k.key)}
+                  </Basilir>
+                  <Buton
+                    baslik="Pişir"
+                    kucuk
+                    ikon="flame"
+                    onPress={() => router.push({ pathname: '/pisirme/[id]', params: { id: tarif.id } })}
                   />
-                ))}
-              </ScrollView>
+                </Kart>
+              ))}
             </View>
           </View>
-        }
-      />
+        ) : null}
+
+        {/* Bozulmadan değerlendir */}
+        {bozulacaklar.length > 0 ? (
+          <View style={{ gap: Bosluk.m }}>
+            <BolumBasligi baslik="Bozulmadan değerlendir" aciklama="Dolabında son günlerine yaklaşanlar" />
+            <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: Bosluk.l, gap: Bosluk.s }}>
+              {bozulacaklar.map((k) => {
+                const s = sktBilgisi(k, simdiMs);
+                return (
+                  <Basilir
+                    key={k.ad}
+                    onPress={() => listeyeGit(`malzeme-${encodeURIComponent(k.ad)}`)}
+                    accessibilityLabel={`${k.ad}, ${s?.metin}. Tarifleri gör`}
+                    style={{
+                      flexDirection: 'row',
+                      alignItems: 'center',
+                      gap: Bosluk.s,
+                      backgroundColor: palet.amberYumusak,
+                      borderRadius: Yaricap.m,
+                      paddingVertical: 6,
+                      paddingLeft: 6,
+                      paddingRight: Bosluk.m,
+                    }}
+                  >
+                    <MalzemeGorseli ad={k.ad} boy={36} />
+                    <View>
+                      <Yazi varyant="etiket" style={{ fontFamily: 'Inter_600SemiBold' }}>
+                        {buyukHarfle(k.ad)}
+                      </Yazi>
+                      <Yazi varyant="kucuk" renk="amber">
+                        {s?.metin}
+                      </Yazi>
+                    </View>
+                  </Basilir>
+                );
+              })}
+            </ScrollView>
+            {kurtaranlar.length > 0 ? (
+              <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: Bosluk.l, gap: Bosluk.m }}>
+                {kurtaranlar.map(({ tarif, kullanilan }) => (
+                  <MiniTarifKarti key={tarif.id} tarif={tarif} not={`${kullanilan} kullanır`} notTonu="amber" />
+                ))}
+              </ScrollView>
+            ) : null}
+          </View>
+        ) : null}
+
+        {/* Dolabınla hazır */}
+        {dolaplaHazir.length > 0 ? (
+          <Ray
+            baslik="Dolabındakilerle"
+            aciklama="Alışverişe çıkmadan ya da bir iki eksikle"
+            eylem={{ ad: 'Tümü', onPress: () => listeyeGit('dolap') }}
+          >
+            {dolaplaHazir.map((e) => (
+              <MiniTarifKarti
+                key={e.tarif.id}
+                tarif={e.tarif}
+                not={e.hazir ? 'Hazır' : `${e.eksikler.length} eksik`}
+                notTonu={e.hazir ? 'ikincil' : 'amber'}
+              />
+            ))}
+          </Ray>
+        ) : null}
+
+        {/* Niyet kısayolları */}
+        <View style={{ gap: Bosluk.m }}>
+          <BolumBasligi baslik="Nasıl bir şey arıyorsun?" />
+          <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ paddingHorizontal: Bosluk.l, gap: Bosluk.s }}>
+            {NIYETLER.map((n) => (
+              <Cip key={n.slug} baslik={n.baslik} ikon={n.ikon} onPress={() => listeyeGit(n.slug)} />
+            ))}
+          </ScrollView>
+        </View>
+
+        {seninIcin.length >= 4 ? (
+          <Ray baslik="Senin için" aciklama="Kaydettiklerine ve pişirdiklerine göre">
+            {seninIcin.map((t) => (
+              <MiniTarifKarti key={t.id} tarif={t} />
+            ))}
+          </Ray>
+        ) : null}
+
+        {mevsimlikler.length >= 3 ? (
+          <Ray baslik="Mevsiminde" aciklama="Bu ay en taze, en uygun" eylem={{ ad: 'Tümü', onPress: () => listeyeGit('mevsim') }}>
+            {mevsimlikler.map((o) => (
+              <MiniTarifKarti key={o.tarif.id} tarif={o.tarif} />
+            ))}
+          </Ray>
+        ) : null}
+
+        <Ray baslik="Koleksiyonlar">
+          {KOLEKSIYONLAR.map((k) => {
+            const kapak = (k.kapakId ? tarifBul(k.kapakId) : undefined) ?? tarifler.find((t) => t.koleksiyonlar.includes(k.slug as Tarif['koleksiyonlar'][number]));
+            return <KoleksiyonKarti key={k.slug} baslik={k.baslik} aciklama={k.aciklama} kapak={kapak} onPress={() => listeyeGit(k.slug)} />;
+          })}
+        </Ray>
+
+        {yoreseller.length > 0 ? (
+          <Ray baslik="Yöresel lezzetler" aciklama="Anadolu’nun dört bir yanından" eylem={{ ad: 'Tümü', onPress: () => listeyeGit('yoresel') }}>
+            {yoreseller.map((o) => (
+              <MiniTarifKarti key={o.tarif.id} tarif={o.tarif} />
+            ))}
+          </Ray>
+        ) : null}
+
+        {dunyadan.length > 0 ? (
+          <Ray baslik="Dünya mutfağı" eylem={{ ad: 'Tümü', onPress: () => listeyeGit('dunya') }}>
+            {dunyadan.map((o) => (
+              <MiniTarifKarti key={o.tarif.id} tarif={o.tarif} />
+            ))}
+          </Ray>
+        ) : null}
+
+        {sonlar.length > 0 ? (
+          <Ray baslik="Son baktıkların">
+            {sonlar.map((t) => (
+              <MiniTarifKarti key={t.id} tarif={t} genislik={132} />
+            ))}
+          </Ray>
+        ) : null}
+
+        <View style={{ paddingHorizontal: Bosluk.l }}>
+          <Rozet metin={`${tarifler.length} tarif · tamamı internetsiz`} ikon="cloud-offline-outline" />
+        </View>
+      </ScrollView>
     </Ekran>
   );
 }

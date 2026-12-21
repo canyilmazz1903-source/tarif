@@ -22,6 +22,12 @@ interface AyarlarState {
   alerjiFiltresiAcik: boolean;
   pisirmeGorunumu: PisirmeGorunumu;
   pisirmeGorunumuSoruldu: boolean;
+  /** Hane büyüklüğü: yemek tariflerinin varsayılan porsiyonu ve plan/market hesabı. */
+  kisiSayisi: number;
+  /** Son kullanma tarihi yaklaşan ürünler için yerel bildirim. */
+  sktBildirimleri: boolean;
+  setKisiSayisi: (n: number) => void;
+  setSktBildirimleri: (acik: boolean) => void;
   setTemaModu: (m: TemaModu) => void;
   toggleBeslenme: (b: BeslenmeEtiketi) => void;
   setOnboardingTamam: () => void;
@@ -42,6 +48,10 @@ export const useAyarlar = create<AyarlarState>()(
       alerjiFiltresiAcik: true,
       pisirmeGorunumu: 'adim',
       pisirmeGorunumuSoruldu: false,
+      kisiSayisi: 4,
+      sktBildirimleri: false,
+      setKisiSayisi: (n) => set({ kisiSayisi: Math.max(1, Math.min(12, Math.round(n))) }),
+      setSktBildirimleri: (sktBildirimleri) => set({ sktBildirimleri }),
       setTemaModu: (temaModu) => set({ temaModu }),
       toggleBeslenme: (b) =>
         set((s) => ({

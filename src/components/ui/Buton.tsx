@@ -1,14 +1,21 @@
-import { Pressable, type StyleProp, type ViewStyle } from 'react-native';
+import Ionicons from '@expo/vector-icons/Ionicons';
+import type { StyleProp, ViewStyle } from 'react-native';
 
+import { Basilir } from '@/components/ui/Basilir';
 import { Yazi } from '@/components/ui/Yazi';
-import { DokunmaHedefi, Yaricap, Bosluk } from '@/constants/theme';
+import { Bosluk, DokunmaHedefi, Yaricap, golge } from '@/constants/theme';
 import { useTema } from '@/hooks/use-tema';
+
+export type IkonAdi = keyof typeof Ionicons.glyphMap;
 
 interface Props {
   baslik: string;
   onPress: () => void;
-  varyant?: 'dolu' | 'yumusak' | 'cizgili';
+  varyant?: 'dolu' | 'yumusak' | 'cizgili' | 'notr' | 'yesil';
   buyuk?: boolean;
+  kucuk?: boolean;
+  ikon?: IkonAdi;
+  sagIkon?: IkonAdi;
   disabled?: boolean;
   style?: StyleProp<ViewStyle>;
   accessibilityLabel?: string;
@@ -19,43 +26,66 @@ export function Buton({
   onPress,
   varyant = 'dolu',
   buyuk = false,
+  kucuk = false,
+  ikon,
+  sagIkon,
   disabled = false,
   style,
   accessibilityLabel,
 }: Props) {
   const { palet } = useTema();
   const zemin =
-    varyant === 'dolu' ? palet.birincil : varyant === 'yumusak' ? palet.birincilYumusak : 'transparent';
-  const metinRengi = varyant === 'dolu' ? '#FFFFFF' : palet.birincil;
+    varyant === 'dolu'
+      ? palet.birincil
+      : varyant === 'yesil'
+        ? palet.ikincil
+        : varyant === 'yumusak'
+          ? palet.birincilYumusak
+          : varyant === 'notr'
+            ? palet.kartIkincil
+            : 'transparent';
+  const metinRengi =
+    varyant === 'dolu' || varyant === 'yesil'
+      ? palet.birincilUstu
+      : varyant === 'notr'
+        ? palet.metin
+        : palet.birincil;
+  const boy = buyuk ? 56 : kucuk ? 38 : DokunmaHedefi + 4;
 
   return (
-    <Pressable
-      accessibilityRole="button"
+    <Basilir
       accessibilityLabel={accessibilityLabel ?? baslik}
+      accessibilityState={{ disabled }}
       disabled={disabled}
       onPress={onPress}
-      style={({ pressed }) => [
+      titresim
+      style={[
         {
-          minHeight: buyuk ? 60 : DokunmaHedefi,
-          borderRadius: Yaricap.m,
+          minHeight: boy,
+          borderRadius: buyuk ? Yaricap.l : Yaricap.m,
           backgroundColor: zemin,
           borderWidth: varyant === 'cizgili' ? 1.5 : 0,
           borderColor: palet.birincil,
+          flexDirection: 'row',
           alignItems: 'center',
           justifyContent: 'center',
-          paddingHorizontal: Bosluk.xl,
-          paddingVertical: Bosluk.m,
-          opacity: disabled ? 0.4 : pressed ? 0.85 : 1,
+          gap: Bosluk.s,
+          paddingHorizontal: kucuk ? Bosluk.l : Bosluk.xl,
+          paddingVertical: kucuk ? Bosluk.s : Bosluk.m,
+          boxShadow: varyant === 'dolu' && !disabled ? golge(palet, 'm') : undefined,
         },
         style,
       ]}
     >
+      {ikon ? <Ionicons name={ikon} size={buyuk ? 22 : 18} color={metinRengi} /> : null}
       <Yazi
         varyant={buyuk ? 'altBaslik' : 'etiket'}
-        style={{ color: metinRengi, fontSize: buyuk ? 18 : 15 }}
+        numberOfLines={1}
+        style={{ color: metinRengi, fontSize: buyuk ? 17 : kucuk ? 13 : 15, fontFamily: 'Inter_600SemiBold' }}
       >
         {baslik}
       </Yazi>
-    </Pressable>
+      {sagIkon ? <Ionicons name={sagIkon} size={buyuk ? 22 : 18} color={metinRengi} /> : null}
+    </Basilir>
   );
 }

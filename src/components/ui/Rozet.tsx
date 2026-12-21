@@ -1,43 +1,52 @@
+import Ionicons from '@expo/vector-icons/Ionicons';
 import { View } from 'react-native';
 
+import type { IkonAdi } from '@/components/ui/Buton';
 import { Yazi } from '@/components/ui/Yazi';
 import { Bosluk, Yaricap } from '@/constants/theme';
 import { useTema } from '@/hooks/use-tema';
 
+export type RozetTonu = 'notr' | 'birincil' | 'ikincil' | 'amber' | 'hata' | 'mavi';
+
 interface Props {
   metin: string;
-  ton?: 'notr' | 'birincil' | 'ikincil' | 'amber';
+  ton?: RozetTonu;
+  ikon?: IkonAdi;
 }
 
-export function Rozet({ metin, ton = 'notr' }: Props) {
+export function Rozet({ metin, ton = 'notr', ikon }: Props) {
   const { palet } = useTema();
-  const zemin =
-    ton === 'birincil'
-      ? palet.birincilYumusak
-      : ton === 'ikincil'
-        ? palet.ikincilYumusak
-        : ton === 'amber'
-          ? palet.amberYumusak
-          : palet.kartIkincil;
-  const renk =
-    ton === 'birincil'
-      ? palet.birincil
-      : ton === 'ikincil'
-        ? palet.ikincil
-        : ton === 'amber'
-          ? palet.amber
-          : palet.metinIkincil;
+  const zemin = {
+    notr: palet.kartIkincil,
+    birincil: palet.birincilYumusak,
+    ikincil: palet.ikincilYumusak,
+    amber: palet.amberYumusak,
+    hata: palet.hataYumusak,
+    mavi: palet.maviYumusak,
+  }[ton];
+  const renk = {
+    notr: palet.metinIkincil,
+    birincil: palet.birincil,
+    ikincil: palet.ikincil,
+    amber: palet.amber,
+    hata: palet.hata,
+    mavi: palet.mavi,
+  }[ton];
   return (
     <View
       style={{
         backgroundColor: zemin,
-        borderRadius: Yaricap.s,
-        paddingHorizontal: Bosluk.s,
-        paddingVertical: 3,
+        borderRadius: Yaricap.tam,
+        paddingHorizontal: Bosluk.s + 2,
+        paddingVertical: 4,
         alignSelf: 'flex-start',
+        flexDirection: 'row',
+        alignItems: 'center',
+        gap: 4,
       }}
     >
-      <Yazi varyant="kucuk" style={{ color: renk, fontFamily: 'Inter_500Medium' }}>
+      {ikon ? <Ionicons name={ikon} size={12} color={renk} /> : null}
+      <Yazi varyant="kucuk" numberOfLines={1} style={{ color: renk, fontFamily: 'Inter_600SemiBold' }}>
         {metin}
       </Yazi>
     </View>

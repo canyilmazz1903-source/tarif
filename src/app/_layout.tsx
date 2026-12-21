@@ -10,6 +10,7 @@ import * as SplashScreen from 'expo-splash-screen';
 import { useEffect } from 'react';
 import { StatusBar } from 'expo-status-bar';
 
+import { Tost } from '@/components/Tost';
 import { Renkler } from '@/constants/theme';
 import { useTema } from '@/hooks/use-tema';
 
@@ -53,9 +54,12 @@ export default function KokLayout() {
         <Stack.Screen name="(tabs)" />
         <Stack.Screen name="tarif/[id]" />
         <Stack.Screen name="pisirme/[id]" options={{ gestureEnabled: false }} />
-        <Stack.Screen name="alisveris" options={{ presentation: 'modal' }} />
+        <Stack.Screen name="liste/[slug]" />
+        <Stack.Screen name="defterim" />
+        <Stack.Screen name="ayarlar" />
         <Stack.Screen name="onboarding" options={{ animation: 'fade' }} />
       </Stack>
+      <Tost />
     </ThemeProvider>
   );
 }
