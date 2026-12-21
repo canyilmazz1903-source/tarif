@@ -3,66 +3,6 @@ import type { Tarif } from '@/types/tarif';
 // Çorbalar — v1.2 genişleme paketi. Tamamı özgün metin, editör onaylı.
 export const CORBALAR_YENI: Tarif[] = [
   {
-    id: 'kesme-corbasi',
-    baslik: 'Kesme Çorbası',
-    altBaslik: 'Ev eriştesi ve yeşil mercimekle pişen, yoğurt terbiyeli, naneli yağlı Anadolu klasiği',
-    kategori: 'corba',
-    koleksiyonlar: ['tek-tencere', '101'],
-    emoji: '🍜',
-    porsiyon: 6,
-    hazirlikDk: 15,
-    pisirmeDk: 35,
-    zorluk: 'orta',
-    kaloriPerPorsiyon: 210,
-    beslenmeEtiketleri: ['vejetaryen'],
-    editorOnayli: true,
-    mevsimAylari: [11, 12, 1, 2],
-    malzemeler: [
-      { ad: 'yeşil mercimek', miktar: 0.5, birim: 'su bardağı', not: 'yıkanmış' },
-      { ad: 'erişte', miktar: 200, birim: 'g', not: 'kare kesilmiş kesmelik' },
-      { ad: 'su', miktar: 8, birim: 'su bardağı' },
-      { ad: 'yoğurt', miktar: 1, birim: 'su bardağı', grup: 'Terbiyesi için' },
-      { ad: 'yumurta', miktar: 1, birim: 'adet', grup: 'Terbiyesi için', not: 'sadece sarısı' },
-      { ad: 'un', miktar: 1, birim: 'yemek kaşığı', grup: 'Terbiyesi için' },
-      { ad: 'tereyağı', miktar: 2, birim: 'yemek kaşığı', grup: 'Üzeri için' },
-      { ad: 'kuru nane', miktar: 1, birim: 'tatlı kaşığı', grup: 'Üzeri için' },
-      { ad: 'pul biber', miktar: 1, birim: 'çay kaşığı', grup: 'Üzeri için' },
-      { ad: 'tuz', miktar: 1.5, birim: 'çay kaşığı' },
-    ],
-    adimlar: [
-      {
-        baslik: 'Mercimeği haşla',
-        aciklama:
-          'Yıkanmış yeşil mercimeği tencerede 8 su bardağı suyla kaynatın; kısık ateşte diri kalacak şekilde 15 dakika pişirin.',
-        sureSn: 900,
-      },
-      {
-        baslik: 'Erişteyi ekle',
-        aciklama:
-          'Kaynayan çorbaya kesme erişteleri serperek ekleyin, tuzunu atın. Ara sıra karıştırarak erişteler yumuşayana dek 10 dakika pişirin.',
-        sureSn: 600,
-      },
-      {
-        baslik: 'Terbiyeyi ılıştır',
-        aciklama:
-          'Kasede yoğurt, yumurta sarısı ve unu pürüzsüz olana kadar çırpın. Sıcak çorba suyundan bir kepçe alıp ince ince akıtarak karışıma yedirin; iki kepçe daha ekleyip terbiyeyi çorba sıcaklığına yaklaştırın.',
-      },
-      {
-        baslik: 'Terbiyeyi çorbaya karıştır',
-        aciklama:
-          'Iliştirdiğiniz terbiyeyi, sürekli karıştırarak kısık ateşteki çorbaya yavaşça dökün. Kaynatmadan 5 dakika daha pişirip ocaktan alın.',
-        sureSn: 300,
-      },
-      {
-        baslik: 'Naneli yağı gezdir',
-        aciklama:
-          'Küçük tavada tereyağını eritin; nane ve pul biberi ekleyip köpürür köpürmez kaselere aldığınız çorbanın üzerinde gezdirin.',
-      },
-    ],
-    pufNoktasi:
-      'Terbiye eklendikten sonra çorba asla kaynamamalı; kaynarsa yoğurt kesilir. Erişteyi haşlamadan önce kuru tavada 2 dakika çevirirseniz çorba bulanmaz, hafif kavrulmuş bir koku kazanır.',
-  },
-  {
     id: 'tavuklu-eriste-corbasi',
     baslik: 'Tavuklu Erişte Çorbası',
     altBaslik: 'Kendi suyunda haşlanan tavuk ve sebzelerle doyurucu, iyileştirici ev çorbası',

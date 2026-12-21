@@ -43,6 +43,15 @@ import { YORESEL_EGE } from '@/data/tarifler/yoresel-ege';
 import { YORESEL_GUNEYDOGU } from '@/data/tarifler/yoresel-guneydogu';
 import { YORESEL_KARADENIZ } from '@/data/tarifler/yoresel-karadeniz';
 import { KLASIK_TAMAMLAYICI } from '@/data/tarifler/klasik-tamamlayici';
+import { EV_KLASIKLERI } from '@/data/tarifler/ev-klasikleri';
+import { DENIZ_URUNLERI } from '@/data/tarifler/deniz-urunleri';
+import { HAMUR_ISLERI_V2 } from '@/data/tarifler/hamur-isleri-v2';
+import { TATLILAR_V2 } from '@/data/tarifler/tatlilar-v2';
+import { VIRAL_TREND } from '@/data/tarifler/viral-trend';
+import { SARAY_YORESEL_EK } from '@/data/tarifler/saray-yoresel-ek';
+import { MEZE_ZEYTINYAGLI_KAHVALTI } from '@/data/tarifler/meze-zeytinyagli-kahvalti';
+import { DUNYA_EK } from '@/data/tarifler/dunya-ek';
+import { CORBA_PILAV_ICECEK_EK } from '@/data/tarifler/corba-pilav-icecek-ek';
 
 /** v1.0 klasik Türk mutfağı paketi (50 tarif). */
 export const KLASIK_TARIFLER: Tarif[] = [
@@ -90,6 +99,8 @@ export const YORESEL_TARIFLER: Tarif[] = [
   ...YORESEL_EGE,
   ...YORESEL_GUNEYDOGU,
   ...YORESEL_ANADOLU,
+  // v2: Anadolu'nun yöresel derinliği (saray kökenliler V2_EK paketinde)
+  ...SARAY_YORESEL_EK.filter((t) => !t.koleksiyonlar.includes('osmanli')),
 ];
 
 /** v1.2: Ev usulü dünya mutfağı (İtalyan, Uzakdoğu, Meksika/Amerika). */
@@ -97,6 +108,7 @@ export const DUNYA_TARIFLER: Tarif[] = [
   ...DUNYA_ITALYAN,
   ...DUNYA_UZAKDOGU,
   ...DUNYA_MEKSIKA_AMERIKA,
+  ...DUNYA_EK,
 ];
 
 /** v1.2: çeşit derinliği (çorba, köfte-kebap, dolma-sarma, tatlı, kurabiye, kahvaltı, meze, içecek). */
@@ -114,6 +126,22 @@ export const V12_EK_TARIFLER: Tarif[] = [
 /** v1.3 klasik tamamlayıcı paket: eksik klasikler, pilav-bakliyat derinliği, artan koleksiyonu (25 tarif). */
 export const V13_EK_TARIFLER: Tarif[] = [...KLASIK_TAMAMLAYICI];
 
+/**
+ * v2 katalog genişlemesi: herkesin bildiği ev klasikleri, deniz ürünleri, hamur işleri, tatlılar,
+ * mezeler, içecekler, saray mutfağından eksikler ve sosyal medyada merak edilen tarifler.
+ * (Dünya ve yöresel olanlar kendi raylarında görünsün diye DUNYA/YORESEL paketlerine katıldı.)
+ */
+export const V2_EK_TARIFLER: Tarif[] = [
+  ...EV_KLASIKLERI,
+  ...DENIZ_URUNLERI,
+  ...HAMUR_ISLERI_V2,
+  ...TATLILAR_V2,
+  ...VIRAL_TREND,
+  ...MEZE_ZEYTINYAGLI_KAHVALTI,
+  ...CORBA_PILAV_ICECEK_EK,
+  ...SARAY_YORESEL_EK.filter((t) => t.koleksiyonlar.includes('osmanli')),
+];
+
 export const TARIFLER: Tarif[] = [
   ...KLASIK_TARIFLER,
   ...YENI_NESIL_TARIFLER,
@@ -124,12 +152,18 @@ export const TARIFLER: Tarif[] = [
   ...DUNYA_TARIFLER,
   ...V12_EK_TARIFLER,
   ...V13_EK_TARIFLER,
+  ...V2_EK_TARIFLER,
 ];
 
 const INDEX = new Map(TARIFLER.map((t) => [t.id, t]));
 
+/** Birleştirilen kopyalar: eski kimlikle kaydedilmiş defter/plan kayıtları yeni tarife yönlenir. */
+const ESKI_IDLER: Record<string, string> = {
+  'kesme-corbasi': 'anadolu-kesme-corbasi',
+};
+
 export function tarifBul(id: string): Tarif | undefined {
-  return INDEX.get(id);
+  return INDEX.get(id) ?? INDEX.get(ESKI_IDLER[id] ?? '');
 }
 
 export function koleksiyondakiler(k: Koleksiyon): Tarif[] {

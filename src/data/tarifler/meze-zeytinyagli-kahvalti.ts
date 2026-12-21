@@ -1,0 +1,1626 @@
+import type { Tarif } from '@/types/tarif';
+
+// v2 katalog genişletmesi — eksik klasik mezeler ve salatalar (çerkez tavuğu, babagannuş,
+// tabule, ev turşusu...), tencerenin baş tacı zeytinyağlılar ve evde de sosyal medyada da
+// sevilen kahvaltılıklar (benedict, smoothie bowl, chia puding...). Özgün metinler.
+export const MEZE_ZEYTINYAGLI_KAHVALTI: Tarif[] = [
+  // ————————————————————————————————— MEZE & SALATA
+  {
+    id: 'cerkez-tavugu',
+    baslik: 'Çerkez Tavuğu',
+    altBaslik: 'Didiklenmiş tavuğun cevizli, sarımsaklı sosla buluştuğu kırmızı yağlı sofra yıldızı',
+    kategori: 'salata',
+    koleksiyonlar: ['misafir', 'osmanli'],
+    emoji: '🍗',
+    porsiyon: 6,
+    hazirlikDk: 20,
+    pisirmeDk: 35,
+    zorluk: 'orta',
+    kaloriPerPorsiyon: 390,
+    beslenmeEtiketleri: ['laktozsuz'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'tavuk göğsü', miktar: 600, birim: 'g' },
+      { ad: 'soğan', miktar: 1, birim: 'adet', not: 'ikiye bölünmüş' },
+      { ad: 'havuç', miktar: 1, birim: 'adet', not: 'haşlama suyu için' },
+      { ad: 'su', miktar: 6, birim: 'su bardağı' },
+      { ad: 'ceviz içi', miktar: 2, birim: 'su bardağı' },
+      { ad: 'bayat ekmek', miktar: 3, birim: 'dilim', not: 'kabukları alınmış' },
+      { ad: 'sarımsak', miktar: 3, birim: 'diş' },
+      { ad: 'tuz', miktar: 1.5, birim: 'çay kaşığı' },
+      { ad: 'karabiber', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'ayçiçek yağı', miktar: 2, birim: 'yemek kaşığı', grup: 'Üzeri için' },
+      { ad: 'tatlı toz biber', miktar: 1, birim: 'tatlı kaşığı', grup: 'Üzeri için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Tavuğu haşla',
+        aciklama:
+          'Tavuk göğsünü soğan, havuç ve tuzun yarısıyla birlikte 6 su bardağı suya koy. Kaynayınca köpüğünü al, kısık ateşte lifleri kolayca ayrılana kadar pişir.',
+        sureSn: 1800,
+      },
+      {
+        baslik: 'Suyunda ılıt ve didikle',
+        aciklama:
+          'Tavuğu ocaktan alınca suyunun içinde ılınmaya bırak, böylece kurumaz. Ardından elinle ince lifler halinde didikle; suyunu süzüp sakla.',
+        sureSn: 900,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Ekmeği tavuk suyuyla ıslat',
+        aciklama: 'Kabuksuz bayat ekmekleri 1 su bardağı ılık tavuk suyunda ıslat, hafifçe sık.',
+      },
+      {
+        baslik: 'Cevizli sosu çek',
+        aciklama:
+          'Bir avuç cevizi süs için ayır. Kalan cevizi sarımsakla rondoda un gibi çek, ekmeği ekle. Tavuk suyunu azar azar ekleyerek koyu krema kıvamına getir (yaklaşık 1,5 su bardağı). Kalan tuzu ve karabiberi ekle.',
+      },
+      {
+        baslik: 'Tavukla harmanla',
+        aciklama:
+          'Sosun üçte ikisini didiklenmiş tavukla karıştır, servis tabağına yay. Kalan sosu üstüne ince bir tabaka halinde sür.',
+      },
+      {
+        baslik: 'Kırmızı yağı gezdir',
+        aciklama:
+          'Ayçiçek yağını hafifçe ılıt, ocaktan alıp toz biberi ekle. Bir dakika bekleyip rengi yağa geçince tavuğun üzerine gezdir, ayırdığın cevizi serp.',
+        sureSn: 60,
+      },
+      {
+        baslik: 'Buzdolabında dinlendir',
+        aciklama: 'Üzerini kapatıp buzdolabında dinlendir; sos tavuğa iyice siner. Soğuk servis et.',
+        sureSn: 3600,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Sosu su ile değil mutlaka tavuk suyuyla aç ve bir tık sulu bırak; ceviz ve ekmek dinlendikçe suyu çeker, buzdolabından çıktığında tam kıvamına gelir.',
+  },
+  {
+    id: 'kizartma-icli-kofte',
+    baslik: 'İçli Köfte (Kızartma)',
+    altBaslik: 'İncecik bulgurlu kabuğu çıtır, içi cevizli kıymayla dolu bayram sofrası klasiği',
+    kategori: 'salata',
+    koleksiyonlar: ['misafir', 'ramazan'],
+    emoji: '🧆',
+    porsiyon: 6,
+    hazirlikDk: 60,
+    pisirmeDk: 25,
+    zorluk: 'zor',
+    kaloriPerPorsiyon: 440,
+    beslenmeEtiketleri: ['laktozsuz'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'ince bulgur', miktar: 2, birim: 'su bardağı', grup: 'Dışı için' },
+      { ad: 'kıyma', miktar: 200, birim: 'g', grup: 'Dışı için', not: 'yağsız, iki kez çekilmiş' },
+      { ad: 'irmik', miktar: 2, birim: 'yemek kaşığı', grup: 'Dışı için' },
+      { ad: 'biber salçası', miktar: 1, birim: 'yemek kaşığı', grup: 'Dışı için' },
+      { ad: 'kimyon', miktar: 1, birim: 'çay kaşığı', grup: 'Dışı için' },
+      { ad: 'pul biber', miktar: 1, birim: 'çay kaşığı', grup: 'Dışı için' },
+      { ad: 'tuz', miktar: 1, birim: 'çay kaşığı', grup: 'Dışı için' },
+      { ad: 'su', miktar: 1, birim: 'su bardağı', grup: 'Dışı için', not: 'ılık' },
+      { ad: 'kıyma', miktar: 250, birim: 'g', grup: 'İçi için', not: 'orta yağlı' },
+      { ad: 'soğan', miktar: 2, birim: 'adet', grup: 'İçi için', not: 'ince kıyılmış' },
+      { ad: 'ceviz içi', miktar: 0.5, birim: 'su bardağı', grup: 'İçi için', not: 'iri kırılmış' },
+      { ad: 'maydanoz', miktar: 0.5, birim: 'demet', grup: 'İçi için', not: 'ince kıyılmış' },
+      { ad: 'pul biber', miktar: 1, birim: 'çay kaşığı', grup: 'İçi için' },
+      { ad: 'karabiber', miktar: 0.5, birim: 'çay kaşığı', grup: 'İçi için' },
+      { ad: 'tuz', miktar: 1, birim: 'çay kaşığı', grup: 'İçi için' },
+      { ad: 'ayçiçek yağı', miktar: 750, birim: 'ml', grup: 'Kızartmak için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'İç harcı kavur',
+        aciklama:
+          'Orta yağlı kıymayı tavada suyunu çekip hafif kızarana dek kavur. Soğanı ekleyip yumuşayana kadar pişir, tuz ve baharatları ekle. Ocaktan alıp tamamen soğut, sonra ceviz ve maydanozu karıştır.',
+        sureSn: 900,
+      },
+      {
+        baslik: 'Bulguru ıslat',
+        aciklama: 'İnce bulguru geniş bir kaba al, ılık suyu dök ve üzerini kapatıp şişmeye bırak.',
+        sureSn: 900,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Dış hamuru yoğur',
+        aciklama:
+          'Bulgura yağsız kıyma, irmik, biber salçası, kimyon, pul biber ve tuzu ekle. Ellerini ıslatarak en az 15 dakika, hamur ele yapışmayan, kulak memesi yumuşaklığında bir kıvama gelene kadar yoğur.',
+        sureSn: 900,
+      },
+      {
+        baslik: 'Köfteleri şekillendir',
+        aciklama:
+          'Ceviz büyüklüğünde parçalar kopar. Avucunda yuvarlayıp işaret parmağınla ortasını oy, döndürerek duvarlarını incelt. Bir tatlı kaşığı iç harç koy, ağzını kapatıp iki ucunu sivrilt.',
+      },
+      {
+        baslik: 'Buzdolabında dinlendir',
+        aciklama: 'Köfteleri tepsiye dizip buzdolabında beklet; soğuyan kabuk kızarırken çatlamaz.',
+        sureSn: 1800,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Kızgın yağda kızart',
+        aciklama:
+          'Yağı derin bir tencerede 170-175 °C’ye ısıt. Köfteleri 4-5’er 4-5’er atıp her yüzü kızıl kahve olana kadar kızart, kâğıt havlulu tabağa al.',
+        sureSn: 300,
+      },
+    ],
+    pufNoktasi:
+      'Dış hamur şekil verirken çatlıyorsa bir kaşık su ekleyip yoğurmaya devam et ve ellerini sık sık buzlu suya batır. Fazlasını kızartmadan tepside dondurup poşete aktarırsan aylarca saklanır.',
+  },
+  {
+    id: 'babagannus',
+    baslik: 'Babagannuş',
+    altBaslik: 'Közün isiyle kokan patlıcanın tahin ve limonla kremalaştığı Hatay usulü meze',
+    kategori: 'salata',
+    koleksiyonlar: ['misafir'],
+    emoji: '🍆',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 25,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 160,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [7, 8, 9],
+    malzemeler: [
+      { ad: 'patlıcan', miktar: 3, birim: 'adet', not: 'iri, topuz' },
+      { ad: 'tahin', miktar: 3, birim: 'yemek kaşığı' },
+      { ad: 'limon', miktar: 0.5, birim: 'adet', not: 'suyu sıkılmış' },
+      { ad: 'sarımsak', miktar: 1, birim: 'diş', not: 'ezilmiş' },
+      { ad: 'zeytinyağı', miktar: 2, birim: 'yemek kaşığı' },
+      { ad: 'nar ekşisi', miktar: 1, birim: 'tatlı kaşığı', not: 'isteğe bağlı' },
+      { ad: 'tuz', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'pul biber', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'maydanoz', miktar: 3, birim: 'dal', not: 'kıyılmış' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Patlıcanları közle',
+        aciklama:
+          'Patlıcanları çatalla birkaç yerinden del. Ocak ateşinin üzerinde ya da 230 °C fırının en üst rafında, kabukları kömürleşip içleri tamamen yumuşayana kadar çevirerek közle.',
+        sureSn: 1500,
+      },
+      {
+        baslik: 'Kapalı kapta terlet',
+        aciklama: 'Sıcak patlıcanları kapaklı bir kaba ya da poşete al; buharında terlesinler, kabukları kolay soyulur.',
+        sureSn: 600,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Soy ve süzdür',
+        aciklama:
+          'Kabukları soy, saplarını kes. Patlıcan etini süzgece alıp acı suyunu salması için beklet.',
+        sureSn: 600,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Bıçakla doğra, çatalla ez',
+        aciklama: 'Patlıcanı tahtada bıçakla iyice doğra, ardından bir kâsede çatalla ezerek lifli bir püre yap.',
+      },
+      {
+        baslik: 'Tahinle harmanla',
+        aciklama:
+          'Tahin, limon suyu, sarımsak ve tuzu ekleyip krema gibi olana kadar karıştır. Tadına bak; isteyen nar ekşisiyle ekşiliğini artırabilir.',
+      },
+      {
+        baslik: 'Tabağa yay ve süsle',
+        aciklama:
+          'Kaşığın arkasıyla tabağa dalgalı şekilde yay. Zeytinyağını gezdir, pul biber ve maydanozla süsle.',
+      },
+    ],
+    pufNoktasi:
+      'Patlıcanı blenderde değil bıçakla doğrayıp çatalla ez; blender sulandırır ve isli dokuyu yok eder. Süzdürme adımını atlama, meze sulanmaz ve acılaşmaz.',
+  },
+  {
+    id: 'cevizli-tarator',
+    baslik: 'Cevizli Tarator',
+    altBaslik: 'Ceviz, ekmek ve sarımsağın sirkeyle buluştuğu, balığın ve kızartmanın eski dostu',
+    kategori: 'salata',
+    koleksiyonlar: ['osmanli', '15-dakika'],
+    emoji: '🥣',
+    porsiyon: 6,
+    hazirlikDk: 15,
+    pisirmeDk: 0,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 230,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'laktozsuz'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'ceviz içi', miktar: 1.5, birim: 'su bardağı' },
+      { ad: 'bayat ekmek', miktar: 2, birim: 'dilim', not: 'kabukları alınmış' },
+      { ad: 'sarımsak', miktar: 3, birim: 'diş' },
+      { ad: 'zeytinyağı', miktar: 4, birim: 'yemek kaşığı' },
+      { ad: 'sirke', miktar: 2, birim: 'yemek kaşığı', not: 'üzüm sirkesi' },
+      { ad: 'limon', miktar: 0.5, birim: 'adet', not: 'suyu sıkılmış' },
+      { ad: 'tuz', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'su', miktar: 0.5, birim: 'su bardağı', not: 'soğuk' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Ekmeği ıslat ve sık',
+        aciklama: 'Kabuksuz ekmeği suya batırıp hemen çıkar, avucunda suyunu iyice sık.',
+      },
+      {
+        baslik: 'Cevizi ve sarımsağı çek',
+        aciklama: 'Ceviz içi ile sarımsağı rondoda ince kum kıvamına gelene kadar çek.',
+      },
+      {
+        baslik: 'Ekmek ve ekşiyi ekle',
+        aciklama: 'Ekmeği, sirkeyi, limon suyunu ve tuzu ekleyip birkaç saniye daha çalıştır.',
+      },
+      {
+        baslik: 'Zeytinyağıyla kıvam ver',
+        aciklama:
+          'Rondo çalışırken zeytinyağını ince bir ip gibi akıt. Sos çok koyuysa soğuk suyu kaşık kaşık ekleyerek akışkan ama dökülmeyen bir kıvam yakala.',
+      },
+      {
+        baslik: 'Dinlendir',
+        aciklama:
+          'Buzdolabında dinlendirip tatların oturmasını bekle. Kızarmış midye, hamsi, kabak ya da haşlanmış karnabaharla servis et.',
+        sureSn: 1800,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Taratoru acılaştıran çoğu zaman ceviz zarıdır: cevizi 10 dakika sıcak suda bekletip iyice kurularsan tadı yumuşar, sos da daha açık renkli olur.',
+  },
+  {
+    id: 'yogurtlu-kizartma-tabagi',
+    baslik: 'Yoğurtlu Kızartma Tabağı',
+    altBaslik: 'Patlıcan, biber ve kabak kızartması; sarımsaklı yoğurt ve taze domates sosuyla',
+    kategori: 'salata',
+    koleksiyonlar: ['misafir'],
+    emoji: '🍆',
+    porsiyon: 4,
+    hazirlikDk: 25,
+    pisirmeDk: 30,
+    zorluk: 'orta',
+    kaloriPerPorsiyon: 390,
+    beslenmeEtiketleri: ['vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [6, 7, 8, 9],
+    malzemeler: [
+      { ad: 'patlıcan', miktar: 2, birim: 'adet' },
+      { ad: 'kabak', miktar: 2, birim: 'adet' },
+      { ad: 'sivri biber', miktar: 6, birim: 'adet' },
+      { ad: 'ayçiçek yağı', miktar: 2, birim: 'su bardağı', not: 'kızartmak için' },
+      { ad: 'tuz', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'yoğurt', miktar: 2, birim: 'su bardağı', grup: 'Yoğurdu için' },
+      { ad: 'sarımsak', miktar: 2, birim: 'diş', grup: 'Yoğurdu için', not: 'ezilmiş' },
+      { ad: 'domates', miktar: 3, birim: 'adet', grup: 'Domates sosu için', not: 'rendelenmiş' },
+      { ad: 'zeytinyağı', miktar: 2, birim: 'yemek kaşığı', grup: 'Domates sosu için' },
+      { ad: 'sarımsak', miktar: 1, birim: 'diş', grup: 'Domates sosu için', not: 'ince doğranmış' },
+      { ad: 'toz şeker', miktar: 1, birim: 'tutam', grup: 'Domates sosu için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Patlıcanı tuzlu suda beklet',
+        aciklama:
+          'Patlıcanları alacalı soyup 1 cm kalınlıkta dilimle. Tuzlu suya bırak; acısını salsın ve kızarırken daha az yağ çeksin.',
+        sureSn: 1200,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Kabak ve biberleri hazırla',
+        aciklama: 'Kabakları verevine dilimle, biberlerin sapını bırakıp çatalla birkaç yerinden del ki yağ sıçratmasın.',
+      },
+      {
+        baslik: 'Sebzeleri kızart',
+        aciklama:
+          'Patlıcanları sıkıp kâğıt havluyla iyice kurula. Yağı kızdırıp önce patlıcanları, sonra kabakları, en son biberleri iki yüzü altın rengi olana dek kızart. Tel süzgece alıp hafifçe tuzla.',
+        sureSn: 900,
+      },
+      {
+        baslik: 'Domates sosunu pişir',
+        aciklama:
+          'Zeytinyağında sarımsağı kokusu çıkana kadar çevir, rendelenmiş domatesi, tutam şekeri ve bir tutam tuzu ekle. Suyunu çekip koyulaşana dek kısık ateşte pişir.',
+        sureSn: 600,
+      },
+      {
+        baslik: 'Sarımsaklı yoğurdu çırp',
+        aciklama: 'Yoğurdu ezilmiş sarımsak ve bir tutam tuzla pürüzsüz olana kadar çırp.',
+      },
+      {
+        baslik: 'Kat kat diz',
+        aciklama:
+          'Kızartmaları geniş tabağa yay, üzerine yoğurdu gezdir ve domates sosunu kaşıkla dağıt. Ilık ya da oda sıcaklığında servis et.',
+      },
+    ],
+    pufNoktasi:
+      'Kızartmaları kâğıt havlu yerine tel süzgeçte süzdür; alt yüzü buharlanıp yağ geri çekmez, çıtırlığı uzun süre kalır.',
+  },
+  {
+    id: 'deniz-borulcesi',
+    baslik: 'Deniz Börülcesi',
+    altBaslik: 'Denizin tuzunu taşıyan çıtır otun bol sarımsaklı, limonlu zeytinyağıyla hali',
+    kategori: 'salata',
+    koleksiyonlar: ['15-dakika', 'misafir'],
+    emoji: '🌿',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 5,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 110,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [5, 6, 7],
+    malzemeler: [
+      { ad: 'deniz börülcesi', miktar: 500, birim: 'g' },
+      { ad: 'sarımsak', miktar: 3, birim: 'diş', not: 'ezilmiş' },
+      { ad: 'zeytinyağı', miktar: 4, birim: 'yemek kaşığı' },
+      { ad: 'limon', miktar: 1, birim: 'adet', not: 'suyu sıkılmış' },
+      { ad: 'su', miktar: 2, birim: 'lt', not: 'haşlamak için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Ayıkla ve yıka',
+        aciklama: 'Sararmış ve köklü sert uçları ayıkla. Bol suda birkaç kez yıkayıp kumunu iyice gider.',
+      },
+      {
+        baslik: 'Tuzsuz suda haşla',
+        aciklama: 'Suyu tuz atmadan kaynat, börülceleri ekle ve canlı yeşil olup yumuşayana kadar haşla.',
+        sureSn: 240,
+      },
+      {
+        baslik: 'Soğuk suya al',
+        aciklama: 'Süzüp hemen soğuk suya al; rengi sabitlenir, pişme durur.',
+        sureSn: 60,
+      },
+      {
+        baslik: 'Lifli özünden ayır',
+        aciklama:
+          'Her dalı kalın ucundan tutup iki parmağının arasından çek; yumuşak kısmı ayrılır, sert lifli öz elinde kalır. Özleri at.',
+      },
+      {
+        baslik: 'Sosla harmanla',
+        aciklama: 'Sarımsak, zeytinyağı ve limon suyunu çırp, börülceyle karıştır. Soğuk servis et.',
+      },
+    ],
+    pufNoktasi:
+      'Ne haşlama suyuna ne de sosa tuz ekle; deniz börülcesi zaten tuzludur. Tadına baktıktan sonra gerekirse en sonda bir tutam koy.',
+  },
+  {
+    id: 'yogurtlu-kereviz-salatasi',
+    baslik: 'Yoğurtlu Kereviz Salatası',
+    altBaslik: 'Rendelenmiş kerevizin cevizli, sarımsaklı yoğurtla buluştuğu ferah kış mezesi',
+    kategori: 'salata',
+    koleksiyonlar: ['15-dakika', 'misafir'],
+    emoji: '🥗',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 0,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 190,
+    beslenmeEtiketleri: ['vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [10, 11, 12, 1, 2, 3],
+    malzemeler: [
+      { ad: 'kereviz', miktar: 1, birim: 'adet', not: 'orta boy, yaklaşık 500 g' },
+      { ad: 'limon', miktar: 0.5, birim: 'adet', not: 'suyu sıkılmış' },
+      { ad: 'süzme yoğurt', miktar: 1, birim: 'su bardağı' },
+      { ad: 'mayonez', miktar: 2, birim: 'yemek kaşığı' },
+      { ad: 'sarımsak', miktar: 1, birim: 'diş', not: 'ezilmiş' },
+      { ad: 'ceviz içi', miktar: 0.5, birim: 'su bardağı', not: 'iri kırılmış' },
+      { ad: 'dereotu', miktar: 3, birim: 'dal', not: 'kıyılmış' },
+      { ad: 'tuz', miktar: 0.5, birim: 'çay kaşığı' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Kerevizi soy ve rendele',
+        aciklama: 'Kerevizin kalın kabuğunu bıçakla soy, rendenin iri tarafıyla rendele.',
+      },
+      {
+        baslik: 'Limonla karıştır',
+        aciklama: 'Rendeyi hemen limon suyuyla harmanla; kararmaz ve keskin tadı yumuşar.',
+      },
+      {
+        baslik: 'Suyunu sık',
+        aciklama: 'Birkaç dakika sonra rendeyi avucunda hafifçe sıkarak fazla suyunu al, salata sulanmasın.',
+      },
+      {
+        baslik: 'Sosu hazırla',
+        aciklama: 'Süzme yoğurt, mayonez, sarımsak ve tuzu pürüzsüz olana kadar çırp.',
+      },
+      {
+        baslik: 'Harmanla ve süsle',
+        aciklama:
+          'Kerevizi sosla, cevizin yarısını ve dereotunu ekleyip karıştır. Servis tabağına alıp kalan cevizle süsle; buzdolabında yarım saat dinlenirse daha lezzetli olur.',
+      },
+    ],
+    pufNoktasi:
+      'Kerevizin acılığından çekiniyorsan rendeyi bir dakika kaynar suda haşlayıp soğuk suya al; tadı yumuşar ama çıtırlığı kaybolmaz.',
+  },
+  {
+    id: 'pancar-salatasi',
+    baslik: 'Pancar Salatası',
+    altBaslik: 'Yakut renkli haşlanmış pancar; sarımsak, sirke ve zeytinyağıyla sade ve doyurucu',
+    kategori: 'salata',
+    koleksiyonlar: ['meal-prep'],
+    emoji: '🫜',
+    porsiyon: 4,
+    hazirlikDk: 10,
+    pisirmeDk: 45,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 120,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [10, 11, 12, 1, 2, 3],
+    malzemeler: [
+      { ad: 'pancar', miktar: 3, birim: 'adet', not: 'orta boy' },
+      { ad: 'sarımsak', miktar: 2, birim: 'diş', not: 'ezilmiş' },
+      { ad: 'sirke', miktar: 2, birim: 'yemek kaşığı', not: 'elma ya da üzüm sirkesi' },
+      { ad: 'zeytinyağı', miktar: 3, birim: 'yemek kaşığı' },
+      { ad: 'maydanoz', miktar: 0.25, birim: 'demet', not: 'kıyılmış' },
+      { ad: 'tuz', miktar: 0.5, birim: 'çay kaşığı' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Pancarı kabuğuyla haşla',
+        aciklama:
+          'Pancarları fırçayla yıka, kabuklarını ve köklerini kesmeden üzerini geçecek kadar suda bıçak rahatça batana kadar haşla. Düdüklü tencerede bu süre 15 dakikaya iner.',
+        sureSn: 2700,
+      },
+      {
+        baslik: 'Soğut ve soy',
+        aciklama: 'Pancarları soğuk suya alıp ılıt. Eldiven takıp kabuklarını elinle sıyırarak soy.',
+        sureSn: 600,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Doğra',
+        aciklama: 'Pancarları küçük küp doğra ya da rendenin iri tarafıyla rendele.',
+      },
+      {
+        baslik: 'Sosla harmanla',
+        aciklama: 'Sarımsak, sirke, zeytinyağı ve tuzu çırpıp pancara dök, maydanozla karıştır.',
+      },
+      {
+        baslik: 'Dinlendir',
+        aciklama: 'Sosu çekmesi için buzdolabında dinlendir. Kapalı kapta 3 gün tazeliğini korur.',
+        sureSn: 1800,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Pancarı haşlamadan önce kabuğunu soyar ya da kökünü kesersen rengini ve tatlılığını suya verir; bütün haşla, sonra soy.',
+  },
+  {
+    id: 'tabule',
+    baslik: 'Tabule',
+    altBaslik: 'Bol maydanoz ve nanenin limonla ferahladığı, bulgurun sadece eşlik ettiği Levant salatası',
+    kategori: 'salata',
+    koleksiyonlar: ['fit', 'misafir'],
+    emoji: '🌿',
+    porsiyon: 4,
+    hazirlikDk: 25,
+    pisirmeDk: 0,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 180,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen'],
+    editorOnayli: true,
+    mevsimAylari: [5, 6, 7, 8, 9],
+    malzemeler: [
+      { ad: 'maydanoz', miktar: 2, birim: 'demet' },
+      { ad: 'taze nane', miktar: 0.5, birim: 'demet' },
+      { ad: 'ince bulgur', miktar: 0.25, birim: 'su bardağı' },
+      { ad: 'domates', miktar: 2, birim: 'adet', not: 'sert, çekirdekleri alınmış' },
+      { ad: 'taze soğan', miktar: 3, birim: 'adet' },
+      { ad: 'limon', miktar: 1.5, birim: 'adet', not: 'suyu sıkılmış' },
+      { ad: 'zeytinyağı', miktar: 4, birim: 'yemek kaşığı' },
+      { ad: 'tuz', miktar: 1, birim: 'çay kaşığı' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Bulguru limonda ıslat',
+        aciklama: 'İnce bulguru limon suyunun yarısı ve 2 yemek kaşığı suyla karıştırıp şişmeye bırak. Sıcak su kullanma.',
+        sureSn: 600,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Yeşillikleri yıka, kurula',
+        aciklama:
+          'Maydanoz ve naneyi yıka, kalın saplarını ayıkla. Kâğıt havlu ya da salata kurutucuyla kupkuru olana kadar kurula.',
+      },
+      {
+        baslik: 'Maydanozu ince kıy',
+        aciklama:
+          'Keskin bir bıçakla maydanozu ve naneyi ezmeden, tek seferde kesecek şekilde incecik kıy. Doğrayıcı kullanma, yeşillik suyunu salar.',
+      },
+      {
+        baslik: 'Domates ve soğanı doğra',
+        aciklama: 'Domatesleri çok küçük küpler halinde, taze soğanları ince halka doğra.',
+      },
+      {
+        baslik: 'Harmanla ve servis et',
+        aciklama:
+          'Tüm malzemeleri bulgurla birleştir; kalan limon suyu, zeytinyağı ve tuzu ekleyip karıştır. Marul yapraklarıyla hemen servis et.',
+      },
+    ],
+    pufNoktasi:
+      'Tabulenin yıldızı bulgur değil maydanozdur: yeşilliğin bulgura oranı aşağı yukarı dörde bir olmalı. Kıymadan önce maydanoz kupkuru değilse salata çamurlaşır.',
+  },
+  {
+    id: 'fattus',
+    baslik: 'Fattuş',
+    altBaslik: 'Sumaklı çıtır lavaş, semizotu ve nar ekşisiyle Hatay sofralarının renkli salatası',
+    kategori: 'salata',
+    koleksiyonlar: ['misafir'],
+    emoji: '🥗',
+    porsiyon: 4,
+    hazirlikDk: 20,
+    pisirmeDk: 8,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 220,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen'],
+    editorOnayli: true,
+    mevsimAylari: [6, 7, 8, 9],
+    malzemeler: [
+      { ad: 'lavaş', miktar: 1, birim: 'adet', not: 'küçük kareler halinde kesilmiş' },
+      { ad: 'zeytinyağı', miktar: 2, birim: 'yemek kaşığı', grup: 'Lavaş için' },
+      { ad: 'sumak', miktar: 2, birim: 'çay kaşığı' },
+      { ad: 'marul', miktar: 0.5, birim: 'adet', not: 'iri doğranmış' },
+      { ad: 'domates', miktar: 2, birim: 'adet', not: 'iri doğranmış' },
+      { ad: 'salatalık', miktar: 2, birim: 'adet', not: 'yarım ay doğranmış' },
+      { ad: 'kırmızı soğan', miktar: 1, birim: 'adet', not: 'ince piyazlık' },
+      { ad: 'semizotu', miktar: 1, birim: 'demet', not: 'yaprakları ayıklanmış' },
+      { ad: 'taze nane', miktar: 0.5, birim: 'demet' },
+      { ad: 'maydanoz', miktar: 0.5, birim: 'demet' },
+      { ad: 'nar ekşisi', miktar: 2, birim: 'yemek kaşığı', grup: 'Sosu için' },
+      { ad: 'zeytinyağı', miktar: 3, birim: 'yemek kaşığı', grup: 'Sosu için' },
+      { ad: 'limon', miktar: 0.5, birim: 'adet', grup: 'Sosu için', not: 'suyu sıkılmış' },
+      { ad: 'sarımsak', miktar: 1, birim: 'diş', grup: 'Sosu için', not: 'ezilmiş' },
+      { ad: 'tuz', miktar: 1, birim: 'çay kaşığı', grup: 'Sosu için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Lavaşı çıtırlaştır',
+        aciklama:
+          'Lavaş karelerini 2 yemek kaşığı zeytinyağı ve sumağın yarısıyla harmanla. 200 °C fırında ara ara karıştırarak altın rengi ve çıtır olana dek kızart.',
+        sureSn: 480,
+      },
+      {
+        baslik: 'Sebzeleri doğra',
+        aciklama: 'Marul, domates, salatalık ve soğanı iri doğra; semizotu, nane ve maydanozu kabaca kopar.',
+      },
+      {
+        baslik: 'Sosu çırp',
+        aciklama: 'Nar ekşisi, zeytinyağı, limon suyu, sarımsak, tuz ve kalan sumağı bir kavanozda çalkala.',
+      },
+      {
+        baslik: 'Harmanla, lavaşı en son ekle',
+        aciklama:
+          'Sebzeleri sosla karıştır. Lavaşın yarısını salatanın içine kat, yarısını üstüne serp ve beklemeden servis et.',
+      },
+    ],
+    pufNoktasi:
+      'Lavaşı sosla tanıştırmayı servisin son saniyesine bırak; içteki parçalar sosu hafifçe emer, üstteki çıtır kalır. Fattuşun keyfi bu iki doku farkındadır.',
+  },
+  {
+    id: 'karisik-ev-tursusu',
+    baslik: 'Karışık Ev Turşusu',
+    altBaslik: 'Lahana, havuç, salatalık ve biberin kaya tuzlu salamurada mayalandığı kış kavanozu',
+    kategori: 'salata',
+    koleksiyonlar: [],
+    emoji: '🫙',
+    porsiyon: 12,
+    hazirlikDk: 40,
+    pisirmeDk: 0,
+    zorluk: 'orta',
+    kaloriPerPorsiyon: 25,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [9, 10, 11],
+    malzemeler: [
+      { ad: 'beyaz lahana', miktar: 0.25, birim: 'adet', not: 'yaprakları ayrılmış' },
+      { ad: 'havuç', miktar: 3, birim: 'adet', not: 'çubuk doğranmış' },
+      { ad: 'salatalık', miktar: 4, birim: 'adet', not: 'küçük, turşuluk' },
+      { ad: 'sivri biber', miktar: 8, birim: 'adet', not: 'turşuluk' },
+      { ad: 'karnabahar', miktar: 0.25, birim: 'adet', not: 'çiçeklerine ayrılmış' },
+      { ad: 'pancar', miktar: 0.5, birim: 'adet', not: 'renk için, dilimlenmiş' },
+      { ad: 'sarımsak', miktar: 6, birim: 'diş' },
+      { ad: 'nohut', miktar: 2, birim: 'yemek kaşığı', not: 'kuru' },
+      { ad: 'tuz', miktar: 4, birim: 'yemek kaşığı', grup: 'Salamura için', not: 'kaya tuzu' },
+      { ad: 'sirke', miktar: 1, birim: 'su bardağı', grup: 'Salamura için', not: 'üzüm sirkesi' },
+      { ad: 'su', miktar: 1.5, birim: 'lt', grup: 'Salamura için', not: 'kaynatılıp soğutulmuş' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Kavanozu hazırla',
+        aciklama: '3 litrelik cam kavanozu sıcak suyla yıkayıp ağzı aşağı kurumaya bırak. Kapağı da iyice kurula.',
+      },
+      {
+        baslik: 'Sebzeleri hazırla',
+        aciklama:
+          'Salatalıkların uçlarını kes, biberleri çatalla birkaç yerinden del. Havucu çubuk, pancarı dilim doğra; lahanayı yapraklara, karnabaharı çiçeklerine ayır. Hepsini yıkayıp iyice süzdür.',
+      },
+      {
+        baslik: 'Kavanoza sıkıca yerleştir',
+        aciklama:
+          'Dibe birkaç lahana yaprağı ser. Sebzeleri boşluk kalmayacak şekilde sıkıca diz, aralara sarımsak, nohut ve pancar dilimlerini serpiştir. En üste yine lahana yaprağı kapat.',
+      },
+      {
+        baslik: 'Salamurayı hazırla',
+        aciklama: 'Kaya tuzunu soğumuş suda tamamen erit, ardından sirkeyi ekleyip karıştır. Salamurayı kaynatma.',
+      },
+      {
+        baslik: 'Doldur ve bastır',
+        aciklama:
+          'Salamurayı sebzeler tamamen kalana kadar kavanoza dök. Üstte kalan sebze küflenir; gerekirse küçük bir tabak ya da temiz bir taşla bastır. Kapağı kapat.',
+      },
+      {
+        baslik: 'İlk gün oda sıcaklığında beklet',
+        aciklama:
+          'Kavanozu güneş görmeyen, 18-22 °C bir köşede beklet; mayalanma bu ilk günde başlar. Salamura hafif bulanırsa doğru gidiyorsun demektir.',
+        sureSn: 86400,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Olgunlaşmasını bekle',
+        aciklama:
+          'Turşu toplam 10-15 gün serin ve karanlık bir yerde bekler. Üçüncü gün kapağı hafifçe açıp gazını al, tekrar kapat. Salatalık zeytin yeşiline dönüp tadı ekşiyince buzdolabına kaldır; orada 2-3 ay saklanır.',
+      },
+    ],
+    pufNoktasi:
+      'Klorlu musluk suyu ve iyotlu sofra tuzu mayalanmayı bozup turşuyu yumuşatır; kaynatılıp soğutulmuş su ve kaya tuzu kullan. Kuru nohut ve birkaç dilim pancar fermantasyonu hızlandırır.',
+  },
+  {
+    id: 'kinoa-salatasi',
+    baslik: 'Kinoa Salatası',
+    altBaslik: 'Nohut, taze sebze ve nar ekşili sosla proteini bol, öğle kutusuna uygun doyurucu kase',
+    kategori: 'salata',
+    koleksiyonlar: ['fit', 'meal-prep'],
+    emoji: '🥗',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 15,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 300,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'kinoa', miktar: 1, birim: 'su bardağı' },
+      { ad: 'su', miktar: 2, birim: 'su bardağı' },
+      { ad: 'nohut', miktar: 1, birim: 'su bardağı', not: 'haşlanmış' },
+      { ad: 'salatalık', miktar: 1, birim: 'adet', not: 'küp doğranmış' },
+      { ad: 'domates', miktar: 1, birim: 'adet', not: 'küp doğranmış' },
+      { ad: 'kırmızı biber', miktar: 1, birim: 'adet', not: 'küp doğranmış' },
+      { ad: 'maydanoz', miktar: 0.5, birim: 'demet', not: 'kıyılmış' },
+      { ad: 'taze nane', miktar: 3, birim: 'dal', not: 'kıyılmış' },
+      { ad: 'limon', miktar: 1, birim: 'adet', grup: 'Sosu için', not: 'suyu sıkılmış' },
+      { ad: 'zeytinyağı', miktar: 3, birim: 'yemek kaşığı', grup: 'Sosu için' },
+      { ad: 'nar ekşisi', miktar: 1, birim: 'yemek kaşığı', grup: 'Sosu için' },
+      { ad: 'kimyon', miktar: 0.5, birim: 'çay kaşığı', grup: 'Sosu için' },
+      { ad: 'tuz', miktar: 1, birim: 'çay kaşığı', grup: 'Sosu için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Kinoayı iyice yıka',
+        aciklama: 'Kinoayı ince süzgeçte, akan suyun altında köpüğü kaybolana kadar ovarak yıka.',
+      },
+      {
+        baslik: 'Haşla',
+        aciklama:
+          'Kinoayı 2 su bardağı su ve bir tutam tuzla tencereye al. Kaynayınca ateşi kıs, kapağı kapalı suyunu çekene kadar pişir.',
+        sureSn: 900,
+      },
+      {
+        baslik: 'Demlendir ve soğut',
+        aciklama: 'Ocaktan al, kapağı kapalı dinlendir. Çatalla kabartıp geniş bir tepsiye yayarak soğut.',
+        sureSn: 600,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Sebzeleri doğra',
+        aciklama: 'Salatalık, domates ve biberi küçük küpler halinde doğra; yeşillikleri kıy.',
+      },
+      {
+        baslik: 'Sosla harmanla',
+        aciklama:
+          'Sos malzemelerini çırp. Soğumuş kinoa, nohut ve sebzelerle karıştır. Meal-prep için sosu ayrı kapta sakla, yerken ekle.',
+      },
+    ],
+    pufNoktasi:
+      'Kinoanın kabuğundaki saponin acı ve sabunsu bir tat bırakır; yıkamayı atlama. Yıkadıktan sonra kuru tavada 2 dakika kavurursan fındıksı bir aroma kazanır.',
+  },
+
+  // ————————————————————————————————— ZEYTİNYAĞLILAR
+  {
+    id: 'zeytinyagli-borulce',
+    baslik: 'Zeytinyağlı Taze Börülce',
+    altBaslik: 'Yaz sonunun ince taze börülcesi, domates ve zeytinyağıyla ağır ateşte yumuşacık',
+    kategori: 'zeytinyagli',
+    koleksiyonlar: ['tek-tencere'],
+    emoji: '🫛',
+    porsiyon: 4,
+    hazirlikDk: 20,
+    pisirmeDk: 40,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 200,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [6, 7, 8],
+    malzemeler: [
+      { ad: 'taze börülce', miktar: 500, birim: 'g' },
+      { ad: 'soğan', miktar: 1, birim: 'adet', not: 'yemeklik doğranmış' },
+      { ad: 'sarımsak', miktar: 2, birim: 'diş', not: 'dilimlenmiş' },
+      { ad: 'domates', miktar: 2, birim: 'adet', not: 'rendelenmiş' },
+      { ad: 'zeytinyağı', miktar: 0.5, birim: 'su bardağı' },
+      { ad: 'toz şeker', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'tuz', miktar: 1.5, birim: 'çay kaşığı' },
+      { ad: 'su', miktar: 1, birim: 'su bardağı', not: 'sıcak' },
+      { ad: 'limon', miktar: 0.5, birim: 'adet', not: 'servis için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Börülceleri ayıkla',
+        aciklama: 'Börülcelerin iki ucunu kırıp varsa lifini çek, 3-4 cm boyunda parçalara ayır, yıkayıp süzdür.',
+      },
+      {
+        baslik: 'Soğanı yumuşat',
+        aciklama: 'Zeytinyağını tencerede ısıt, soğanı renk almadan şeffaflaşana kadar kavur. Sarımsağı ekleyip bir dakika çevir.',
+        sureSn: 300,
+      },
+      {
+        baslik: 'Börülceyi çevir',
+        aciklama: 'Börülceleri ekleyip yağla kaplanana ve rengi canlanana kadar ara ara karıştırarak çevir.',
+        sureSn: 300,
+      },
+      {
+        baslik: 'Domatesle kısık ateşte pişir',
+        aciklama:
+          'Rendelenmiş domatesi, şekeri, tuzu ve sıcak suyu ekle. Kaynayınca ateşi kıs, kapağı aralık bırakıp börülceler yumuşayana kadar pişir.',
+        sureSn: 1800,
+      },
+      {
+        baslik: 'Tenceresinde soğut',
+        aciklama: 'Ocaktan alıp kapağı kapalı tenceresinde soğumaya bırak. Servis ederken limon sık.',
+        sureSn: 1800,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Taze börülce fasulyeden çabuk pişer ve fazlası dağıtır; 25. dakikadan sonra bir tane tadarak kontrol et, hafif diri kalınca ocağı kapat, soğurken kendi buharında yumuşar.',
+  },
+  {
+    id: 'zeytinyagli-bamya',
+    baslik: 'Zeytinyağlı Bamya',
+    altBaslik: 'Limonla sümüksüz pişen, domatesli sosunda bütün kalan minik bamyalar',
+    kategori: 'zeytinyagli',
+    koleksiyonlar: ['tek-tencere'],
+    emoji: '🫑',
+    porsiyon: 4,
+    hazirlikDk: 25,
+    pisirmeDk: 35,
+    zorluk: 'orta',
+    kaloriPerPorsiyon: 180,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [6, 7, 8, 9],
+    malzemeler: [
+      { ad: 'bamya', miktar: 500, birim: 'g', not: 'küçük boy' },
+      { ad: 'sirke', miktar: 3, birim: 'yemek kaşığı', not: 'bekletme suyu için' },
+      { ad: 'soğan', miktar: 1, birim: 'adet', not: 'yemeklik doğranmış' },
+      { ad: 'domates', miktar: 2, birim: 'adet', not: 'rendelenmiş' },
+      { ad: 'domates salçası', miktar: 1, birim: 'yemek kaşığı' },
+      { ad: 'zeytinyağı', miktar: 0.5, birim: 'su bardağı' },
+      { ad: 'limon', miktar: 1, birim: 'adet', not: 'suyu sıkılmış' },
+      { ad: 'toz şeker', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'tuz', miktar: 1.5, birim: 'çay kaşığı' },
+      { ad: 'su', miktar: 1.5, birim: 'su bardağı', not: 'sıcak' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Bamyaları külah gibi ayıkla',
+        aciklama:
+          'Bamyaları yıkayıp kurula. Sap kısmını bıçakla kalem açar gibi döndürerek külah şeklinde yont; bamyanın gövdesini kesip içini açma.',
+      },
+      {
+        baslik: 'Sirkeli suda beklet',
+        aciklama: 'Bamyaları 1 litre suya 3 yemek kaşığı sirke eklenmiş kapta beklet, ardından süz ve yıka.',
+        sureSn: 1200,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Soğan ve salçayı kavur',
+        aciklama: 'Zeytinyağında soğanı yumuşat, salçayı ekleyip kokusu çıkana dek kavur. Rendelenmiş domatesi ekleyip 2 dakika pişir.',
+        sureSn: 420,
+      },
+      {
+        baslik: 'Bamyayı ekle, karıştırma',
+        aciklama:
+          'Bamyaları sosa yerleştir. Sıcak su, limon suyu, şeker ve tuzu ekle. Kaynayınca ateşi kıs, kapağı kapalı pişir; arada kaşık sokmadan tencereyi kulplarından tutup salla.',
+        sureSn: 1500,
+      },
+      {
+        baslik: 'Ilıt ve servis et',
+        aciklama: 'Bamyalar yumuşayınca ocağı kapat, tenceresinde ılınmaya bırak. Ilık ya da soğuk servis et.',
+        sureSn: 1200,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Bamyanın sümüklü olmamasının üç şartı: kapsülü kesmeden ayıklamak, limonu pişmenin başında eklemek ve kaşıkla karıştırmak yerine tencereyi sallamak.',
+  },
+  {
+    id: 'zeytinyagli-karnabahar',
+    baslik: 'Zeytinyağlı Karnabahar',
+    altBaslik: 'Havuç ve patatesle bembeyaz pişen, limon ve dereotuyla hafifleyen kış zeytinyağlısı',
+    kategori: 'zeytinyagli',
+    koleksiyonlar: ['tek-tencere'],
+    emoji: '🥦',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 30,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 180,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [11, 12, 1, 2, 3],
+    malzemeler: [
+      { ad: 'karnabahar', miktar: 1, birim: 'adet', not: 'orta boy' },
+      { ad: 'soğan', miktar: 1, birim: 'adet', not: 'yemeklik doğranmış' },
+      { ad: 'havuç', miktar: 1, birim: 'adet', not: 'halka doğranmış' },
+      { ad: 'patates', miktar: 1, birim: 'adet', not: 'küp doğranmış' },
+      { ad: 'zeytinyağı', miktar: 0.5, birim: 'su bardağı' },
+      { ad: 'limon', miktar: 1, birim: 'adet', not: 'suyu sıkılmış' },
+      { ad: 'toz şeker', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'tuz', miktar: 1.5, birim: 'çay kaşığı' },
+      { ad: 'su', miktar: 1.5, birim: 'su bardağı', not: 'sıcak' },
+      { ad: 'dereotu', miktar: 0.5, birim: 'demet', not: 'kıyılmış' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Karnabaharı çiçeklerine ayır',
+        aciklama: 'Karnabaharı orta boy çiçeklere ayır, tuzlu suda bekletip iyice yıka ve süzdür.',
+        sureSn: 600,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Soğan ve havucu kavur',
+        aciklama: 'Zeytinyağında soğanı yumuşat, havucu ekleyip birlikte birkaç dakika çevir.',
+        sureSn: 300,
+      },
+      {
+        baslik: 'Patates ve karnabaharı ekle',
+        aciklama: 'Patatesleri ve karnabaharı ekleyip yağla kaplanacak şekilde nazikçe karıştır.',
+        sureSn: 120,
+      },
+      {
+        baslik: 'Limonlu suyla pişir',
+        aciklama:
+          'Sıcak su, limon suyu, şeker ve tuzu ekle. Kaynayınca ateşi kıs; ilk 10 dakika kapağı aralık bırakıp sonra kapat, sebzeler yumuşayana kadar pişir.',
+        sureSn: 1500,
+      },
+      {
+        baslik: 'Dereotuyla soğut',
+        aciklama: 'Ocaktan alıp dereotunu serp, tenceresinde soğut. Soğuk servis et.',
+        sureSn: 1800,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Limonu pişirme suyuna en başta eklemek karnabaharı bembeyaz tutar ve çiçeklerin dağılmasını önler; ilk dakikalarda kapağı aralık bırakmak da ağır kokusunu dağıtır.',
+  },
+  {
+    id: 'zeytinyagli-havuc',
+    baslik: 'Zeytinyağlı Havuç',
+    altBaslik: 'Kış havucunun tatlılığını öne çıkaran, sarımsaklı yoğurtla parlayan sade zeytinyağlı',
+    kategori: 'zeytinyagli',
+    koleksiyonlar: ['tek-tencere'],
+    emoji: '🥕',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 25,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 160,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [10, 11, 12, 1, 2, 3],
+    malzemeler: [
+      { ad: 'havuç', miktar: 6, birim: 'adet', not: 'yaklaşık 600 g' },
+      { ad: 'soğan', miktar: 1, birim: 'adet', not: 'yemeklik doğranmış' },
+      { ad: 'sarımsak', miktar: 2, birim: 'diş', not: 'dilimlenmiş' },
+      { ad: 'pirinç', miktar: 2, birim: 'yemek kaşığı', not: 'yıkanmış' },
+      { ad: 'zeytinyağı', miktar: 5, birim: 'yemek kaşığı' },
+      { ad: 'toz şeker', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'tuz', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'su', miktar: 1.5, birim: 'su bardağı', not: 'sıcak' },
+      { ad: 'dereotu', miktar: 0.5, birim: 'demet', not: 'kıyılmış' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Havuçları doğra',
+        aciklama: 'Havuçları soyup verev kesimle 1 cm kalınlıkta halkalara ya da yarım aylara doğra.',
+      },
+      {
+        baslik: 'Soğan ve sarımsağı kavur',
+        aciklama: 'Zeytinyağında soğanı yumuşat, sarımsağı ekleyip kokusu çıkana kadar çevir.',
+        sureSn: 300,
+      },
+      {
+        baslik: 'Havucu çevir',
+        aciklama: 'Havuçları ekleyip yağla kaplanana ve hafif parlayana kadar karıştırarak çevir.',
+        sureSn: 300,
+      },
+      {
+        baslik: 'Pirinçle pişir',
+        aciklama:
+          'Pirinç, şeker, tuz ve sıcak suyu ekle. Kaynayınca kısık ateşte, kapağı kapalı, havuçlar yumuşayıp sosu koyulaşana kadar pişir.',
+        sureSn: 1200,
+      },
+      {
+        baslik: 'Dereotuyla soğut',
+        aciklama: 'Dereotunu ekleyip ocaktan al, tenceresinde soğut. İsteyen sarımsaklı yoğurtla servis etsin.',
+        sureSn: 1800,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'İki kaşık pirinç burada pilav için değil: nişastası havucun suyunu bağlar ve tabağa koyu, parlak bir sos bırakır. Pirinci artırma, yemek lapalaşır.',
+  },
+  {
+    id: 'zeytinyagli-bezelye',
+    baslik: 'Zeytinyağlı Bezelye',
+    altBaslik: 'Taze bezelye, havuç ve patatesin dereotuyla buluştuğu bahar tenceresi',
+    kategori: 'zeytinyagli',
+    koleksiyonlar: ['tek-tencere', '101'],
+    emoji: '🫛',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 30,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 220,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [4, 5, 6],
+    malzemeler: [
+      { ad: 'bezelye', miktar: 500, birim: 'g', not: 'taze ayıklanmış ya da dondurulmuş' },
+      { ad: 'soğan', miktar: 1, birim: 'adet', not: 'yemeklik doğranmış' },
+      { ad: 'havuç', miktar: 1, birim: 'adet', not: 'küp doğranmış' },
+      { ad: 'patates', miktar: 1, birim: 'adet', not: 'küp doğranmış' },
+      { ad: 'zeytinyağı', miktar: 5, birim: 'yemek kaşığı' },
+      { ad: 'toz şeker', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'tuz', miktar: 1.5, birim: 'çay kaşığı' },
+      { ad: 'su', miktar: 1.5, birim: 'su bardağı', not: 'sıcak' },
+      { ad: 'dereotu', miktar: 0.5, birim: 'demet', not: 'kıyılmış' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Soğanı kavur',
+        aciklama: 'Zeytinyağını tencerede ısıt, soğanı şeffaflaşana kadar kavur.',
+        sureSn: 240,
+      },
+      {
+        baslik: 'Havuç ve patatesi ekle',
+        aciklama: 'Havuç ve patatesi ekleyip yağla kaplanacak şekilde birkaç dakika çevir.',
+        sureSn: 180,
+      },
+      {
+        baslik: 'Bezelyeyi ekle',
+        aciklama: 'Bezelyeyi ekleyip bir dakika karıştır. Dondurulmuş kullanıyorsan çözdürmeden doğrudan at.',
+        sureSn: 60,
+      },
+      {
+        baslik: 'Kısık ateşte pişir',
+        aciklama:
+          'Şeker, tuz ve sıcak suyu ekle. Kaynayınca ateşi kıs, kapağı aralık bırakarak sebzeler yumuşayana kadar pişir.',
+        sureSn: 1500,
+      },
+      {
+        baslik: 'Dereotuyla soğut',
+        aciklama: 'Dereotunu ekleyip ocağı kapat, tenceresinde ılıt. Ilık ya da soğuk servis et.',
+        sureSn: 1200,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Bezelyenin canlı yeşil kalması için kapağı tam kapatma, aralık bırak; bir çay kaşığı şeker de hem rengini hem tatlılığını korur.',
+  },
+  {
+    id: 'zeytinyagli-kabak-yemegi',
+    baslik: 'Zeytinyağlı Kabak Yemeği',
+    altBaslik: 'Kendi suyunda pişen yaz kabağı, domates ve dereotuyla; yanına bir kâse yoğurt',
+    kategori: 'zeytinyagli',
+    koleksiyonlar: ['tek-tencere', '101'],
+    emoji: '🥒',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 25,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 150,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    mevsimAylari: [6, 7, 8, 9],
+    malzemeler: [
+      { ad: 'kabak', miktar: 5, birim: 'adet', not: 'yaklaşık 800 g' },
+      { ad: 'soğan', miktar: 1, birim: 'adet', not: 'yemeklik doğranmış' },
+      { ad: 'domates', miktar: 2, birim: 'adet', not: 'küp doğranmış' },
+      { ad: 'pirinç', miktar: 2, birim: 'yemek kaşığı', not: 'yıkanmış' },
+      { ad: 'zeytinyağı', miktar: 5, birim: 'yemek kaşığı' },
+      { ad: 'toz şeker', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'tuz', miktar: 1.5, birim: 'çay kaşığı' },
+      { ad: 'su', miktar: 0.5, birim: 'su bardağı', not: 'sıcak' },
+      { ad: 'dereotu', miktar: 0.5, birim: 'demet', not: 'kıyılmış' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Kabakları doğra',
+        aciklama: 'Kabakları alacalı soy, boyuna ikiye bölüp kalın yarım aylar halinde doğra.',
+      },
+      {
+        baslik: 'Soğanı kavur',
+        aciklama: 'Zeytinyağında soğanı yumuşayana kadar kavur, domatesleri ekleyip suyunu salana dek pişir.',
+        sureSn: 360,
+      },
+      {
+        baslik: 'Kabak ve pirinci ekle',
+        aciklama: 'Kabakları, pirinci, şekeri ve tuzu ekleyip nazikçe karıştır.',
+      },
+      {
+        baslik: 'Az suyla pişir',
+        aciklama:
+          'Sadece yarım su bardağı sıcak su ekle; kabak kendi suyunu salacak. Kapağı kapalı, kısık ateşte kabaklar yumuşayıp pirinç pişene kadar pişir.',
+        sureSn: 1200,
+      },
+      {
+        baslik: 'Dereotuyla ılıt',
+        aciklama: 'Dereotunu serp, ocağı kapat ve ılınmaya bırak. Sarımsaklı yoğurtla servis et.',
+        sureSn: 900,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Kabağa su koyarken cimri ol: fazla su yemeği çorbaya çevirir. Dereotunu en son ekle ki kokusu tabakta kalsın.',
+  },
+  {
+    id: 'zeytinyagli-patates',
+    baslik: 'Zeytinyağlı Patates Yemeği',
+    altBaslik: 'Limon ve dereotuyla tazelenen, havuçlu, dağılmadan pişen ekonomik tencere',
+    kategori: 'zeytinyagli',
+    koleksiyonlar: ['tek-tencere', '101'],
+    emoji: '🥔',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 30,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 250,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'patates', miktar: 5, birim: 'adet', not: 'orta boy, iri küp' },
+      { ad: 'soğan', miktar: 1, birim: 'adet', not: 'yemeklik doğranmış' },
+      { ad: 'havuç', miktar: 1, birim: 'adet', not: 'halka doğranmış' },
+      { ad: 'sarımsak', miktar: 2, birim: 'diş', not: 'dilimlenmiş' },
+      { ad: 'zeytinyağı', miktar: 5, birim: 'yemek kaşığı' },
+      { ad: 'limon', miktar: 0.5, birim: 'adet', not: 'suyu sıkılmış' },
+      { ad: 'toz şeker', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'tuz', miktar: 1.5, birim: 'çay kaşığı' },
+      { ad: 'su', miktar: 1.5, birim: 'su bardağı', not: 'sıcak' },
+      { ad: 'dereotu', miktar: 0.5, birim: 'demet', not: 'kıyılmış' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Patatesleri yıka',
+        aciklama: 'Doğradığın patatesleri suyu berraklaşana kadar yıkayıp süzdür; fazla nişastası gider.',
+      },
+      {
+        baslik: 'Soğan ve havucu kavur',
+        aciklama: 'Zeytinyağında soğanı yumuşat, havuç ve sarımsağı ekleyip birkaç dakika çevir.',
+        sureSn: 360,
+      },
+      {
+        baslik: 'Patatesleri ekle',
+        aciklama: 'Patatesleri ekleyip yağla kaplanana kadar nazikçe çevir.',
+        sureSn: 120,
+      },
+      {
+        baslik: 'Limonlu suyla pişir',
+        aciklama:
+          'Sıcak su, limon suyu, şeker ve tuzu ekle. Kaynayınca ateşi kıs, kapağı kapalı patatesler yumuşayana dek pişir; arada tencereyi salla.',
+        sureSn: 1500,
+      },
+      {
+        baslik: 'Dereotuyla dinlendir',
+        aciklama: 'Dereotunu serp, ocağı kapat ve tenceresinde ılınmaya bırak.',
+        sureSn: 900,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Limonu en başta pişirme suyuna eklemek patatesin dış yüzünü sıkılaştırır; uzun pişse de küpler dağılmaz, sos bulanmaz.',
+  },
+  {
+    id: 'fasulye-pilaki',
+    baslik: 'Kuru Fasulye Pilaki',
+    altBaslik: 'Havuç, patates ve sarımsakla zeytinyağında pişen, soğuk yenen limonlu fasulye',
+    kategori: 'zeytinyagli',
+    koleksiyonlar: ['tek-tencere', 'meal-prep'],
+    emoji: '🫘',
+    porsiyon: 6,
+    hazirlikDk: 15,
+    pisirmeDk: 75,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 290,
+    beslenmeEtiketleri: ['vegan', 'vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'kuru fasulye', miktar: 2, birim: 'su bardağı' },
+      { ad: 'soğan', miktar: 2, birim: 'adet', not: 'yemeklik doğranmış' },
+      { ad: 'havuç', miktar: 2, birim: 'adet', not: 'küp doğranmış' },
+      { ad: 'patates', miktar: 1, birim: 'adet', not: 'küp doğranmış' },
+      { ad: 'sarımsak', miktar: 4, birim: 'diş', not: 'dilimlenmiş' },
+      { ad: 'domates salçası', miktar: 1, birim: 'yemek kaşığı' },
+      { ad: 'zeytinyağı', miktar: 0.5, birim: 'su bardağı' },
+      { ad: 'toz şeker', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'tuz', miktar: 2, birim: 'çay kaşığı' },
+      { ad: 'su', miktar: 3, birim: 'su bardağı', not: 'sıcak' },
+      { ad: 'limon', miktar: 1, birim: 'adet', not: 'servis için' },
+      { ad: 'maydanoz', miktar: 0.5, birim: 'demet', not: 'kıyılmış' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Fasulyeyi bir gece ıslat',
+        aciklama: 'Kuru fasulyeyi bol suda bir gece beklet. Sabah suyunu dök, yıka.',
+        sureSn: 43200,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Fasulyeyi ön haşla',
+        aciklama:
+          'Fasulyeyi üzerini geçecek kadar suda, köpüğünü alarak parmak arasında ezilecek kadar yumuşayana dek haşla. Süzüp haşlama suyunu dök.',
+        sureSn: 2400,
+      },
+      {
+        baslik: 'Sebzeleri kavur',
+        aciklama: 'Zeytinyağında soğanı yumuşat, havuç ve sarımsağı ekleyip birkaç dakika daha çevir.',
+        sureSn: 420,
+      },
+      {
+        baslik: 'Salçayı ekle',
+        aciklama: 'Salçayı ekleyip yağda bir dakika kavur, kokusu çıksın.',
+        sureSn: 60,
+      },
+      {
+        baslik: 'Fasulye ve patatesle pişir',
+        aciklama:
+          'Fasulye, patates, şeker, tuz ve sıcak suyu ekle. Kaynayınca ateşi kıs, kapağı kapalı patatesler pişip sos koyulaşana kadar pişir.',
+        sureSn: 1500,
+      },
+      {
+        baslik: 'Soğut, limonla servis et',
+        aciklama:
+          'Tenceresinde tamamen soğut. Servis tabağına alıp maydanoz serp, limon dilimleriyle sun. Buzdolabında 4 gün dayanır.',
+        sureSn: 2700,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Fasulye iyice yumuşamadan salçalı ve limonlu ortama girerse kabuğu sertleşir ve bir daha yumuşamaz; ön haşlamayı aceleye getirme.',
+  },
+
+  // ————————————————————————————————— KAHVALTILIK
+  {
+    id: 'yumurtali-ekmek',
+    baslik: 'Yumurtalı Ekmek',
+    altBaslik: 'Bayat ekmeğin yumurtaya batırılıp kızardığı, peynir ve pul biberle çocukluk kahvaltısı',
+    kategori: 'kahvaltilik',
+    koleksiyonlar: ['15-dakika', 'artan', '101'],
+    emoji: '🍞',
+    porsiyon: 2,
+    hazirlikDk: 5,
+    pisirmeDk: 10,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 390,
+    beslenmeEtiketleri: ['vejetaryen'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'bayat ekmek', miktar: 6, birim: 'dilim', not: '1,5 cm kalınlıkta' },
+      { ad: 'yumurta', miktar: 3, birim: 'adet' },
+      { ad: 'süt', miktar: 4, birim: 'yemek kaşığı' },
+      { ad: 'tuz', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'pul biber', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'beyaz peynir', miktar: 50, birim: 'g', not: 'ufalanmış, isteğe bağlı' },
+      { ad: 'maydanoz', miktar: 3, birim: 'dal', not: 'ince kıyılmış' },
+      { ad: 'ayçiçek yağı', miktar: 4, birim: 'yemek kaşığı', not: 'kızartmak için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Yumurtalı karışımı çırp',
+        aciklama: 'Geniş bir kapta yumurta, süt, tuz, pul biber, peynir ve maydanozu çırp.',
+      },
+      {
+        baslik: 'Ekmekleri batır',
+        aciklama: 'Ekmek dilimlerini karışıma iki yüzünü de birkaç saniye batırarak bula; fazla bekletme, dağılır.',
+      },
+      {
+        baslik: 'Orta ateşte kızart',
+        aciklama:
+          'Yağı tavada orta ateşte ısıt. Ekmekleri her iki yüzü altın rengi olana kadar kızart, üstteki peynirler tavada hafifçe kızarsın.',
+        sureSn: 360,
+      },
+      {
+        baslik: 'Süzdür ve servis et',
+        aciklama: 'Kâğıt havluya alıp fazla yağını süzdür. Domates, salatalık ve çayla sıcak servis et.',
+      },
+    ],
+    pufNoktasi:
+      'En iyisi bir gün bayatlamış ekmektir: taze ekmek yumurtayı sünger gibi emip yağ çeker. Yağ fazla kızgınsa dışı yanar, içi çiğ kalır; orta ateşten şaşma.',
+  },
+  {
+    id: 'benedict-yumurta',
+    baslik: 'Pastırmalı Benedict Yumurta',
+    altBaslik: 'Kızarmış ekmek, pastırma ve poşe yumurtanın üstünde ipek gibi hollandez sos',
+    kategori: 'kahvaltilik',
+    koleksiyonlar: ['yeni-nesil', 'misafir'],
+    emoji: '🍳',
+    porsiyon: 2,
+    hazirlikDk: 10,
+    pisirmeDk: 15,
+    zorluk: 'orta',
+    kaloriPerPorsiyon: 580,
+    beslenmeEtiketleri: [],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'yumurta', miktar: 4, birim: 'adet', grup: 'Poşe için', not: 'çok taze' },
+      { ad: 'sirke', miktar: 1, birim: 'yemek kaşığı', grup: 'Poşe için' },
+      { ad: 'su', miktar: 1.5, birim: 'lt', grup: 'Poşe için' },
+      { ad: 'ekmek', miktar: 2, birim: 'dilim', not: 'ekşi mayalı ya da kepekli, kalın' },
+      { ad: 'pastırma', miktar: 6, birim: 'dilim' },
+      { ad: 'yumurta', miktar: 2, birim: 'adet', grup: 'Hollandez için', not: 'yalnızca sarısı' },
+      { ad: 'tereyağı', miktar: 100, birim: 'g', grup: 'Hollandez için', not: 'eritilmiş, ılık' },
+      { ad: 'limon', miktar: 0.5, birim: 'adet', grup: 'Hollandez için', not: 'suyu sıkılmış' },
+      { ad: 'tuz', miktar: 1, birim: 'tutam', grup: 'Hollandez için' },
+      { ad: 'pul biber', miktar: 0.5, birim: 'çay kaşığı', not: 'süslemek için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Hollandez sosu çırp',
+        aciklama:
+          'Yumurta sarılarını limon suyu, 1 yemek kaşığı su ve tuzla ısıya dayanıklı kâseye al. Hafif kaynayan suyun üzerinde (kâse suya değmeden) çırparak köpüklü ve koyu hale getir.',
+        sureSn: 240,
+      },
+      {
+        baslik: 'Tereyağını ip gibi ekle',
+        aciklama:
+          'Kâseyi ocaktan al. Ilık eritilmiş tereyağını sürekli çırparak ince bir ip halinde akıt; sos mayonez kıvamında parlayınca dur. Kâseyi ılık suyun yanında bekleterek sıcak tut.',
+      },
+      {
+        baslik: 'Ekmek ve pastırmayı ısıt',
+        aciklama: 'Ekmekleri tavada kızart. Pastırmaları aynı tavada birkaç saniye çevirip yumuşat; fazla pişirirsen sertleşir.',
+        sureSn: 120,
+      },
+      {
+        baslik: 'Yumurtaları poşe et',
+        aciklama:
+          'Suyu kaynamanın hemen altına getirip sirkeyi ekle. Kaşıkla hafif bir girdap yap, yumurtaları tek tek kâseden ortasına bırak. Beyazlar sertleşip sarısı akışkan kalana kadar pişir, kevgirle al.',
+        sureSn: 180,
+      },
+      {
+        baslik: 'Tabağa diz',
+        aciklama:
+          'Ekmeğin üzerine pastırmayı, onun üstüne poşe yumurtayı koy. Hollandezi bolca dök, pul biber serpip hemen servis et.',
+      },
+    ],
+    pufNoktasi:
+      'Sos kesilirse panik yapma: temiz bir kâseye bir kaşık sıcak su koy, kesilen sosu damla damla çırparak ekle; toparlanır. Yumurtayı poşe etmeden önce ince süzgeçten geçirirsen sulu beyazı ayrılır, yumurta derli toplu kalır.',
+  },
+  {
+    id: 'smoothie-bowl',
+    baslik: 'Smoothie Bowl',
+    altBaslik: 'Dondurma kıvamında muzlu çilekli kase; üstü çıtır tohumlar ve taze meyveyle',
+    kategori: 'kahvaltilik',
+    koleksiyonlar: ['fit', 'yeni-nesil', '15-dakika'],
+    emoji: '🍓',
+    porsiyon: 1,
+    hazirlikDk: 10,
+    pisirmeDk: 0,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 380,
+    beslenmeEtiketleri: ['vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'muz', miktar: 1, birim: 'adet', not: 'dilimlenip dondurulmuş' },
+      { ad: 'çilek', miktar: 1, birim: 'su bardağı', not: 'dondurulmuş' },
+      { ad: 'süzme yoğurt', miktar: 3, birim: 'yemek kaşığı' },
+      { ad: 'süt', miktar: 3, birim: 'yemek kaşığı' },
+      { ad: 'bal', miktar: 1, birim: 'tatlı kaşığı' },
+      { ad: 'çilek', miktar: 3, birim: 'adet', grup: 'Üzeri için', not: 'taze, dilimlenmiş' },
+      { ad: 'badem', miktar: 1, birim: 'yemek kaşığı', grup: 'Üzeri için', not: 'dilimlenmiş' },
+      { ad: 'hindistan cevizi', miktar: 1, birim: 'yemek kaşığı', grup: 'Üzeri için' },
+      { ad: 'kabak çekirdeği (iç)', miktar: 1, birim: 'yemek kaşığı', grup: 'Üzeri için' },
+      { ad: 'chia tohumu', miktar: 1, birim: 'çay kaşığı', grup: 'Üzeri için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Meyveleri önceden dondur',
+        aciklama: 'Muzu dilimleyip çileklerle birlikte poşette dondur. Bir kerede birkaç porsiyonluk hazırlayıp saklayabilirsin.',
+        sureSn: 14400,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Az sıvıyla blenderda çek',
+        aciklama:
+          'Donmuş meyveleri, yoğurdu ve balı blendere al. Sütü kaşık kaşık ekleyerek, gerektikçe durdurup kenarları sıyırarak dondurma kıvamında pürüzsüz olana kadar çek.',
+        sureSn: 60,
+      },
+      {
+        baslik: 'Kaseye al',
+        aciklama: 'Karışımı hemen soğuk bir kaseye al ve kaşığın arkasıyla yüzeyini düzle.',
+      },
+      {
+        baslik: 'Sıra sıra süsle',
+        aciklama: 'Taze çilek, badem, hindistan cevizi, kabak çekirdeği ve chia tohumunu şeritler halinde diz. Beklemeden ye.',
+      },
+    ],
+    pufNoktasi:
+      'Sırrı az sıvı: karışım kaşıkta dik durmalı ki süslemeler batmasın. Blender dönmüyorsa sıvı eklemek yerine durdurup karıştır, sonra tekrar çalıştır.',
+  },
+  {
+    id: 'chia-puding',
+    baslik: 'Chia Puding',
+    altBaslik: 'Gece buzdolabında koyulaşan sütlü chia; sabaha hazır, meyveli ve hafif kahvaltı',
+    kategori: 'kahvaltilik',
+    koleksiyonlar: ['fit', 'meal-prep', '15-dakika'],
+    emoji: '🥣',
+    porsiyon: 2,
+    hazirlikDk: 5,
+    pisirmeDk: 0,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 260,
+    beslenmeEtiketleri: ['vejetaryen', 'glutensiz'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'chia tohumu', miktar: 4, birim: 'yemek kaşığı' },
+      { ad: 'süt', miktar: 1, birim: 'su bardağı' },
+      { ad: 'süzme yoğurt', miktar: 2, birim: 'yemek kaşığı' },
+      { ad: 'bal', miktar: 2, birim: 'çay kaşığı' },
+      { ad: 'vanilin', miktar: 1, birim: 'tutam' },
+      { ad: 'çilek', miktar: 6, birim: 'adet', grup: 'Üzeri için', not: 'doğranmış' },
+      { ad: 'badem', miktar: 1, birim: 'yemek kaşığı', grup: 'Üzeri için', not: 'kıyılmış' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Malzemeleri karıştır',
+        aciklama: 'Chia tohumu, süt, yoğurt, bal ve vanilini bir kavanozda iyice karıştır.',
+      },
+      {
+        baslik: '10 dakika sonra tekrar karıştır',
+        aciklama: 'Tohumlar dibe çöküp topaklanmasın diye bekledikten sonra bir kez daha güzelce karıştır.',
+        sureSn: 600,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Buzdolabında koyulaştır',
+        aciklama: 'Kavanozun ağzını kapatıp buzdolabında en az 4 saat, tercihen bir gece beklet.',
+        sureSn: 14400,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Meyveyle servis et',
+        aciklama: 'Pudingi kaselere ya da iki bardağa paylaştır, üzerine çilek ve badem koy.',
+      },
+    ],
+    pufNoktasi:
+      'Ölçü basit: her 1 yemek kaşığı chia için yaklaşık 60 ml sıvı. İlk 10 dakikadaki ikinci karıştırmayı atlarsan dipte sert bir topak oluşur.',
+  },
+  {
+    id: 'protein-pankek',
+    baslik: 'Protein Pankek',
+    altBaslik: 'Yulaf, lor ve yumurtayla şekersiz, tok tutan, blenderda iki dakikada hazır pankek',
+    kategori: 'kahvaltilik',
+    koleksiyonlar: ['fit', '15-dakika'],
+    emoji: '🥞',
+    porsiyon: 2,
+    hazirlikDk: 10,
+    pisirmeDk: 10,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 320,
+    beslenmeEtiketleri: ['vejetaryen'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'yulaf ezmesi', miktar: 0.5, birim: 'su bardağı' },
+      { ad: 'lor peyniri', miktar: 100, birim: 'g' },
+      { ad: 'yumurta', miktar: 2, birim: 'adet' },
+      { ad: 'süt', miktar: 3, birim: 'yemek kaşığı' },
+      { ad: 'kabartma tozu', miktar: 1, birim: 'çay kaşığı' },
+      { ad: 'tarçın', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'bal', miktar: 1, birim: 'tatlı kaşığı' },
+      { ad: 'tereyağı', miktar: 1, birim: 'çay kaşığı', not: 'tavayı yağlamak için' },
+      { ad: 'süzme yoğurt', miktar: 3, birim: 'yemek kaşığı', grup: 'Üzeri için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Blenderda çek',
+        aciklama: 'Yulaf, lor, yumurta, süt, kabartma tozu, tarçın ve balı blenderda pürüzsüz olana kadar çek.',
+      },
+      {
+        baslik: 'Hamuru dinlendir',
+        aciklama: 'Yulaf suyu çekip hamur koyulaşsın diye kısa bir süre beklet.',
+        sureSn: 300,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Kısık-orta ateşte pişir',
+        aciklama:
+          'Yapışmaz tavayı tereyağıyla hafifçe yağla. Her pankek için 2 yemek kaşığı hamur dök; yüzeyinde kabarcıklar belirince çevir, diğer yüzünü de kısa süre pişir.',
+        sureSn: 180,
+      },
+      {
+        baslik: 'Yoğurtla servis et',
+        aciklama: 'Pankekleri üst üste diz, süzme yoğurt ve dilediğin meyveyle servis et.',
+      },
+    ],
+    pufNoktasi:
+      'Kenarları matlaşmadan çevirme; lor yumuşak olduğu için erken çevrilen pankek dağılır. Protein tozu eklemek istersen bir ölçü için yulafı 2 yemek kaşığı azalt.',
+  },
+  {
+    id: 'yumurta-muffin',
+    baslik: 'Sebzeli Yumurta Muffin',
+    altBaslik: 'Ispanak, biber ve peynirle fırında pişen, haftalık hazırlanıp elde yenen kahvaltı',
+    kategori: 'kahvaltilik',
+    koleksiyonlar: ['meal-prep', 'fit'],
+    emoji: '🧁',
+    porsiyon: 6,
+    hazirlikDk: 15,
+    pisirmeDk: 20,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 160,
+    beslenmeEtiketleri: ['vejetaryen', 'glutensiz', 'diyabetik-dostu'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'yumurta', miktar: 8, birim: 'adet' },
+      { ad: 'ıspanak', miktar: 100, birim: 'g', not: 'kıyılmış' },
+      { ad: 'kırmızı biber', miktar: 1, birim: 'adet', not: 'küçük küp' },
+      { ad: 'taze soğan', miktar: 3, birim: 'adet', not: 'ince doğranmış' },
+      { ad: 'beyaz peynir', miktar: 100, birim: 'g', not: 'ufalanmış' },
+      { ad: 'süt', miktar: 4, birim: 'yemek kaşığı' },
+      { ad: 'tuz', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'karabiber', miktar: 0.5, birim: 'çay kaşığı' },
+      { ad: 'zeytinyağı', miktar: 1, birim: 'yemek kaşığı', not: 'kalıp ve tava için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Fırını ısıt, kalıbı yağla',
+        aciklama: 'Fırını 180 °C’ye ısıt. 12’li muffin kalıbını zeytinyağıyla yağla ya da kâğıt kapsül yerleştir.',
+      },
+      {
+        baslik: 'Ispanağı söndür',
+        aciklama: 'Ispanak ve biberi birkaç damla zeytinyağıyla tavada sadece söndürene kadar çevir, suyunu salsın.',
+        sureSn: 120,
+      },
+      {
+        baslik: 'Kalıplara dağıt',
+        aciklama: 'Sebzeleri, taze soğanı ve peyniri kalıplara eşit paylaştır.',
+      },
+      {
+        baslik: 'Yumurtayı çırpıp dök',
+        aciklama: 'Yumurta, süt, tuz ve karabiberi çırp. Kalıpları dörtte üçüne kadar doldur.',
+      },
+      {
+        baslik: 'Fırında pişir',
+        aciklama: 'Ortası titremeyene ve üstü hafif kabarana kadar pişir.',
+        sureSn: 1200,
+      },
+      {
+        baslik: 'Soğut ve sakla',
+        aciklama:
+          'Kalıpta birkaç dakika ılıtıp çıkar. Tamamen soğuyunca kapalı kapta buzdolabında 4 gün saklanır; mikrodalgada 30 saniye ısıtman yeter.',
+        sureSn: 300,
+        beklemeAdimi: true,
+      },
+    ],
+    pufNoktasi:
+      'Ispanak ve mantar gibi sulu sebzeleri önce tavada söndür; çiğ girerlerse fırında su salıp muffinleri sulu ve süngerimsi yapar. Kalıpları ağzına kadar doldurma, yumurta kabarır.',
+  },
+  {
+    id: 'ispanakli-krep',
+    baslik: 'Ispanaklı Peynirli Krep',
+    altBaslik: 'İnce krepin içinde ıspanak, beyaz peynir ve eriyen kaşar; doyurucu hafta sonu kahvaltısı',
+    kategori: 'kahvaltilik',
+    koleksiyonlar: ['misafir'],
+    emoji: '🥞',
+    porsiyon: 4,
+    hazirlikDk: 15,
+    pisirmeDk: 30,
+    zorluk: 'orta',
+    kaloriPerPorsiyon: 370,
+    beslenmeEtiketleri: ['vejetaryen'],
+    editorOnayli: true,
+    mevsimAylari: [11, 12, 1, 2, 3, 4],
+    malzemeler: [
+      { ad: 'un', miktar: 1, birim: 'su bardağı', grup: 'Krep için' },
+      { ad: 'süt', miktar: 1.5, birim: 'su bardağı', grup: 'Krep için' },
+      { ad: 'yumurta', miktar: 2, birim: 'adet', grup: 'Krep için' },
+      { ad: 'tuz', miktar: 0.5, birim: 'çay kaşığı', grup: 'Krep için' },
+      { ad: 'tereyağı', miktar: 20, birim: 'g', grup: 'Krep için', not: 'eritilmiş' },
+      { ad: 'ıspanak', miktar: 300, birim: 'g', grup: 'İçi için', not: 'kıyılmış' },
+      { ad: 'soğan', miktar: 1, birim: 'adet', grup: 'İçi için', not: 'ince kıyılmış' },
+      { ad: 'zeytinyağı', miktar: 1, birim: 'yemek kaşığı', grup: 'İçi için' },
+      { ad: 'beyaz peynir', miktar: 150, birim: 'g', grup: 'İçi için', not: 'ufalanmış' },
+      { ad: 'kaşar peyniri', miktar: 100, birim: 'g', grup: 'İçi için', not: 'rendelenmiş' },
+      { ad: 'pul biber', miktar: 0.5, birim: 'çay kaşığı', grup: 'İçi için' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Krep hamurunu çırp',
+        aciklama:
+          'Un, süt, yumurta, tuz ve eritilmiş tereyağını topak kalmayana kadar çırp. Akışkan, krema kıvamında olmalı.',
+      },
+      {
+        baslik: 'Hamuru dinlendir',
+        aciklama: 'Hamuru dinlendir; un suyu çeker, krepler yırtılmadan ince açılır.',
+        sureSn: 900,
+        beklemeAdimi: true,
+      },
+      {
+        baslik: 'Ispanağı sotele ve süz',
+        aciklama:
+          'Zeytinyağında soğanı yumuşat, ıspanağı ekleyip sönene kadar çevir. Süzgece alıp kaşıkla bastırarak suyunu iyice çıkar, soğuyunca beyaz peynir ve pul biberle karıştır.',
+        sureSn: 300,
+      },
+      {
+        baslik: 'Krepleri pişir',
+        aciklama:
+          'Yağlanmış tavaya bir kepçe hamur dök, tavayı çevirerek ince yay. Kenarları kalkınca çevir, diğer yüzünü kısa süre pişir. Hamur bitene kadar tekrarla.',
+        sureSn: 90,
+      },
+      {
+        baslik: 'Doldur ve katla',
+        aciklama: 'Her krebin yarısına ıspanaklı harç ve kaşar serp, yarım ay ya da üçgen şeklinde katla.',
+      },
+      {
+        baslik: 'Tavada kaşarı erit',
+        aciklama: 'Katlanmış krepleri tavada iki yüzünü de kaşar eriyip dışı hafifçe kızarana kadar ısıt, sıcak servis et.',
+        sureSn: 120,
+      },
+    ],
+    pufNoktasi:
+      'Ispanağın suyunu sonuna kadar sıkmazsan krep içten ıslanır ve katlarken yırtılır. İlk krep genelde kötü çıkar; tavanın ısısını ona göre ayarla.',
+  },
+  {
+    id: 'simit-tost',
+    baslik: 'Simit Tost',
+    altBaslik: 'Susamlı simidin kaşar ve domatesle çıtır çıtır bastırıldığı kantin klasiği',
+    kategori: 'kahvaltilik',
+    koleksiyonlar: ['sokak-lezzeti', '15-dakika'],
+    emoji: '🥯',
+    porsiyon: 2,
+    hazirlikDk: 5,
+    pisirmeDk: 6,
+    zorluk: 'kolay',
+    kaloriPerPorsiyon: 480,
+    beslenmeEtiketleri: ['vejetaryen'],
+    editorOnayli: true,
+    malzemeler: [
+      { ad: 'simit', miktar: 2, birim: 'adet' },
+      { ad: 'kaşar peyniri', miktar: 100, birim: 'g', not: 'dilimlenmiş' },
+      { ad: 'beyaz peynir', miktar: 40, birim: 'g', not: 'ufalanmış' },
+      { ad: 'domates', miktar: 1, birim: 'adet', not: 'ince dilimlenmiş' },
+      { ad: 'kekik', miktar: 1, birim: 'tutam' },
+      { ad: 'tereyağı', miktar: 1, birim: 'yemek kaşığı', not: 'oda sıcaklığında' },
+    ],
+    adimlar: [
+      {
+        baslik: 'Simidi ortadan aç',
+        aciklama: 'Simitleri yatay olarak ikiye kes; iç yüzlerine incecik tereyağı sür.',
+      },
+      {
+        baslik: 'Malzemeleri diz',
+        aciklama:
+          'Alt yarıya kaşarın yarısını, ardından domates, beyaz peynir ve kekiği koy. En üste kalan kaşarı yerleştirip simidi kapat; kaşar iki katı birbirine yapıştırır.',
+      },
+      {
+        baslik: 'Tost makinesinde bastır',
+        aciklama: 'Isınmış tost makinesinde kaşar eriyip simit çıtırlaşana kadar bastır.',
+        sureSn: 270,
+      },
+      {
+        baslik: 'Kesip servis et',
+        aciklama: 'İkiye kesip sıcak servis et; yanına bir bardak çay iyi gider.',
+      },
+    ],
+    pufNoktasi:
+      'Simit bayatladıysa yüzüne birkaç damla su serpip öyle makineye koy; buharla içi yumuşar, dışı ilk günkü gibi çıtırlaşır. Dilersen kaşarın arasına ince sucuk dilimleri ekle.',
+  },
+];

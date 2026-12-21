@@ -260,7 +260,6 @@ export const TARIF_GORSELLERI: Record<string, number> = {
   'kerevizli-kis-corbasi': require('@/assets/gorseller/tarif/kerevizli-kis-corbasi.webp'),
   'keskek-dugun-usulu': require('@/assets/gorseller/tarif/keskek-dugun-usulu.webp'),
   'keskul': require('@/assets/gorseller/tarif/keskul.webp'),
-  'kesme-corbasi': require('@/assets/gorseller/tarif/kesme-corbasi.webp'),
   'kirmizi-lahanali-coleslaw': require('@/assets/gorseller/tarif/kirmizi-lahanali-coleslaw.webp'),
   'kisir': require('@/assets/gorseller/tarif/kisir.webp'),
   'kislik-sebzeli-guvec': require('@/assets/gorseller/tarif/kislik-sebzeli-guvec.webp'),
