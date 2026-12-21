@@ -1,4 +1,22 @@
-# Görsel Üretim Hattı (SD 1.5 + Deliberate v2, referanslı img2img)
+# Görsel Üretim Hattı
+
+## v2: FLUX hattı (güncel)
+
+v2.0'dan itibaren tarif görselleri **FLUX.2 [klein]** ile metinden üretilir; aşağıdaki SD 1.5 hattı yalnızca arşiv içindir.
+
+1. `sahneler.json`: her tarif için İngilizce sahne tarifi (`slug`, `kategori`, `sahne`). Yemeğin görünüşünü ve servis kabını anlatır; ışık, zemin ve kadraj `flux_uret.py` tarafından eklenir (kategoriye ve slug'a göre çeşitlenir).
+2. Üretim: anahtarlar kullanıcı ortam değişkenlerinden okunur, repoya girmez.
+   ```bash
+   python tools/gorsel-uretici/flux_uret.py tools/gorsel-uretici/sahneler.json --arka pollinations   # POLLINATIONS_API_KEY
+   python tools/gorsel-uretici/flux_uret.py tools/gorsel-uretici/sahneler.json --arka cloudflare    # CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN (günlük ücretsiz kota)
+   ```
+   Kota dolunca durur; aynı komut ertesi gün kaldığı yerden sürer. Çıktı: `flux/tarif/<slug>.jpg` (1152×768).
+3. Gözle denetim: `flux/tarif` kontakt sayfasıyla; beğenilmeyenler `python flux_isle.py --reddet a,b` ile silinip yeniden üretilir.
+4. `python tools/gorsel-uretici/flux_isle.py` → `webp/tarif/*.webp` (768×512), ardından `node tools/gorsel-uretici/entegre.js`.
+
+---
+
+# Arşiv: SD 1.5 + Deliberate v2, referanslı img2img
 
 Tarif, kategori ve malzeme görsellerini tek tutarlı stille üretir. v1.2.1'den itibaren tarif görselleri **referanslı img2img (i2i)** ile üretiliyor: lisansı temiz bir fotoğraf referans alınıp stil dönüşümü uygulanıyor — bu, yalnızca metinden üretime göre yemeğin gerçek görünüşüyle çok daha yüksek örtüşme sağlıyor. Referansı bulunamayan tarifler otomatik olarak txt2img'e düşer (boş görsel kalmaz). GTX 1050 Ti / 4 GB VRAM hedeflenerek SD 1.5 seçildi; SDXL/Flux/ControlNet kullanılmıyor.
 

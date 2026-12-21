@@ -1,0 +1,3837 @@
+[
+ {
+  "slug": "mercimek-corbasi",
+  "sahne": "A bowl of smooth Turkish red lentil soup, bright orange and silky, drizzled with red pepper flakes sizzled in butter, with a lemon wedge and a pinch of dried mint on the side",
+  "kategori": "corba"
+ },
+ {
+  "slug": "sade-pirinc-pilavi",
+  "sahne": "Turkish plain rice pilaf: a neat dome of fluffy, glossy long white rice grains, every grain separate, with a small pat of butter melting on top, served on a white plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "pisi",
+  "sahne": "Turkish pisi: puffy golden fried dough rounds, irregular and pillowy with blistered surfaces, piled on a plate, one torn open to show the airy white inside, with a small dish of white cheese and black olives beside",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "bazlama",
+  "sahne": "Turkish bazlama: thick round soft pan flatbreads with golden-brown speckled surfaces, stacked on a wooden board and brushed with melted butter, the top one torn to reveal a fluffy white crumb",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "irmik-helvasi",
+  "sahne": "Turkish semolina halva: golden-brown toasted semolina shaped into small domed mounds, moist and grainy, studded with toasted pine nuts and dusted with cinnamon, on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "zeytinyagli-taze-fasulye",
+  "sahne": "Turkish green beans in olive oil: long flat green beans cut into pieces, braised soft with onion and tomato in a glossy orange-red olive oil sauce, served cold on a shallow plate with a lemon wedge",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "menemen",
+  "sahne": "Turkish menemen: soft, loose scrambled eggs cooked into chunky juicy red tomatoes and sliced green peppers, sprinkled with red pepper flakes, in a small black two-handled pan (sahan), with crusty bread on the side",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "terbiyeli-tavuk-suyu-corbasi",
+  "sahne": "Turkish chicken soup with egg-lemon liaison: creamy pale yellow broth with shredded chicken and small diced carrots, finished with black pepper and chopped parsley, in a bowl with a lemon wedge beside",
+  "kategori": "corba"
+ },
+ {
+  "slug": "tas-kebabi",
+  "sahne": "Turkish tas kebabi: tender beef cubes stewed in a rich reddish-brown tomato paste gravy with chunks of potato and carrot, served in a deep bowl beside a small plate of white rice pilaf",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "orman-kebabi",
+  "sahne": "Turkish orman kebabi: tender beef cubes in a light red tomato broth with bright green peas, diced orange carrots and potato cubes, colorful and juicy, served in a terracotta casserole",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "et-sote",
+  "sahne": "Turkish beef saute: seared brown beef cubes tossed with soft green and red pepper strips, onion and chopped tomato, glossy and sprinkled with dried thyme, in a cast iron skillet",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "terbiyeli-sulu-kofte",
+  "sahne": "Turkish terbiyeli sulu kofte: small round rice-studded meatballs with potato cubes and carrot pieces in a creamy, pale egg-lemon thickened broth, in a deep bowl, sprinkled with dried mint",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "patlican-musakka",
+  "sahne": "Turkish eggplant moussaka: layers of fried eggplant slices under minced beef in a thick red tomato sauce, baked with green pepper strips and tomato slices on top, a square portion on a plate beside a small bowl of yogurt",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-bezelye",
+  "sahne": "Turkish peas with minced meat: bright green peas, diced carrots and small potato cubes in a brothy orange-red tomato sauce with crumbled minced beef, in a bowl with a slice of bread beside",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-ispanak",
+  "sahne": "Turkish spinach with minced meat: dark green wilted spinach stewed with minced beef and a few rice grains in a light tomato juice, in a shallow bowl, topped with a dollop of white garlic yogurt",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-kofte-patates",
+  "sahne": "Turkish baked meatballs and potatoes: oval browned meatballs lined up alternating with potato wedges and green pepper pieces in a bubbling red tomato sauce, in a rectangular baking tray",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "arnavut-cigeri",
+  "sahne": "Turkish Albanian-style liver: small crispy flour-dusted cubes of fried lamb liver piled on a plate beside thinly sliced red onion tossed with dark red sumac and parsley, with a pinch of red pepper flakes",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuklu-sebzeli-sote",
+  "sahne": "Turkish chicken and vegetable saute: diced chicken breast seared with red bell pepper, green pepper, sliced brown mushrooms, onion and tomato, glossy and colorful, in a wide skillet",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-pirasa",
+  "sahne": "Turkish leeks with minced meat: soft pale green leek rounds stewed with minced beef, carrot slices and a few rice grains in a light red tomato sauce, served in a shallow bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "soganli-ispanak-yemegi",
+  "sahne": "Turkish spinach with onions: dark green stewed spinach with soft golden onions and a little rice in a light reddish olive oil sauce, sprinkled with red pepper flakes, in a bowl with a spoonful of yogurt on top",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "sade-bulgur-pilavi",
+  "sahne": "Turkish bulgur pilaf: fluffy separate grains of coarse golden-brown bulgur glistening with butter, mounded on a white plate, finished with a sprinkle of black pepper, a green pickled pepper on the side",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "sehriyeli-pirinc-pilavi",
+  "sahne": "Turkish rice pilaf with orzo: fluffy white rice grains mixed with small toasted brown rice-shaped orzo pieces, glistening with butter, mounded neatly in a white bowl",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "ev-ekmegi",
+  "sahne": "Homemade Turkish white bread: a round crusty golden loaf with a crackled floured top on a wooden board, a few thick slices cut to show the soft, airy white crumb",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "piyaz",
+  "sahne": "Turkish piyaz: white bean salad with thinly sliced red onion, chopped tomato and plenty of parsley in a glossy olive oil and vinegar dressing, topped with quartered hard-boiled eggs, on a shallow plate",
+  "kategori": "salata"
+ },
+ {
+  "slug": "patates-salatasi",
+  "sahne": "Turkish potato salad: chunky boiled potato cubes tossed with sliced green onions and chopped parsley in a lemony olive oil dressing, dusted with dark red sumac and red pepper flakes, in a bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "sade-muhallebi",
+  "sahne": "Turkish muhallebi: a smooth, glossy, pure white set milk pudding in a small bowl, its surface dusted with a fine layer of ground cinnamon",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "krem-karamel",
+  "sahne": "Creme caramel: a smooth pale yellow baked custard turned out onto a small plate, its top covered with glossy amber caramel sauce that pools around the base",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kalburabasti",
+  "sahne": "Turkish kalburabasti: oval golden-brown pastries with a fine grid pattern pressed on top from a sieve, glossy with syrup, sprinkled with crushed walnuts, arranged in rows on a plate, one broken to show walnut filling",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "sam-tatlisi",
+  "sahne": "Turkish sam tatlisi: square slices of syrup-soaked golden semolina-yogurt cake, moist and glossy, thickly covered with shredded white coconut, arranged on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kemalpasa-tatlisi",
+  "sahne": "Turkish kemalpasa dessert: small round golden-brown cheese dumplings soaked in syrup, glossy and spongy, in a shallow bowl with a spoonful of thick clotted cream and crushed green pistachio",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "irmik-tatlisi-serbetli",
+  "sahne": "Turkish semolina syrup cake: square slices of golden, syrup-soaked semolina-yogurt cake with a coarse moist crumb, each topped with a single blanched almond, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cikolata-soslu-islak-kek",
+  "sahne": "Turkish wet chocolate cake: square slices of dark, moist cocoa sponge drenched in shiny chocolate sauce, sprinkled with grated coconut, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "havuclu-cevizli-kek",
+  "sahne": "Carrot walnut loaf cake: a thick slice showing a moist crumb flecked with orange carrot and chunks of walnut, cinnamon-brown edges, on a plate beside the rest of the loaf",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "limonlu-kek",
+  "sahne": "Lemon loaf cake: a golden loaf with a white lemon glaze dripping down its sides, one slice cut to show a soft pale yellow crumb flecked with lemon zest, on a plate with a lemon half",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "un-kurabiyesi",
+  "sahne": "Turkish un kurabiyesi: small pale round shortbread cookies, tender and crumbly, generously dusted with powdered sugar, arranged on a plate, one broken in half",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "un-helvasi",
+  "sahne": "Turkish flour halva: light caramel-brown flour halva shaped into small oval quenelles with a spoon, glossy with butter and scattered with toasted pine nuts, on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "incir-uyutmasi",
+  "sahne": "Turkish incir uyutmasi: a creamy beige set milk pudding with a faint pinkish tint made with dried figs, in a small bowl, topped with crushed walnuts and a few dried fig slices",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "firinda-elma-tatlisi",
+  "sahne": "Baked apples with walnuts: halved apples baked soft and golden, their cores filled with cinnamon-coated chopped walnuts, glistening with light syrup, on a plate with a spoonful of clotted cream",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "demlikte-cay-demleme",
+  "sahne": "Turkish black tea: deep reddish-amber tea in a small clear tulip-shaped glass on a saucer with a little spoon and two sugar cubes, a traditional double-stacked teapot slightly behind",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "karalahana-corbasi",
+  "sahne": "Turkish black cabbage soup: a thick dark green soup with chopped dark cabbage leaves and red kidney beans, thickened with cornmeal and tinted reddish by pepper paste, in a bowl beside a wedge of cornbread",
+  "kategori": "corba"
+ },
+ {
+  "slug": "trabzon-kuru-fasulyesi",
+  "sahne": "Trabzon-style Turkish dried beans: plump white beans in a thick, glossy red sauce rich with butter and pepper paste, topped with whole green peppers, served in a small terracotta casserole",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sivas-koftesi",
+  "sahne": "Turkish Sivas kofte: long flat finger-shaped beef patties with charred grill marks, on a plate with blistered green peppers, a halved grilled tomato and sliced onions with parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "anadolu-kesme-corbasi",
+  "sahne": "Turkish kesme soup: a creamy pale yogurt soup with short homemade noodle strips and green lentils, drizzled with dried mint sizzled in butter, in a bowl",
+  "kategori": "corba"
+ },
+ {
+  "slug": "tahinli-piyaz",
+  "sahne": "Antalya-style tahini piyaz: white beans coated in a creamy beige tahini-vinegar dressing, topped with sliced hard-boiled egg, chopped tomato, red onion and parsley, in a shallow bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "sehriyeli-domates-corbasi",
+  "sahne": "Turkish tomato soup with vermicelli: a bright red, light tomato broth full of thin short vermicelli noodles, with a swirl of melted butter on top and a pinch of parsley, in a bowl",
+  "kategori": "corba"
+ },
+ {
+  "slug": "kuru-kofte",
+  "sahne": "Turkish pan-fried kofte: small oval flat meatballs with a dark browned crust, flecked with parsley, piled on a plate with french fries, sliced tomatoes and a green pickled pepper",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "zeytinyagli-lahana-sarmasi",
+  "sahne": "Turkish stuffed cabbage rolls in olive oil: tight pale green-white cabbage leaf rolls filled with rice, pine nuts and currants, glossy with olive oil, arranged on a plate with lemon slices, one cut open",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "misir-unlu-lahana-dolmasi",
+  "sahne": "Black Sea style stuffed cabbage: chunky cabbage leaf rolls filled with a yellowish cornmeal and rice stuffing, coated in a spicy red pepper paste sauce and sprinkled with pepper flakes, in a shallow pan",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "ispanakli-yumurta",
+  "sahne": "Turkish spinach with eggs: dark green wilted spinach and onions with two eggs cooked into it, whites set and yolks runny, sprinkled with red pepper flakes, in a small black pan",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "klasik-krep",
+  "sahne": "Thin crepes: golden, lightly speckled crepes folded into quarters and stacked on a plate, with a small bowl of honey and a few sliced strawberries beside",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "sokak-usulu-nohutlu-tavuk-pilavi",
+  "sahne": "Turkish street-style chicken and chickpea pilaf: buttery white rice studded with chickpeas, topped with shredded boiled chicken and black pepper, on a plate with a green pickled pepper",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "arpa-sehriyeli-tereyagli-pilav",
+  "sahne": "Turkish orzo pilaf: glossy toasted golden-brown rice-shaped orzo pasta cooked fluffy with butter, mounded in a bowl, sprinkled with black pepper and chopped parsley",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "kakaolu-ev-pudingi",
+  "sahne": "Homemade chocolate pudding: a smooth, glossy dark brown cocoa pudding in a glass bowl, topped with curls of grated dark chocolate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "firinda-butun-tavuk",
+  "sahne": "Roast whole chicken: a golden, crisp-skinned whole chicken flecked with thyme and paprika, resting on a bed of roasted potato chunks, lemon halves and garlic cloves in a roasting pan",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuk-sinitzel",
+  "sahne": "Chicken schnitzel: a large thin breaded chicken breast fried golden and crispy with a crackly crust, on a plate with a lemon wedge and a small green salad",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuklu-patates-yemegi",
+  "sahne": "Turkish chicken and potato stew: chicken thigh pieces and potato chunks with green pepper slices in a brothy red tomato and pepper paste sauce, in a deep bowl with a slice of bread",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etli-patates-yemegi",
+  "sahne": "Turkish beef and potato stew: tender beef cubes and soft potato chunks in a thick, reddish tomato paste gravy, served in a terracotta casserole",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etli-taze-fasulye",
+  "sahne": "Turkish green beans with beef: flat green beans and tender beef cubes stewed in a chunky tomato sauce, served in a deep plate with a slice of bread",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kusbasi-kavurma",
+  "sahne": "Turkish beef kavurma: browned, butter-glazed beef cubes with soft onions, green peppers and tomato, sprinkled with thyme and red pepper flakes, in a small copper pan (sahan)",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-patlican-oturtma",
+  "sahne": "Turkish eggplant oturtma: fried eggplant rounds each topped with a mound of minced beef, a tomato slice and a green pepper ring, baked in a red sauce in a round baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sultanahmet-koftesi",
+  "sahne": "Turkish Sultanahmet kofte: small flat oblong grilled meatballs, plain and juicy, on a plate beside a white bean piyaz salad with red onion and parsley and a grilled green pepper",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-patates-yemegi",
+  "sahne": "Turkish potatoes with minced meat: diced potato cubes with crumbled minced beef and green pepper in a reddish tomato paste sauce, in a shallow bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "patates-musakka",
+  "sahne": "Turkish potato moussaka: layered fried potato rounds and minced beef in a red tomato sauce, baked with tomato slices and green pepper on top, a portion lifted from a baking dish onto a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kapuska",
+  "sahne": "Turkish kapuska: soft shredded white cabbage stewed with minced beef and a little rice in a reddish tomato and pepper paste sauce, in a bowl with a dollop of yogurt",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "palamut-tava",
+  "sahne": "Turkish fried bonito: thick bonito fish steaks coated in cornmeal and fried crisp and golden, on a plate with a red onion, sumac and parsley salad and lemon wedges",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "mezgit-tava",
+  "sahne": "Turkish fried whiting: small boneless white fish fillets in a thin pale golden flour crust, on a plate with a handful of fresh arugula and a lemon wedge",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "istavrit-tava",
+  "sahne": "Turkish fried horse mackerel: a pile of small whole fish fried crisp in cornmeal, heads and tails on, fanned on a plate with lemon wedges, sliced red onion and parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "peynirli-gozleme",
+  "sahne": "Turkish cheese gozleme: a thin flatbread folded into a half moon, griddled with brown spots and glossy with butter, cut into triangles showing white cheese and parsley filling, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "patatesli-gozleme",
+  "sahne": "Turkish potato gozleme: thin folded flatbread with browned blisters, cut into squares showing a soft orange-tinged mashed potato and onion filling with red pepper flakes, stacked on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ispanakli-peynirli-gozleme",
+  "sahne": "Turkish spinach and cheese gozleme: a long rectangular thin flatbread with brown griddle spots, cut open to show dark green spinach and crumbly white cheese inside, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kurt-boregi",
+  "sahne": "Turkish Kurdish borek: a round, flaky coiled pastry pan-fried golden, with visible buttery spiral layers flaking apart, cut into wedges on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "pirasali-borek",
+  "sahne": "Turkish leek borek: a square slice of layered thin pastry with a golden top, showing soft pale green leek, orange carrot and white cheese filling, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kiymali-rulo-borek",
+  "sahne": "Turkish minced meat spiral borek: snail-shaped coiled pastry rolls, golden and crispy, arranged in a round tray, one cut open to show reddish minced beef filling",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "zeytinli-pogaca",
+  "sahne": "Turkish olive pogaca: small round crumbly buns with shiny golden egg-washed tops, piled on a plate, one broken open to show black olive pieces and thyme inside",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "patatesli-pogaca",
+  "sahne": "Turkish potato pogaca: soft fluffy half-moon shaped buns with glossy golden tops sprinkled with black nigella seeds, one torn to show spiced potato filling, in a small basket",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ramazan-pidesi",
+  "sahne": "Turkish Ramadan pide: a large round flatbread with a shiny golden top scored in a diamond lattice pattern, sprinkled with sesame and nigella seeds, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "tam-bugday-ekmegi",
+  "sahne": "Whole wheat bread: a brown tin loaf with a sesame-topped crust on a wooden board, a few slices cut to show a dense, speckled brown crumb",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ev-yapimi-eriste",
+  "sahne": "Homemade Turkish egg noodles (eriste): thin flat pale yellow noodle strips, dried and loosely piled on a floured wooden board, beside a small bowl of cooked noodles topped with butter",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ay-coregi",
+  "sahne": "Turkish ay coregi: crescent-shaped glossy golden pastries, one sliced to show a swirled dark filling of walnuts, cinnamon and raisins, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ev-yapimi-tortilla",
+  "sahne": "Homemade flour tortillas: soft, thin round pale flatbreads with light brown toasted spots, stacked on a wooden board with one folded in half",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "sucuklu-karisik-pizza",
+  "sahne": "Homemade pizza with Turkish sucuk: a crisp crust topped with tomato sauce, melted cheese, slices of spicy red sucuk sausage, mushrooms, green peppers and black olives, on a wooden board with one slice cut",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kandil-simidi",
+  "sahne": "Turkish kandil simidi: small ring-shaped bread rings with a glossy deep golden egg-washed crust, fully covered in toasted sesame seeds, arranged in a loose pile on a plate, one broken to show a soft pale crumb",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "elmali-kurabiye",
+  "sahne": "Turkish apple cookies: small crescent-shaped soft pastries dusted with powdered sugar, arranged on a plate, one broken to show cinnamon apple and walnut filling",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cikolatali-muffin",
+  "sahne": "Chocolate muffins: dark brown domed muffins with cracked tops dotted with chocolate chips, in paper cases on a plate, one split open to show a moist crumb",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "biskuvili-pudingli-pasta",
+  "sahne": "Turkish no-bake biscuit pudding cake: a square slice showing alternating layers of soft tea biscuits, white vanilla pudding and brown cocoa pudding, topped with biscuit crumbs, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tarcinli-elmali-kek",
+  "sahne": "Cinnamon apple cake: a round cake topped with fanned caramelized apple slices dusted with cinnamon sugar, a wedge cut to show apple cubes in the soft crumb, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "elmali-crumble",
+  "sahne": "Apple crumble: soft cinnamon apple filling bubbling under a golden, crunchy oat and butter crumb topping, in a small round baking dish with a spoonful scooped out",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "zeytinyagli-bezelye",
+  "sahne": "Turkish peas in olive oil: bright green peas, diced carrots and potato cubes in a light, glossy olive oil sauce, topped with chopped fresh dill, on a shallow plate",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-kabak-yemegi",
+  "sahne": "Turkish zucchini in olive oil: soft half-moon zucchini slices with tomato and a little rice in a light olive oil sauce, sprinkled with dill, in a bowl with a small bowl of yogurt beside",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-patates",
+  "sahne": "Turkish potatoes in olive oil: large potato chunks and carrot slices in a pale golden lemony olive oil sauce, garnished with chopped dill, on a plate with a lemon wedge",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "yumurtali-ekmek",
+  "sahne": "Turkish egg-fried bread: bread slices soaked in egg and pan-fried golden, sprinkled with red pepper flakes and parsley, on a plate with crumbled white cheese",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "kremali-kabak-corbasi",
+  "sahne": "Creamy zucchini soup: a smooth, pale green velvety soup in a bowl, finished with a swirl of cream and chopped fresh dill",
+  "kategori": "corba"
+ },
+ {
+  "slug": "domatesli-pirinc-pilavi",
+  "sahne": "Turkish tomato rice pilaf: fluffy pinkish-orange rice grains tinted by grated tomato, separate and glistening with butter, mounded on a white plate, with a small bowl of plain yogurt beside",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "ihlamur",
+  "sahne": "Turkish linden tea: clear golden-amber herbal tea in a glass cup with a cinnamon stick and a lemon slice, a few dried linden flowers and a small dish of honey beside",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "ezogelin-corbasi",
+  "sahne": "Turkish ezogelin soup: a thick orange-red soup with red lentils, rice and fine bulgur, drizzled with red pepper and dried mint butter, in a bowl with a lemon wedge",
+  "kategori": "corba"
+ },
+ {
+  "slug": "yayla-corbasi",
+  "sahne": "Turkish yayla soup: a creamy, pale white yogurt soup with soft visible rice grains, in a bowl, drizzled with a swirl of dried mint sizzled in golden butter",
+  "kategori": "corba"
+ },
+ {
+  "slug": "tarhana-corbasi",
+  "sahne": "Turkish tarhana soup: a thick, smooth, rustic orange-red soup in a bowl, drizzled with garlic and dried mint butter, with a slice of bread beside",
+  "kategori": "corba"
+ },
+ {
+  "slug": "domates-corbasi",
+  "sahne": "Turkish tomato soup: a smooth, creamy bright red-orange soup in a bowl, topped with a handful of grated yellow kashar cheese melting on the surface",
+  "kategori": "corba"
+ },
+ {
+  "slug": "sehriyeli-tavuk-corbasi",
+  "sahne": "Turkish chicken noodle soup: clear golden chicken broth with thin short vermicelli, shredded chicken and diced carrots, sprinkled with parsley, in a bowl with a lemon wedge",
+  "kategori": "corba"
+ },
+ {
+  "slug": "karnabahar-corbasi",
+  "sahne": "Creamy cauliflower soup: a velvety ivory-white soup in a bowl, topped with cracked black pepper and a few small roasted cauliflower florets",
+  "kategori": "corba"
+ },
+ {
+  "slug": "sarimsakli-tirit-corbasi",
+  "sahne": "Turkish garlic tirit soup: toasted cubes of stale bread soaking in a red, garlicky pepper-paste broth, drizzled with olive oil and sprinkled with thyme and red pepper flakes, in a bowl",
+  "kategori": "corba"
+ },
+ {
+  "slug": "karniyarik",
+  "sahne": "Turkish karniyarik: two whole fried eggplants split open lengthwise and stuffed with glossy minced beef, onion and tomato, each topped with a tomato slice and a green pepper, in a shallow copper pan",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kuru-fasulye",
+  "sahne": "Turkish kuru fasulye: white beans with beef chunks in a thick, glossy red tomato sauce in a bowl, next to a plate of white rice pilaf and a green pickled pepper",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "izmir-kofte",
+  "sahne": "Turkish Izmir kofte: oblong meatballs baked with potato wedges, whole green peppers and tomato slices in a thin red tomato sauce, in a round baking tray",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "hunkar-begendi",
+  "sahne": "Turkish hunkar begendi: a bed of creamy pale smoky eggplant puree with cheese, topped with tender beef cubes in a dark red tomato sauce, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etli-nohut",
+  "sahne": "Turkish chickpea and beef stew: plump chickpeas and beef cubes in a thick red tomato and pepper paste sauce, in a terracotta casserole with white rice pilaf beside",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuk-sote",
+  "sahne": "Turkish chicken saute: chicken breast cubes with red and green pepper pieces, onions and tomato in a light red sauce, sprinkled with thyme, in a black skillet",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-tavuk-but-patatesli",
+  "sahne": "Baked chicken thighs with potatoes: chicken legs coated in a red pepper paste and yogurt marinade, roasted with browned potato wedges and onion in a baking tray",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "hamsi-tava",
+  "sahne": "Turkish fried anchovies: many small whole anchovies fried crisp in cornmeal, arranged in a circular fan pattern in a round pan, with lemon wedges and sliced onion with parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "hasanpasa-koftesi",
+  "sahne": "Turkish hasanpasa kofte: round meatball nests filled with a swirl of mashed potato and topped with melted golden cheese, baked in a little tomato sauce, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "patatesli-yumurtali-oturtma",
+  "sahne": "Turkish potato and egg bake: sliced potatoes layered with minced beef and green pepper, with eggs cracked on top and melted kashar cheese, in a baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ekmek-koftesi",
+  "sahne": "Turkish bread kofte: round patties made from bread and egg, flecked with parsley, fried golden and simmered in a red tomato sauce, in a shallow pan",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "peynirli-pogaca",
+  "sahne": "Turkish cheese pogaca: soft round buns with shiny golden tops sprinkled with sesame and nigella seeds, piled on a plate, one broken open to show white cheese filling",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "acma",
+  "sahne": "Turkish acma: soft ring-shaped glossy golden bread rolls with a twisted strand pattern, on a plate, one torn to show stringy, fluffy layers",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ispanakli-tepsi-boregi",
+  "sahne": "Turkish spinach tray borek: a square piece of layered thin pastry with a crispy golden top, showing a green spinach and white cheese filling, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kalan-yufkadan-kol-boregi",
+  "sahne": "Turkish kol boregi: a long pastry roll coiled in a round pan, golden brown and topped with sesame and nigella seeds, one piece cut to show white cheese and parsley filling",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kiymali-gozleme",
+  "sahne": "Turkish minced meat gozleme: a thin hand-rolled folded flatbread with dark griddle spots, cut into wedges showing reddish-brown spiced minced beef inside, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "peynirli-sigara-boregi",
+  "sahne": "Turkish sigara boregi: golden crispy thin pastry rolls shaped like cigars, filled with white cheese and parsley, piled on a plate, one cut open to show the cheese",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "firin-sutlac",
+  "sahne": "Turkish oven rice pudding: creamy white rice pudding with soft rice grains in a small round terracotta bowl, its top baked with dark brown caramelized spots, a spoon resting beside",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "revani",
+  "sahne": "Turkish revani: square slices of light, spongy golden semolina cake soaked in syrup, glossy and moist, topped with ground green pistachio, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "sekerpare",
+  "sahne": "Turkish sekerpare: round domed golden cookies soaked in syrup, glossy, each with a hazelnut pressed into the center, arranged on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kabak-tatlisi",
+  "sahne": "Turkish pumpkin dessert: bright orange chunks of candied pumpkin glossy with their own syrup, drizzled with tahini and sprinkled with crushed walnuts, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cevizli-ev-kadayifi",
+  "sahne": "Turkish walnut kadayif: a square of crispy golden shredded pastry threads soaked in syrup with a walnut layer inside, sprinkled with green pistachio, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "asure",
+  "sahne": "Turkish asure: a thick beige-brown pudding of grains and beans in a bowl, topped with walnuts, dried apricot pieces, currants, pomegranate seeds and a dusting of cinnamon",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "ekmek-tatlisi",
+  "sahne": "Turkish bread dessert: round slices of syrup-soaked golden bread, glossy, topped with a dollop of thick clotted cream and crushed walnuts, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "zeytinyagli-yaprak-sarma",
+  "sahne": "Turkish stuffed grape leaves: slim, tight rolls of rice wrapped in dark green grape leaves, glossy with olive oil, arranged on a plate with lemon slices, one cut to show pine nuts and currants",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "imam-bayildi",
+  "sahne": "Turkish imam bayildi: whole eggplants split open and stuffed with soft onion, garlic and tomato, glossy with olive oil, topped with parsley, served cold on a plate",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-enginar",
+  "sahne": "Turkish artichokes in olive oil: pale green artichoke hearts filled with diced carrots and potatoes in a light lemony olive oil sauce, garnished with dill, on a plate",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-pirasa",
+  "sahne": "Turkish leeks in olive oil: diagonally cut soft pale green leek pieces with carrot rounds and a little rice, glossy in olive oil, on a plate with a lemon wedge",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-barbunya",
+  "sahne": "Turkish borlotti beans in olive oil: pinkish-beige beans with diced carrots in a light red tomato olive oil sauce, sprinkled with parsley, served cold in a bowl",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "coban-salata",
+  "sahne": "Turkish shepherd's salad: finely diced red tomatoes, cucumbers, green peppers and onion with chopped parsley, dressed with olive oil and lemon, in a bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kisir",
+  "sahne": "Turkish kisir: a fine red-tinted bulgur salad mixed with chopped parsley, green onion and tomato, glossy with pomegranate molasses, served on crisp lettuce leaves on a plate",
+  "kategori": "salata"
+ },
+ {
+  "slug": "gavurdagi-salatasi",
+  "sahne": "Turkish gavurdagi salad: very finely chopped tomato, green pepper, onion and parsley with crushed walnuts, dressed with dark pomegranate molasses and olive oil, on a plate",
+  "kategori": "salata"
+ },
+ {
+  "slug": "yesil-mercimekli-salata",
+  "sahne": "Green lentil salad: cooked green-brown lentils tossed with sliced green onions, parsley and fresh mint in a lemon olive oil dressing, in a bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "sucuklu-yumurta",
+  "sahne": "Turkish sucuklu yumurta: rounds of spicy red sucuk sausage fried in a small copper pan (sahan) with two sunny-side-up eggs, sprinkled with black pepper and red pepper flakes",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "mihlama",
+  "sahne": "Turkish mihlama: a molten pool of stretchy melted cheese mixed with cornmeal and butter, golden and glossy, in a small black pan, with a piece of bread pulling a long cheese string",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "patatesli-omlet",
+  "sahne": "Potato omelette: a fluffy golden folded omelette with crispy fried potato cubes inside and spilling out, sprinkled with parsley, in a small pan",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "smash-burger",
+  "sahne": "Smash burger: two thin beef patties with crispy lacy caramelized edges, melted cheddar, pickles and diced onion in a soft toasted bun, on a wooden board",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "citir-tavuk-burger",
+  "sahne": "Crispy chicken burger: a thick craggy golden fried chicken fillet with lettuce and creamy sauce in a toasted bun, on a wooden board",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ev-usulu-tavuk-doner",
+  "sahne": "Homemade Turkish chicken doner: thin shavings of reddish-brown spiced chicken wrapped in lavash flatbread with tomato and onion, cut in half to show the filling, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "dana-tantuni",
+  "sahne": "Mersin-style beef tantuni: finely chopped spiced beef with tomato, onion and parsley rolled tightly in thin lavash, cut in half to show the filling, on a plate with lemon and pickled peppers",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "teriyaki-tavuk-sandvic",
+  "sahne": "Teriyaki chicken sandwich: glossy dark-glazed chicken pieces with sesame seeds and green onion inside a toasted sandwich roll with lettuce, on a wooden board",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "balli-hardalli-tavuk-wrap",
+  "sahne": "Honey mustard chicken wrap: a tortilla wrap cut diagonally showing seared golden chicken strips, crisp lettuce and creamy yellow mustard sauce, on a wooden board",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firin-kumpir",
+  "sahne": "Turkish kumpir: a large baked potato split open and mashed with butter and melted cheese, piled high with sweet corn, chopped pickles, olives and mayonnaise, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "zurna-kofte-durum",
+  "sahne": "Turkish zurna kofte durum: a very long lavash wrap filled with grilled kofte, french fries, tomato and onion, cut into sections on a long wooden board",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "islak-hamburger",
+  "sahne": "Turkish wet burger: small soft buns soaked through in a glossy orange-red garlic tomato sauce, each with a thin patty inside, stacked on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "cokertme-kebabi",
+  "sahne": "Turkish cokertme kebab: a bed of thin matchstick fried potatoes topped with white garlic yogurt and strips of seared beef, drizzled with red pepper butter, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuk-sis-durum",
+  "sahne": "Turkish chicken shish durum: charred red-marinated chicken pieces wrapped in lavash with onion, tomato and parsley, cut in half to show the filling, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firin-beyaz-peynirli-makarna",
+  "sahne": "Baked feta pasta, Turkish style: short pasta tossed with burst cherry tomatoes and creamy melted white cheese, sprinkled with thyme and red pepper flakes, in a baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kremali-mantarli-makarna",
+  "sahne": "Creamy mushroom pasta: penne in a thick ivory cream sauce with deeply browned sliced mushrooms, topped with grated parmesan and thyme, in a pasta bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ev-yapimi-mac-and-cheese",
+  "sahne": "Baked mac and cheese: elbow macaroni in a thick orange-yellow cheese sauce with a crispy golden baked top, a scoop served from a baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tek-tencere-domatesli-spagetti",
+  "sahne": "One-pot tomato spaghetti: spaghetti coated in a glossy red tomato sauce, twirled into a nest on a plate, sprinkled with dried thyme",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sucuklu-makarna",
+  "sahne": "Turkish sucuk pasta: short pasta tossed in an orange-red buttery tomato paste sauce with crispy slices of red sucuk sausage, topped with melting grated cheese, in a bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuklu-kori-soslu-noodle",
+  "sahne": "Chicken curry noodles: noodles coated in a creamy yellow curry sauce with chicken pieces and red pepper strips, in a deep bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "citir-parmesanli-firin-makarna",
+  "sahne": "Crispy parmesan pasta bake: creamy short pasta with melted mozzarella under a crunchy golden breadcrumb and parmesan crust, in a baking dish with a portion scooped out",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "roka-pestolu-spagetti",
+  "sahne": "Arugula pesto spaghetti: spaghetti coated in a vivid green arugula and walnut pesto, topped with parmesan shavings and crushed walnuts, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sarimsakli-sehriyeli-pilav-bowl",
+  "sahne": "Garlic butter orzo rice bowl: buttery rice pilaf with toasted orzo in a bowl, topped with sliced paprika-seasoned seared chicken breast and chopped parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "acili-tavuklu-noodle-corbasi",
+  "sahne": "Spicy chicken noodle soup: noodles in a reddish ginger broth with sliced chicken, mushrooms, carrot strips and a halved soft-boiled egg, in a deep bowl",
+  "kategori": "corba"
+ },
+ {
+  "slug": "kremali-misir-corbasi",
+  "sahne": "Creamy corn soup: a smooth pale yellow soup with whole sweet corn kernels, swirled with cream and black pepper, in a bowl",
+  "kategori": "corba"
+ },
+ {
+  "slug": "airfryer-elma-dilim-patates",
+  "sahne": "Crispy potato wedges: golden, crisp-edged potato wedges seasoned with paprika, piled on a plate with a small bowl of dipping sauce",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "airfryer-aci-soslu-tavuk-kanat",
+  "sahne": "Hot honey chicken wings: crispy-skinned chicken wings coated in a sticky, glossy red-orange hot sauce and honey glaze, piled on a plate with a few celery sticks and a small bowl of dip",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "airfryer-citir-karnabahar",
+  "sahne": "Crispy cauliflower: whole cauliflower florets coated in golden paprika-tinted breadcrumbs and roasted crisp with browned edges, piled in a bowl with a small dish of white yogurt dip",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "airfryer-sarimsakli-mantar",
+  "sahne": "Garlic mushrooms: whole roasted button mushrooms glistening with olive oil, garlic and thyme, sprinkled with red pepper flakes, in a small bowl",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "airfryer-soya-balli-somon",
+  "sahne": "Soy-honey salmon fillet: a salmon fillet with a glossy dark caramelized glaze, pink in the middle, on a plate with a lemon wedge",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "airfryer-kofte",
+  "sahne": "Airfryer kofte: round, slightly flattened meatballs with an even browned crust, flecked with parsley, on a plate with sliced tomatoes, green peppers and a small bowl of yogurt",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "airfryer-citir-tavuk-parcalari",
+  "sahne": "Crispy chicken nuggets: bite-sized chicken breast pieces in an even, crunchy golden breadcrumb and cornmeal coating, one cut open to show white juicy meat, piled on a plate with a small bowl of ketchup",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "airfryer-patlican-cips",
+  "sahne": "Eggplant chips: thin round eggplant slices fried crisp and golden in cornmeal, sprinkled with thyme, piled on a plate with a yogurt dip",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "airfryer-sebzeli-tavuk-sis",
+  "sahne": "Chicken and vegetable skewers: mini skewers of red-marinated chicken cubes alternating with red and green pepper and onion, with charred edges, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "airfryer-falafel",
+  "sahne": "Falafel: crispy brown balls on a plate, one broken open to show a bright green herby inside, with a small bowl of tahini sauce",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "airfryer-kok-sebze-kavurmasi",
+  "sahne": "Roasted root vegetables: caramelized chunks of potato and carrot with onion wedges and garlic cloves, glossy with olive oil and thyme, on a baking tray",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "cilbir-modern",
+  "sahne": "Turkish cilbir: two poached eggs on a bed of thick garlic yogurt, drizzled with red pepper flakes sizzled in butter, in a shallow bowl with a slice of toasted bread",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "avokadolu-yumurtali-tost",
+  "sahne": "Avocado toast with egg: a slice of toasted bread spread with chunky green avocado mash, topped with a sunny-side-up fried egg and red pepper flakes, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "kabarik-amerikan-pancake",
+  "sahne": "Fluffy American pancakes: a tall stack of thick golden pancakes topped with a pat of butter and dripping honey, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "tarcinli-fransiz-tostu",
+  "sahne": "Cinnamon French toast: thick golden pan-fried bread slices dusted with cinnamon, topped with sliced strawberries and drizzled with honey, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "krem-peynirli-bazlama-tost",
+  "sahne": "Cream cheese egg toast: a toasted sandwich cut in half showing a creamy soft scrambled egg and cream cheese filling, sprinkled with red pepper flakes, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "firinda-yumurtali-avokado",
+  "sahne": "Baked avocado with egg: two avocado halves with an egg baked into each pit hollow, whites set and yolks runny, sprinkled with red pepper flakes, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "muzlu-fistik-ezmeli-gece-yulafi",
+  "sahne": "Banana peanut butter overnight oats: creamy soaked oats in a glass jar, topped with banana slices, a swirl of peanut butter and a dusting of cinnamon",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "akdeniz-usulu-protein-bowl",
+  "sahne": "Mediterranean protein bowl: sliced grilled chicken, chickpeas, chopped lettuce, tomato and cucumber arranged in sections in a bowl, drizzled with lemon olive oil",
+  "kategori": "salata"
+ },
+ {
+  "slug": "ton-balikli-bowl",
+  "sahne": "Tuna bowl: flaked tuna, sweet corn, black olives, lettuce, tomato and cucumber arranged in sections in a bowl, with a lemon wedge",
+  "kategori": "salata"
+ },
+ {
+  "slug": "tavuklu-sezar-salata",
+  "sahne": "Chicken Caesar salad: crisp torn romaine lettuce with sliced golden grilled chicken breast, crunchy homemade bread croutons, shaved parmesan and a creamy pale Caesar dressing, in a wide bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "bulgurlu-buda-bowl",
+  "sahne": "Bulgur buddha bowl: sections of bulgur, chickpeas, grated carrot, cucumber and tomato arranged in a bowl, drizzled with creamy tahini sauce",
+  "kategori": "salata"
+ },
+ {
+  "slug": "san-sebastian-cheesecake",
+  "sahne": "Basque burnt cheesecake: a wedge with a deeply caramelized dark brown top and a creamy, slightly runny pale center, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "islak-brownie",
+  "sahne": "Fudgy brownies: dense dark chocolate squares with a shiny, paper-thin crackled top and a moist, gooey center with chunks of melted chocolate, stacked on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "yumusak-damla-cikolatali-kurabiye",
+  "sahne": "Soft chocolate chip cookies: thick golden cookies with crisp edges and soft centers studded with melting chocolate chips, on a plate, one broken in half",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kedidili-tiramisu",
+  "sahne": "Tiramisu: a neat square portion showing distinct layers of coffee-soaked ladyfinger biscuits and thick creamy white mascarpone, dusted heavily with dark cocoa powder, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "muzlu-magnolia",
+  "sahne": "Banana magnolia: a layered dessert of silky vanilla pudding, cookie crumbs and banana slices in a clear glass cup, topped with crumbs",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cikolatali-sufle",
+  "sahne": "Chocolate souffle: a small dark chocolate cake on a plate with molten chocolate flowing from its spooned-open center, dusted with powdered sugar",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tavada-bruksel-waffle",
+  "sahne": "Brussels waffle: a thick, deep-pocketed golden waffle with crisp edges, dusted with powdered sugar, on a plate with a few strawberries",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kadayifli-fistikli-kup",
+  "sahne": "Kadayif pistachio cup: layers of crunchy toasted shredded pastry mixed with green pistachio cream, topped with glossy dark chocolate ganache and crushed pistachio, in a glass cup",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "firinsiz-limonlu-cheesecake-kupu",
+  "sahne": "No-bake lemon cheesecake cup: a biscuit crumb base topped with creamy white lemon cream cheese filling, garnished with lemon zest, in a glass cup",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tarcinli-rulo-corek",
+  "sahne": "Cinnamon rolls: soft, fluffy spiral buns with dark brown cinnamon sugar swirls, generously topped with thick white cream cheese glaze dripping down the sides, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "tarcin-sekerli-citir-cubuklar",
+  "sahne": "Churros: ridged golden fried dough sticks coated in cinnamon sugar, piled on a plate with a small bowl of chocolate sauce",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "izgara-tavuklu-bulgur-kase",
+  "sahne": "A wide bowl with sliced grilled chicken breast showing dark char marks and flecks of dried thyme, a mound of fluffy lemony bulgur, diced tomato and cucumber and a generous handful of fresh arugula, drizzled with olive oil, a lemon wedge on the rim",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-baharatli-tavuk-sebze",
+  "sahne": "A dark sheet pan of paprika-rubbed roasted chicken breast pieces with a reddish crust, surrounded by roasted broccoli florets, carrot coins, red bell pepper strips and red onion wedges, edges lightly caramelized and glistening with olive oil",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ton-balikli-yumurtali-fit-kase",
+  "sahne": "A bowl of crisp chopped lettuce topped with flaked tuna, halved hard-boiled eggs with bright yellow yolks, cucumber half-moons, thin red onion rings and black olives, dressed with olive oil and lemon juice, a lemon wedge on the side",
+  "kategori": "salata"
+ },
+ {
+  "slug": "firinda-mercimekli-fit-kofte",
+  "sahne": "Turkish baked lentil kofte: small oval orange-brown patties of red lentil and oats flecked with green parsley, lightly browned on top, arranged on a plate with a small bowl of white yogurt and a lemon wedge",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kavanozda-nohutlu-salata",
+  "sahne": "A tall clear glass jar salad in distinct visible layers: dark pomegranate molasses dressing at the bottom, then whole chickpeas, diced cucumber, diced red tomato, thin red onion and a crown of chopped parsley on top, lid set beside it",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kavanozda-bulgurlu-sebzeli-salata",
+  "sahne": "A clear glass jar packed in colorful horizontal layers of lemony bulgur, grated orange carrot, diced red bell pepper, yellow sweet corn kernels, sliced green onion and chopped parsley, a small fork resting beside the jar",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kavanozda-ton-balikli-makarna",
+  "sahne": "A clear glass jar of creamy pasta salad: short spiral fusilli coated in pale yogurt-mayonnaise dressing, mixed with flaked tuna, sliced green gherkins and yellow corn kernels, sprinkled with dried mint on top",
+  "kategori": "salata"
+ },
+ {
+  "slug": "uc-peynirli-tost",
+  "sahne": "Turkish three-cheese toast: a pressed grilled sandwich with a golden ridged crust, cut diagonally, with melted pale kasar, orange cheddar and crumbly white cheese stretching from the cut edge, sprinkled with red pepper flakes, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "sucuklu-kasarli-firin-tost",
+  "sahne": "Oven-baked Turkish toast: sandwich bread slices brushed with red tomato-paste butter, covered with rounds of spicy sucuk sausage and bubbling browned melted kasar cheese, sprinkled with dried thyme, several pieces on a baking tray",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "akdeniz-usulu-sebzeli-sandvic",
+  "sahne": "A Mediterranean vegetable sandwich: a crusty roll spread thickly with white labneh, layered with tomato and cucumber slices, sliced black olives and peppery arugula, dusted with dried thyme, cut in half on a wooden board",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "tek-kasede-yulafli-muzlu-kek",
+  "sahne": "A moist banana oat loaf cake with a golden-brown top dotted with rolled oats and walnut pieces, two slices cut to show a dense crumb flecked with banana and cinnamon, on a wooden board",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tek-tavada-sebzeli-brunch-tavasi",
+  "sahne": "A cast iron skillet of crispy golden potato cubes with zucchini, red pepper and onion, four sunny-side-up eggs nestled on top with runny yolks, melted kasar cheese and a sprinkle of red pepper flakes",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "bes-malzemeli-tavuk-noodle-tava",
+  "sahne": "A bowl of stir-fried egg noodles glossy and brown with soy sauce, tossed with strips of seared chicken breast, red bell pepper slices and garlic, a pair of chopsticks resting on the rim",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "beyaz-cikolatali-blondie",
+  "sahne": "Square blondie bars with a thin crackly golden top and a dense chewy pale-yellow interior studded with white and dark chocolate chips, stacked on a small plate, one bar turned to show the cut side",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cifte-cikolatali-cookie",
+  "sahne": "Thick dark cocoa cookies with crisp edges and soft centers, studded with glossy melting chocolate chips, a small stack on a plate with one cookie broken in half to show the fudgy inside",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "yulafli-fistik-ezmeli-cookie",
+  "sahne": "No-bake oat peanut butter cookies: round flattened clusters of rolled oats bound with peanut butter, honey and cocoa, rustic and brown with visible oat flakes, arranged on parchment paper on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "bardakta-cilekli-cheesecake",
+  "sahne": "An individual no-bake strawberry cheesecake in a clear glass: a crushed brown biscuit base, a thick smooth white cream cheese layer, topped with glossy red strawberry sauce and a halved fresh strawberry",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "bardakta-cikolatali-mus",
+  "sahne": "A clear glass cup filled with airy dark chocolate mousse, its smooth swirled top dusted with cocoa powder and finished with a few dark chocolate shavings, a small spoon beside it",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "karamelize-biskuvili-kup",
+  "sahne": "A glass cup dessert with alternating layers of crushed caramel-brown spiced biscuits and thick white cream, topped with a sprinkle of biscuit crumbs and one whole biscuit standing upright in the cream",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kahveli-latte-kupu",
+  "sahne": "A tiramisu-style latte cup in a clear glass: coffee-soaked ladyfinger biscuits layered with pale fluffy mascarpone cream, the top dusted with cocoa powder and a pinch of cinnamon",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "firinsiz-cikolatali-salam",
+  "sahne": "Turkish chocolate salami: a log of dark chocolate packed with broken biscuit pieces and hazelnuts, rolled in white powdered sugar and sliced into rounds that show a mosaic of biscuit and nut, on a wooden board",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "limon-kremali-mini-tart",
+  "sahne": "Mini lemon tarts with crumbly golden shortcrust shells filled with smooth glossy pale-yellow lemon curd, each topped with a thin curl of lemon zest, arranged on a plate with a halved lemon beside",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kat-kat-pankek-keki",
+  "sahne": "A no-bake pancake layer cake: many thin golden pancakes stacked high with white cream cheese frosting between each layer, a slice cut out to show the stripes, on a cake stand",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tahinli-cevizli-rulo-corek",
+  "sahne": "Turkish tahini walnut rolls: soft glossy golden spiral buns with swirls of brown tahini and chopped walnuts visible in the coils, baked close together on a plate, one bun pulled apart to show the layers",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "akiskan-cikolatali-kurabiye",
+  "sahne": "Dark cocoa cookies with crackled tops, one broken in half with warm molten dark chocolate oozing from its center, a few whole cookies stacked behind it on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "iskembe-corbasi",
+  "sahne": "Turkish iskembe corbasi: a bowl of creamy pale white tripe soup with small chopped pieces of tripe, a drizzle of red pepper butter on top, a small bowl of garlic vinegar and a lemon wedge beside it",
+  "kategori": "corba"
+ },
+ {
+  "slug": "dugun-corbasi",
+  "sahne": "Turkish dugun corbasi wedding soup: a bowl of creamy pale yogurt-and-egg thickened broth with shredded lamb meat, topped with a swirl of bright red paprika butter, a lemon wedge on the side",
+  "kategori": "corba"
+ },
+ {
+  "slug": "mahluta-corbasi",
+  "sahne": "Turkish mahluta soup: a bowl of thick rustic orange-red lentil soup with visible bulgur grains, sprinkled with dried mint and red pepper flakes, a lemon wedge on the side",
+  "kategori": "corba"
+ },
+ {
+  "slug": "arabasi-corbasi",
+  "sahne": "Turkish arabasi soup: a bowl of spicy red chicken broth with shredded chicken and red pepper flakes, beside a small plate of set pale dough cut into wobbly cubes that are dropped into the soup",
+  "kategori": "corba"
+ },
+ {
+  "slug": "kremali-mantar-corbasi",
+  "sahne": "A bowl of velvety beige cream of mushroom soup topped with golden sauteed mushroom slices, a swirl of cream and a sprinkle of black pepper, a slice of crusty bread on the side",
+  "kategori": "corba"
+ },
+ {
+  "slug": "brokoli-corbasi",
+  "sahne": "A bowl of smooth vivid green broccoli soup with a swirl of milk on top, a few tiny steamed broccoli florets and a thin drizzle of olive oil",
+  "kategori": "corba"
+ },
+ {
+  "slug": "sebze-corbasi",
+  "sahne": "A bowl of light vegetable soup in a clear tomato-tinted broth with small diced carrot, potato and zucchini cubes, chopped parsley scattered on top, a lemon wedge on the side",
+  "kategori": "corba"
+ },
+ {
+  "slug": "levrekli-balik-corbasi",
+  "sahne": "Turkish sea bass soup: a bowl of pale creamy egg-and-lemon thickened broth with flakes of white fish, diced carrot, potato and celery, topped with chopped parsley, a lemon wedge beside it",
+  "kategori": "corba"
+ },
+ {
+  "slug": "yogurtlu-eriste-corbasi",
+  "sahne": "Turkish yogurt noodle soup: a bowl of creamy white yogurt broth with short flat homemade egg noodles and whole chickpeas, topped with a drizzle of butter sizzled with dried mint",
+  "kategori": "corba"
+ },
+ {
+  "slug": "kerevizli-kis-corbasi",
+  "sahne": "A bowl of celeriac winter soup with chunky cubes of pale celeriac, orange carrot and potato and rings of leek in a clear golden lemony broth, a lemon wedge on the side",
+  "kategori": "corba"
+ },
+ {
+  "slug": "tutmac-corbasi",
+  "sahne": "Turkish tutmac soup: a bowl of creamy garlic yogurt broth with green lentils and short square homemade noodles, drizzled with red pepper butter and dried mint",
+  "kategori": "corba"
+ },
+ {
+  "slug": "ali-nazik",
+  "sahne": "Turkish ali nazik: a bed of smoky mashed eggplant mixed with thick white garlic yogurt, topped with a mound of browned minced meat in a red pepper sauce and drizzled with sizzling red pepper butter, on a round plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kadinbudu-kofte",
+  "sahne": "Turkish kadinbudu kofte: oval flattened meatballs of minced meat and rice, dipped in egg and pan-fried to a golden crisp crust, arranged on a plate with tomato slices and parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kislik-sebzeli-guvec",
+  "sahne": "A terracotta casserole of Turkish winter stew with tender beef cubes, leek rounds, celeriac, carrot and potato chunks in a thick reddish tomato sauce, bubbling at the edges straight from the oven",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kagit-kebabi",
+  "sahne": "Turkish kagit kebabi: a parchment paper parcel torn open on a plate revealing steaming beef cubes with potato, tomato, long green peppers and onion glistening in buttery juices",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sebzeli-tavuk-guvec",
+  "sahne": "A terracotta casserole of chicken thigh pieces with mushrooms, potato cubes, red and green peppers in a saucy tomato gravy, freshly baked with browned edges, a wooden spoon resting in it",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etli-biber-dolmasi",
+  "sahne": "Turkish etli biber dolmasi: pale green bell peppers stuffed with minced meat and rice, each capped with a tomato slice, sitting upright in red tomato broth in a shallow pot, a small bowl of yogurt beside",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etli-yaprak-sarma",
+  "sahne": "Turkish etli yaprak sarma: tight finger-sized rolls of dark green grape leaves stuffed with minced meat and rice, arranged in neat rows on a plate with lemon wedges and a small bowl of yogurt",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-kabak-dolmasi",
+  "sahne": "Turkish kabak dolmasi: hollowed pale green zucchini sections stuffed with minced meat and rice, standing upright in a reddish tomato broth in a shallow pot, sprinkled with chopped dill",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-karnabahar-yemegi",
+  "sahne": "Turkish cauliflower stew: tender pale cauliflower florets in a red tomato and pepper paste sauce with browned minced meat, served in a shallow bowl, red pepper flakes on top",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-lahana-sarma",
+  "sahne": "Turkish lahana sarmasi: pale green cabbage leaf rolls stuffed with minced meat and rice, packed side by side in a shallow pan with red tomato sauce, drizzled with butter and dried mint",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-taze-kabak",
+  "sahne": "Turkish zucchini stew: half-moon slices of tender pale green zucchini in a tomato and minced meat sauce, sprinkled with fresh chopped dill, in a shallow bowl, bread on the side",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "zeytinyagli-biber-dolmasi",
+  "sahne": "Turkish olive oil stuffed peppers: small pale green peppers filled with glossy rice speckled with pine nuts, dark currants and cinnamon, served cold on a plate with lemon wedges",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-sebzeli-turlu",
+  "sahne": "Turkish turlu: a mixed summer vegetable stew of eggplant cubes, zucchini, cut green beans, potato and carrot in a light tomato sauce glistening with olive oil, in a shallow bowl",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-kereviz",
+  "sahne": "Turkish olive oil celeriac: thick round slices of pale celeriac with carrot cubes and potato in a light orange-tinted sauce, garnished with fresh dill, served cold on a plate",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "patlican-silkme",
+  "sahne": "Turkish patlican silkme: chunks of soft eggplant with plenty of sliced onion, tomato, long green pepper and garlic in a glossy tomato sauce, in a shallow pan",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "sarimsakli-brokoli-sote",
+  "sahne": "Garlicky sauteed broccoli: bright green florets tossed with golden garlic slices and red pepper flakes, glistening with olive oil, on a plate with a lemon wedge",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-semizotu",
+  "sahne": "Turkish purslane stew: tender green purslane leaves and stems cooked with a little rice in a light tomato and onion sauce, in a bowl, with a spoonful of garlic yogurt beside it",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-bakla",
+  "sahne": "Turkish olive oil fava beans: whole young green fava pods cut into pieces and cooked soft in a light olive oil sauce, generously topped with chopped dill, a dollop of garlic yogurt on the side, on a plate",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "domatesli-bulgur-pilavi",
+  "sahne": "Turkish tomato bulgur pilaf: fluffy coarse bulgur grains tinted bright red with fresh tomato and tomato paste, with bits of green pepper, mounded on a plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "sebzeli-bulgur-pilavi",
+  "sahne": "Turkish vegetable bulgur pilaf: fluffy coarse bulgur grains tinted reddish with tomato paste, studded with small diced orange carrot, green zucchini and red pepper, served in a bowl with a spoon of plain yogurt on the side",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "ic-pilav",
+  "sahne": "Turkish ic pilav: buttery rice studded with toasted pine nuts, dark currants and small cubes of fried lamb liver, dusted with cinnamon, mounded on a plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "nohutlu-pilav",
+  "sahne": "Turkish nohutlu pilav: glossy buttery long-grain white rice with separate grains and whole golden chickpeas mixed through, shaped into a neat dome on a plate, sprinkled with cracked black pepper",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "mercimekli-bulgur-pilavi",
+  "sahne": "Turkish green lentil bulgur pilaf in mujaddara style: brown bulgur and green lentils topped with a generous pile of dark caramelized fried onions, on a plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "firik-pilavi",
+  "sahne": "Turkish firik pilavi: smoky greenish-brown cracked freekeh grains with whole chickpeas, lightly tinted with tomato paste and red pepper flakes, topped with plenty of chopped parsley, mounded on a plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "ozbek-pilavi",
+  "sahne": "Uzbek pilaf: golden rice layered with julienned orange carrots and tender beef cubes, crowned with a whole cooked head of garlic, on a large plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "barbunya-pilaki",
+  "sahne": "Turkish barbunya pilaki: speckled pink borlotti beans with carrot and potato cubes in a red olive oil tomato sauce, served cold in a bowl with chopped parsley and a lemon wedge",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "salcali-nohut",
+  "sahne": "Turkish chickpea stew: plump chickpeas in a thick glossy red tomato and pepper paste sauce, in a bowl with a side of white rice pilaf",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "yesil-mercimek-yemegi",
+  "sahne": "Turkish green lentil stew: brown-green lentils with small cubes of orange carrot and potato in a thick reddish tomato sauce, served in a deep bowl and sprinkled with red pepper flakes",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "meyhane-pilavi",
+  "sahne": "Turkish meyhane pilavi: spicy red bulgur with green lentils, chopped green pepper and onion, dusted with dried mint and red pepper flakes, mounded on a plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "su-boregi",
+  "sahne": "Turkish su boregi: a square slice of many soft boiled pastry layers with a white cheese and parsley filling, a golden buttery top, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kiymali-pide",
+  "sahne": "Turkish kiymali pide: a long boat-shaped flatbread with folded golden edges filled with juicy minced meat, tomato and pepper, cut into strips, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kasarli-pide",
+  "sahne": "Turkish kasarli pide: a long boat-shaped flatbread with rolled golden crust edges, filled with bubbling melted golden kasar cheese, brushed with glossy butter and cut into slices on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ev-usulu-lahmacun",
+  "sahne": "Turkish lahmacun: a very thin round crispy flatbread covered with a thin layer of spiced red minced meat, served with lemon wedges and parsley on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "manti",
+  "sahne": "Turkish manti: tiny meat-filled dumplings smothered in white garlic yogurt, drizzled with red pepper butter and sprinkled with dried mint and sumac, in a shallow bowl",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "evde-simit",
+  "sahne": "Turkish simit: ring-shaped breads with a dark golden molasses-glazed crust, thickly coated in toasted sesame seeds, a few stacked on a wooden board with one broken open to show the soft white inside",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "pacanga-boregi",
+  "sahne": "Turkish pacanga boregi: crispy golden fried phyllo pastry rolls cut diagonally to show red-edged pastirma cured beef, stretchy melted kasar cheese, green pepper and tomato inside, arranged on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "cig-borek",
+  "sahne": "Turkish cig borek: large thin half-moon pastries fried crisp with a blistered pale-golden surface and crimped edges, one cut open to show the juicy minced meat and onion filling, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ev-usulu-katmer",
+  "sahne": "Turkish sugar katmer: a flaky golden layered flatbread folded into a square, glistening with butter and sprinkled with sugar, cut into pieces on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "patatesli-tepsi-boregi",
+  "sahne": "Turkish potato tray borek: a square slice of many soft phyllo layers with a spiced mashed potato and onion filling between them, a golden-brown egg-washed top, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "puf-boregi",
+  "sahne": "Turkish puf boregi: puffy golden fried half-moon pastries ballooned up and blistered, one torn open to show white cheese and parsley filling, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "hashasli-corek",
+  "sahne": "Turkish hashasli corek: a golden swirled bun with dark grey poppy seed paste spiraling through the layers, cut to show the swirl, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "misir-ekmegi",
+  "sahne": "Turkish Black Sea cornbread: a thick round of dense golden yellow cornbread with a cracked, deeply browned top, cut into wedges on a wooden board to show the coarse yellow crumb",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "dereotlu-peynirli-muska-boregi",
+  "sahne": "Turkish muska boregi: small crisp golden triangle-shaped phyllo pastries piled on a plate, one broken in half to show a white cheese filling flecked with green dill",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kaygana-otlu",
+  "sahne": "Turkish herb kaygana: a thick fluffy golden egg pancake flecked throughout with chopped green parsley, dill and green onion, puffed up and lightly browned, served folded in a small black pan",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "pastirmali-sahanda-yumurta",
+  "sahne": "Turkish pastirmali yumurta: two sunny-side-up eggs with bright yolks over thin slices of pastirma cured beef with red spice-paste edges, in a small copper pan glistening with butter",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "cilbir-klasik",
+  "sahne": "Turkish cilbir: two poached eggs on a bed of white garlic yogurt, drizzled with red pepper butter, in a shallow bowl, bread on the side",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "acuka",
+  "sahne": "Turkish acuka: a thick red spread of walnuts and pepper paste with visible walnut bits, in a small bowl drizzled with olive oil, toasted bread beside",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "cilek-receli",
+  "sahne": "Turkish strawberry jam: whole glossy deep red strawberries suspended in thick translucent red syrup in a small glass bowl, a spoon resting in it and a slice of bread beside",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "kayisi-receli",
+  "sahne": "Turkish apricot jam: chunky golden-orange apricot halves and pieces in glossy amber syrup in a small glass bowl, a spoon resting in it and a slice of toast beside",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "kahvaltilik-patates-kavurmasi",
+  "sahne": "Turkish breakfast potatoes: small cubes of potato pan-fried in butter until crisp and golden on the outside, tossed with dried thyme and red pepper flakes, served in a black skillet",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "peynirli-sahanda-yumurta",
+  "sahne": "Turkish peynirli yumurta: two sunny-side-up eggs over slices of soft melted white brined cheese in a small black pan with sizzling butter, sprinkled with black pepper and red pepper flakes",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "kiymali-besamelli-firin-makarna",
+  "sahne": "Turkish baked pasta: a square slice cut from a tray, showing layers of tubular pasta, reddish minced meat sauce and creamy white bechamel, topped with a browned crust of melted kasar cheese, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "yogurtlu-kiymali-makarna",
+  "sahne": "Turkish yogurt pasta: short pasta covered with a thick layer of white garlic yogurt, topped with a spoon of red tomato minced meat sauce and a drizzle of red pepper butter, in a shallow bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tereyagli-peynirli-eriste",
+  "sahne": "Turkish eriste: flat homemade egg noodles glossy with browned butter, topped with crumbled white cheese and coarsely crushed walnuts and a little black pepper, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "domates-soslu-kiymali-makarna",
+  "sahne": "A shallow bowl of spaghetti topped with a chunky red sauce of fresh grated tomato and browned minced meat, flecked with dried thyme, a few fresh thyme leaves on top",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sebzeli-firin-makarna",
+  "sahne": "Vegetable pasta bake: penne with sauteed zucchini, red pepper and mushrooms in a creamy milk and egg sauce, covered with a golden bubbling crust of melted kasar cheese, in a rectangular baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "haydari",
+  "sahne": "Turkish haydari: a thick, spreadable white strained yogurt dip with garlic, shaped in a small bowl, topped with a swirl of butter sizzled with dried mint and a walnut half, olive oil drizzled around the edge",
+  "kategori": "salata"
+ },
+ {
+  "slug": "acili-ezme",
+  "sahne": "Turkish acili ezme: a very finely knife-chopped bright red salsa of tomato, green chili pepper, onion and parsley, glossy with pomegranate molasses and olive oil, heaped in a small shallow bowl with a few parsley leaves on top",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kabak-mucveri",
+  "sahne": "Turkish kabak mucveri: golden-brown crispy fritters of grated green zucchini flecked with dill, green onion and white cheese, piled on a plate with a small bowl of thick white yogurt beside them",
+  "kategori": "salata"
+ },
+ {
+  "slug": "yogurtlu-semizotu-mezesi",
+  "sahne": "Turkish purslane yogurt meze: raw fleshy green purslane leaves folded into thick white garlic strained yogurt, drizzled with olive oil, red pepper flakes and dried mint, in a small shallow bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "rus-salatasi",
+  "sahne": "Russian salad: small diced potato and carrot, green peas and chopped gherkins bound in creamy white mayonnaise and yogurt, mounded in a bowl and garnished with gherkin slices and a few peas on top",
+  "kategori": "salata"
+ },
+ {
+  "slug": "mercimek-koftesi",
+  "sahne": "Turkish mercimek koftesi: small orange-red oval patties of red lentil and fine bulgur, each pressed with finger marks and flecked with green onion, served on crisp lettuce leaves on a plate with lemon wedges",
+  "kategori": "salata"
+ },
+ {
+  "slug": "saksuka",
+  "sahne": "Turkish saksuka: cubes of fried golden-brown eggplant and green pepper coated in a garlicky chunky red tomato sauce, served cold in a shallow bowl with a few parsley leaves",
+  "kategori": "salata"
+ },
+ {
+  "slug": "havuc-tarator",
+  "sahne": "Turkish carrot tarator: finely grated orange carrots softened in olive oil and folded into thick white garlic yogurt, shaped into a mound in a small bowl and topped with chopped walnuts and a drizzle of olive oil",
+  "kategori": "salata"
+ },
+ {
+  "slug": "cacik",
+  "sahne": "Turkish cacik: a bowl of chilled thinned white yogurt with finely diced cucumber, sprinkled with dried mint and drizzled with olive oil, a couple of ice cubes floating on top",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kozlenmis-patlican-salatasi",
+  "sahne": "Turkish smoked eggplant salad: charred and chopped smoky light-brown eggplant pulp mixed with chopped roasted green peppers, garlic, lemon and olive oil, topped with parsley, in a shallow bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "mevsim-salatasi",
+  "sahne": "A Turkish seasonal green salad: finely shredded lettuce and arugula with tomato wedges, cucumber slices, grated orange carrot and sliced green onion, dressed with olive oil and lemon, in a wide bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "nohut-salatasi",
+  "sahne": "A chickpea salad of whole chickpeas with diced red tomato, cucumber, red onion and chopped parsley, dusted with deep red sumac and dressed with lemon and olive oil, in a bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kazandibi",
+  "sahne": "Turkish kazandibi: a rectangular piece of creamy white milk pudding with a caramelized dark brown burnt top, rolled into a log so the caramel side faces up, on a plate with a light dusting of cinnamon",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "irmikli-muhallebi",
+  "sahne": "Turkish semolina milk pudding: a creamy off-white pudding with a slightly grainy texture in a bowl, its smooth top generously covered with shredded white coconut",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "gullac",
+  "sahne": "Turkish gullac: a square slice of translucent paper-thin starch sheets soaked in milk and layered with ground walnuts, topped with red pomegranate seeds and crushed green pistachio, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "profiterol",
+  "sahne": "Profiteroles: small golden choux puffs filled with vanilla cream, piled in a bowl and covered with glossy pourable dark chocolate sauce that pools around them",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "keskul",
+  "sahne": "Turkish keskul: a pale ivory almond milk pudding with a smooth surface in a bowl, garnished with shredded white coconut, chopped bright green pistachio and a few sliced almonds",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "supangle",
+  "sahne": "Turkish supangle: a bowl of dark glossy chocolate pudding with a smooth surface, topped with chopped toasted hazelnuts and a few curls of dark chocolate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tavukgogsu",
+  "sahne": "Turkish tavukgogsu: a square of firm white milk pudding with a fine stringy fibrous texture visible at the cut edges, dusted with brown cinnamon, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "sakizli-muhallebi",
+  "sahne": "Turkish mastic milk pudding: a smooth glossy white muhallebi set in a small bowl, its surface perfectly flat, garnished in the center with a mound of finely ground bright green pistachio",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "trilece",
+  "sahne": "Turkish trilece: a square of light sponge cake soaked through with milk, sitting in a thin pool of milk, topped with a layer of glossy amber caramel, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "ev-baklavasi",
+  "sahne": "Turkish baklava: square slices of golden flaky layered pastry soaked in syrup, cut to show a thick walnut filling, glistening on top, arranged on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tulumba-tatlisi",
+  "sahne": "Turkish tulumba tatlisi: short ridged golden fried dough fingers glistening with syrup, crisp outside with spongy inside visible where one is cut, piled on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kunefe",
+  "sahne": "Turkish kunefe: a round of crispy golden shredded kadayif pastry, one wedge pulled to show stretchy melted white cheese, soaked in syrup and topped with ground green pistachio and a spoon of clotted cream, in a small copper pan",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "lokma-tatlisi",
+  "sahne": "Turkish lokma: small round golden fried dough balls with crisp irregular surfaces, glistening with syrup, piled high on a plate, one torn open to show an airy inside",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "vezir-parmagi",
+  "sahne": "Turkish vezir parmagi: golden finger-shaped fried pastries about thumb length, glistening with syrup, arranged in a row on a plate and sprinkled with ground green pistachio",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "hanim-gobegi",
+  "sahne": "Turkish hanim gobegi: round golden fried pastries with a small dimple pressed in the center, soaked in syrup, arranged on a plate, each dimple holding a pinch of ground pistachio",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "fistikli-burma-kadayif",
+  "sahne": "Turkish burma kadayif: golden crisp rolls of twisted shredded pastry stuffed with bright green pistachio, cut into short pieces to show the green center, glistening with syrup, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "acibadem-kurabiyesi",
+  "sahne": "Turkish acibadem kurabiyesi: small domed almond cookies with a crackled pale golden surface and a slightly chewy look, each topped with a whole blanched almond, arranged in rows on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "ayva-tatlisi",
+  "sahne": "Turkish quince dessert: two quince halves poached to a deep ruby red in thick syrup, the hollows topped with white clotted cream and ground pistachio, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kuru-kayisi-kompostosu",
+  "sahne": "Turkish dried apricot compote: plump soft orange dried apricots floating in a clear amber syrup with whole cloves and a lemon slice, in a glass bowl",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "mozaik-pasta",
+  "sahne": "Turkish mozaik pasta: a slice of dark cocoa no-bake cake with pale broken biscuit pieces and walnuts forming a mosaic pattern on the cut face, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "mutancana",
+  "sahne": "Turkish mutancana: tender lamb cubes in a glossy dark brown honey sauce with plump prunes, dried apricots and raisins, in a shallow copper pan with a light dusting of cinnamon",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "mahmudiye",
+  "sahne": "Turkish mahmudiye: tender chicken breast pieces in a light golden honey and butter sauce with plump dried apricots, whole almonds and dark currants, served in a shallow copper pan",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "nirbac",
+  "sahne": "Turkish nirbac: tender beef cubes with orange carrot rounds in a glossy sweet-sour brown sauce, dotted with dark currants and dusted with cinnamon, served in a shallow copper bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "badem-corbasi",
+  "sahne": "Turkish almond soup: a bowl of silky cream-colored almond and rice soup with a smooth surface, garnished with toasted sliced almonds and a pinch of black pepper",
+  "kategori": "corba"
+ },
+ {
+  "slug": "perde-pilavi",
+  "sahne": "Turkish perde pilavi: a dome-shaped pilaf encased in a golden-brown baked dough crust, one wedge cut out to reveal buttery rice with shredded chicken, almonds and currants, on a plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "patlicanli-osmanli-pilavi",
+  "sahne": "Turkish eggplant pilaf: buttery long-grain rice mixed with cubes of fried golden-brown eggplant, toasted pine nuts and dark currants, dusted with cinnamon, mounded on a plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "kavun-dolmasi",
+  "sahne": "Turkish kavun dolmasi: a whole round melon hollowed out and stuffed with spiced rice, minced meat, almonds and currants, the lid lifted off to show the filling, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "visneli-yaprak-sarma",
+  "sahne": "Turkish visneli yaprak sarma: small tight rolls of dark green grape leaves stuffed with rice, pine nuts and currants, arranged in a shallow pan with dark red sour cherries tucked between them",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "piruhi",
+  "sahne": "Turkish piruhi: small boiled square dumplings filled with white curd cheese and parsley, glistening with melted butter and topped with chopped parsley, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "yalanci-dolma",
+  "sahne": "Turkish yalanci sogan dolmasi: translucent onion layers stuffed with rice, pine nuts and currants, rolled and arranged in a circle on a plate with lemon wedges",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sogan-yahnisi",
+  "sahne": "Turkish sogan yahnisi: tender beef cubes with plenty of whole small peeled pearl onions in a glossy reddish sweet-sour sauce with whole cloves, served in a terracotta casserole",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sebzeli-saray-guveci",
+  "sahne": "Turkish palace guvec: beef cubes with eggplant, zucchini, cut green beans, carrot and potato in a light tomato sauce, freshly baked in a terracotta casserole",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuklu-safranli-pilav",
+  "sahne": "Turkish saffron chicken pilaf: bright golden yellow saffron rice with separate grains, mounded on a plate and topped with shredded chicken breast, toasted almonds and dark currants",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "zerde",
+  "sahne": "Turkish zerde: a bright saffron-yellow translucent rice pudding with soft rice grains in a bowl, garnished with dark currants, chopped green pistachio and red pomegranate seeds",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "elmasiye",
+  "sahne": "Turkish elmasiye: a clear jewel-like ruby-red sour cherry jelly unmolded in a dome on a plate, glistening and translucent so light passes through it, with a few fresh sour cherries beside it",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "saray-lokmasi",
+  "sahne": "Turkish saray lokmasi: small golden fried yeast dough rings with crisp bubbly surfaces, glistening with honey syrup, piled on a plate, one broken open to show the airy inside",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "asure-saray",
+  "sahne": "Turkish asure: a bowl of thick pudding with plump wheat berries, chickpeas and white beans, topped with chopped dried apricots, figs, raisins, red pomegranate seeds and walnuts",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "gul-sulu-muhallebi",
+  "sahne": "Turkish rose water pudding: a smooth translucent pale white pudding set in a bowl, topped with ground green pistachio and a few dried pink rose petals",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kaygana-saray",
+  "sahne": "Turkish honey kaygana: thin golden egg and milk pancakes with lacy browned edges, folded into quarters on a plate, drizzled with amber honey and scattered with chopped walnuts",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "hosmerim",
+  "sahne": "Turkish hosmerim: a soft pale golden pudding of fresh curd cheese and semolina in a small bowl, glossy with syrup and topped with ground green pistachio",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "ayva-receli",
+  "sahne": "Turkish quince jam: thin strands of pinkish-amber quince in a thick glossy translucent syrup with a whole clove, in a small glass bowl with a spoon and a slice of bread beside",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "badem-ezmesi",
+  "sahne": "Turkish badem ezmesi: small smooth ivory-white almond marzipan pieces shaped into flat rounds, each pressed with a green pistachio half on top, arranged in rows on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "safranli-irmik-tatlisi",
+  "sahne": "Turkish saffron semolina pudding: a golden-yellow creamy semolina pudding with a soft grainy texture in a bowl, topped with toasted sliced almonds and a light dusting of cinnamon",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cevizli-sucuk",
+  "sahne": "Turkish cevizli sucuk: long ropes of walnut halves strung together and coated in a chewy dark brown grape molasses paste, sliced into rounds to show the walnuts, on a wooden board",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kabak-receli",
+  "sahne": "Turkish pumpkin jam: bright orange translucent cubes of pumpkin in thick amber syrup with whole cloves, in a small glass bowl with a spoon, a slice of bread beside it",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "klasik-turk-kahvesi",
+  "sahne": "Turkish coffee: a small white porcelain cup of dark coffee with a thick velvety brown foam on top, on a saucer, beside a small glass of water and a piece of Turkish delight",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "damla-sakizli-turk-kahvesi",
+  "sahne": "Turkish mastic coffee: a small porcelain cup of dark coffee with thick brown foam, on a saucer, a few small translucent pale yellow mastic resin tears scattered beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "sutlu-turk-kahvesi",
+  "sahne": "Turkish milk coffee: a small porcelain cup of creamy light-brown coffee with a pale velvety foam top, on a saucer, a piece of Turkish delight beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "dibek-tarzi-kahve",
+  "sahne": "Turkish dibek coffee: a stoneware cup of thick, light-brown coffee with a creamy speckled foam top, on a saucer, a glass of water beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "salep",
+  "sahne": "Turkish salep: a mug of thick, creamy white hot milk drink with a smooth surface, generously dusted with cinnamon, a cinnamon stick beside it on the saucer",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "tarcinli-kis-cayi",
+  "sahne": "A glass mug of golden-amber linden tea with dried linden flowers, ginger slices and a cinnamon stick, a small spoon of honey resting on the saucer",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "kusburnu-cayi",
+  "sahne": "Turkish rosehip tea: a tulip-shaped Turkish tea glass of deep coral-red translucent tea on a small saucer, a few dried red rosehips and a spoon of honey scattered beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "sicak-nane-limon",
+  "sahne": "Hot mint lemon tea: a clear glass cup of pale golden steaming tea with fresh bright green mint leaves and a thin lemon slice floating inside, on a saucer with a mint sprig",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "buzlu-sutlu-soguk-kahve",
+  "sahne": "Iced milk coffee: a tall clear glass filled with ice cubes, dark coffee on top swirling down into white cold milk in visible layers, a paper straw standing in it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "soguk-demleme-kahve",
+  "sahne": "Cold brew coffee: a tall clear glass of dark amber coffee poured over large clear ice cubes, condensation on the glass, a small glass carafe of cold brew beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "ev-limonatasi",
+  "sahne": "Homemade lemonade: a tall glass of cloudy pale-yellow lemonade with ice cubes and thin lemon slices, condensation on the glass, a glass pitcher of the same lemonade beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "naneli-limonata",
+  "sahne": "Mint lemonade: a tall glass of pale green lemonade with crushed fresh mint leaves suspended inside, lemon slices and ice cubes, a mint sprig on top, condensation on the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "cilekli-limonata",
+  "sahne": "Strawberry lemonade: a tall glass of bright pink lemonade with ice cubes, thin lemon slices and fresh strawberry halves floating inside, a whole strawberry on the rim",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "portakalli-kis-serbeti",
+  "sahne": "Warm Turkish orange serbet: a clear glass cup of hot translucent amber-orange drink with a floating orange slice, a cinnamon stick and whole cloves, on a saucer with an orange half beside",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "karalahana-sarmasi",
+  "sahne": "Turkish karalahana sarmasi: dark green collard leaf rolls stuffed with minced meat and rice, packed side by side in a shallow pan with a reddish tomato broth",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "karalahana-diblesi",
+  "sahne": "Turkish karalahana diblesi: finely chopped dark green collard greens cooked with rice and onion, glistening with olive oil and sprinkled with red pepper flakes, in a bowl",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "taze-fasulye-diblesi",
+  "sahne": "Turkish taze fasulye diblesi: short cut pieces of green beans cooked with rice, onion and diced tomato in a light olive oil sauce with little liquid, served in a shallow bowl",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "hamsili-pilav",
+  "sahne": "Turkish hamsili pilav: a dome of rice pilaf encased in overlapping silver anchovies baked golden, cut open to show the rice with pine nuts and currants, on a plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "hamsi-bugulama",
+  "sahne": "Turkish hamsi bugulama: small silver anchovies arranged in neat rows over sliced tomatoes and long green peppers in a shallow pan, garnished with lemon slices and chopped parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "hamsili-misir-ekmegi",
+  "sahne": "Turkish anchovy cornbread: a thick wedge of golden yellow cornbread with whole anchovies baked inside, flecked with green onion and parsley, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "laz-boregi",
+  "sahne": "Turkish laz boregi: a square slice of layered golden phyllo filled with thick creamy custard, glistening with syrup and sprinkled with a pinch of black pepper, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "isirgan-corbasi",
+  "sahne": "Turkish nettle soup: a bowl of thick deep green nettle soup with a velvety cornmeal texture, a swirl of melted butter on top and a pinch of black pepper, cornbread on the side",
+  "kategori": "corba"
+ },
+ {
+  "slug": "pazi-sarmasi",
+  "sahne": "Turkish pazi sarmasi: chard leaf rolls stuffed with minced meat and rice, arranged on a plate with a small bowl of white yogurt beside them",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "pazili-misir-yemegi",
+  "sahne": "Turkish chard and corn stew: chopped dark green chard leaves with bright yellow corn kernels in a light olive oil sauce, in a shallow bowl",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "taze-misir-haslama",
+  "sahne": "Boiled corn on the cob: three plump golden yellow ears of fresh corn with shiny kernels, glistening with melted butter and a pinch of salt flakes, on a plate",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "keskek-dugun-usulu",
+  "sahne": "Turkish keskek: a thick, creamy beige porridge of pounded wheat with fine shreds of meat throughout, topped with a pool of sizzling red pepper butter, served in a deep bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "izmir-boyozu",
+  "sahne": "Turkish boyoz from Izmir: round flaky golden pastries with visible spiral layers on top and crisp edges, served on a plate with a halved hard-boiled egg and a few black olives",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ev-usulu-kumru",
+  "sahne": "Turkish kumru: a soft sesame-crusted sandwich roll filled with grilled sucuk sausage slices, stretchy melted kasar cheese, tomato and roasted green pepper, cut in half on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "yumurtali-ot-kavurmasi",
+  "sahne": "Turkish ot kavurmasi: sauteed dark green nettles and chard with soft onions, mixed with softly scrambled yellow eggs, sprinkled with red pepper flakes, served in a small copper pan",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ege-usulu-enginar-dolmasi",
+  "sahne": "Turkish artichoke dolma: pale green artichoke bottoms heaped with glossy rice, pine nuts and currants, topped with chopped dill and mint, arranged in a shallow pan with lemon slices",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "naneli-sakiz-kabagi-sote",
+  "sahne": "Turkish zucchini saute: pale green zucchini rounds seared with garlic, lightly browned and sprinkled with dried mint and red pepper flakes, served on a plate with a dollop of thick strained yogurt",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "sebzeli-levrek-bugulama",
+  "sahne": "Turkish sea bass bugulama: white sea bass fillets steamed on a bed of sliced tomatoes, long green peppers and onions in a shallow pan, garnished with lemon slices and chopped parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "pazili-ege-boregi",
+  "sahne": "Turkish chard borek: a square slice of many phyllo layers with a filling of chopped dark green chard and crumbled white curd cheese, golden-brown crisp top, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "lor-peynirli-ege-salatasi",
+  "sahne": "Aegean salad: peppery arugula, tomato wedges, cucumber slices and black olives topped with soft crumbled white lor cheese and fresh mint leaves, drizzled with olive oil, in a wide bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "cevizli-kuru-incir-tatlisi",
+  "sahne": "Turkish stuffed dried figs: plump brown dried figs split and filled with walnut halves, poached in a light glossy syrup with a cinnamon stick, arranged on a plate with syrup pooled around",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "zeytinli-ege-keki",
+  "sahne": "Turkish savory olive cake: a golden loaf cake sliced on a wooden board, the crumb studded with black olive pieces, white cheese cubes and green flecks of thyme",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ege-usulu-domates-dolmasi",
+  "sahne": "Turkish tomato dolma: ripe red whole tomatoes hollowed and stuffed with herbed rice, pine nuts and currants, each topped with its own tomato cap, served cold on a plate with fresh mint",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "yalanci-sogus-durum",
+  "sahne": "Turkish sogus durum: a thin lavash wrap rolled tightly with tomato, red onion, parsley and sumac, cut in half to show the filling, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "icli-kofte-haslama",
+  "sahne": "Turkish boiled icli kofte: oval bulgur shells with pointed ends and a smooth pale-brown surface, one halved to show spiced minced meat and walnut filling, on a plate with lemon wedges",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etsiz-cig-kofte",
+  "sahne": "Turkish meatless cig kofte: deep red finger-pressed oval patties of fine bulgur kneaded with isot pepper and spices, served on crisp lettuce leaves with lemon wedges and fresh mint",
+  "kategori": "salata"
+ },
+ {
+  "slug": "beyran-corbasi",
+  "sahne": "Turkish beyran soup: a deep bowl of spicy red broth with tender shredded lamb and rice, drizzled with red pepper butter and garlic, served with a lemon wedge on the side",
+  "kategori": "corba"
+ },
+ {
+  "slug": "anali-kizli",
+  "sahne": "Turkish anali kizli: a bowl of tangy red tomato broth with large stuffed bulgur meatballs and tiny plain bulgur balls, with chickpeas, sprinkled with dried mint",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "yuvalama",
+  "sahne": "Turkish yuvalama: a bowl of creamy white yogurt soup with tiny round rice and bulgur dumplings, meat cubes and chickpeas, drizzled with dried mint butter",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "antep-patlican-kebabi",
+  "sahne": "Turkish Antep eggplant kebab (patlican kebabi): alternating thick rounds of skin-on eggplant and flat spiced minced beef patties lined up in rows on a round metal baking tray, glossy with red pepper paste juices, with blistered roasted tomatoes and long green peppers alongside",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "urfa-tepsi-kebabi",
+  "sahne": "Turkish Urfa tray kebab (tepsi kebabi): a thin layer of spiced minced meat pressed flat across a round metal tray and cut into wedges, baked deep red-brown, topped with potato slices, tomato halves and green peppers, with parsley and sliced onion",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "eksili-ufak-kofte",
+  "sahne": "Turkish eksili ufak kofte: a bowl of tiny hazelnut-sized round bulgur and meat dumplings floating in a thin, glossy brick-red broth of pepper paste and pomegranate molasses, sprinkled with dried mint and a few parsley leaves",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "adana-bicak-arasi-ezme",
+  "sahne": "Turkish knife-chopped ezme salad: very finely minced tomato, green chili pepper, red onion and parsley mixed into a coarse bright red relish, glossy with olive oil and pomegranate molasses, mounded in a small shallow bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "mardin-sembusek",
+  "sahne": "Turkish Mardin sembusek: thin half-moon flatbreads folded over a spiced red minced meat filling and pan-cooked with light brown spots, stacked on a plate, one cut in half to show the reddish meat inside",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "fistikli-sillik",
+  "sahne": "Turkish sillik dessert from Antep: thin pale crepes folded and layered in a tray, soaked in clear syrup and thickly covered with bright green ground pistachio, a neat square portion served on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "antep-peynir-helvasi",
+  "sahne": "Turkish Antep cheese halva (peynir helvasi): warm pale golden semolina and fresh unsalted cheese pudding with a stretchy, stringy texture, mounded on a small copper plate and topped with crushed bright green pistachios",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "sumakli-tepsi-koftesi",
+  "sahne": "Turkish tray kofte: one large flat spiced meat patty baked across a round tray and cut into wedges, deep reddish brown, served with a sumac-dusted red onion and parsley salad and folded thin lavash flatbread",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kayseri-yaglamasi",
+  "sahne": "Turkish Kayseri yaglamasi: a tall stack of thin round flatbreads layered with tomato-red minced meat sauce and white garlic yogurt, cut into wedges like a cake on a round tray, one wedge pulled out to show the layers",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "testi-kebabi",
+  "sahne": "Turkish testi kebab: a small terracotta jug-shaped pot cracked open at the neck beside a plate of tender beef cubes, potato, tomato and green pepper in a rich red sauce, with plain rice pilaf",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "konya-etli-ekmek",
+  "sahne": "Turkish Konya etli ekmek: a very long, thin, crisp flatbread covered edge to edge with a thin layer of spiced minced meat, chopped tomato and green pepper, cut crosswise into strips on a long wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ankara-tava",
+  "sahne": "Turkish Ankara tava: buttery rice pilaf with toasted orzo baked in a shallow round pan until golden on top, crowned with tender braised lamb shank pieces on the bone, a portion served on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "nevzine",
+  "sahne": "Turkish Kayseri nevzine: diamond-shaped pieces of crumbly golden yogurt pastry soaked in syrup, each topped with chopped walnuts, glossy and lightly browned, arranged in neat rows on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "konya-firin-kebabi",
+  "sahne": "Turkish Konya oven kebab (firin kebabi): slow-roasted lamb shank pieces with crisp brown skin, meat falling off the bone, laid on a thin flat pide bread with a small pile of sliced raw onion and a lemon wedge",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "yag-mantisi",
+  "sahne": "Turkish Kayseri fried manti (yag mantisi): tiny meat-filled dumplings fried golden and crunchy, piled in a shallow bowl, topped with white garlic yogurt and drizzled with red pepper butter",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "hibes",
+  "sahne": "Turkish Antalya hibes: thick cream-colored tahini and lemon spread swirled in a small shallow bowl, dusted with cumin, sweet paprika and red pepper flakes, drizzled with olive oil, with torn bread pieces on the side",
+  "kategori": "salata"
+ },
+ {
+  "slug": "cezerye",
+  "sahne": "Turkish Mersin cezerye: chewy translucent orange carrot confection cut into small rectangular bars, studded with walnut pieces and coated in white shredded coconut, arranged in rows on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "sicak-humus",
+  "sahne": "Turkish warm baked hummus with pastirma: a shallow copper pan of creamy beige hummus bubbling at the edges, topped with thin slices of cured beef pastirma crisped in sizzling butter, with flatbread on the side",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "ev-usulu-iskender",
+  "sahne": "Turkish homemade iskender kebab: thin slices of seared beef laid over cubes of flatbread, soaked in red tomato sauce and hot browned butter, with a mound of thick white yogurt and a roasted green pepper on the plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "pasa-koftesi",
+  "sahne": "Turkish pasa kofte: round meatballs nestled in a bed of mashed potato, covered with red tomato sauce and melted bubbly golden kashar cheese, baked in an oval ceramic baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tokat-kebabi",
+  "sahne": "Turkish Tokat kebab: roasted lamb pieces, thick eggplant slices, potato rounds, tomatoes, green peppers and whole unpeeled garlic cloves arranged together on a round metal tray, glistening with juices, with thin lavash",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kaburga-dolmasi",
+  "sahne": "Turkish kaburga dolmasi: a roasted rack of lamb ribs stuffed with spiced rice pilaf, glossy brown, sliced between the ribs to reveal rice with minced meat and almonds, on a serving platter",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "akcaabat-koftesi",
+  "sahne": "Turkish Akcaabat kofte: small slim finger-shaped grilled meatballs with char marks lined up on a plate, beside a white bean piyaz salad with onion and parsley and a few roasted green peppers",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "edirne-tava-cigeri",
+  "sahne": "Turkish Edirne fried liver (tava cigeri): paper-thin slices of beef liver fried crisp and brown, fanned out on a plate with a few whole fried dried red chilies, red onion slices and tomato wedges",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tekirdag-koftesi",
+  "sahne": "Turkish Tekirdag kofte: small flat oval meatballs, soft and evenly browned, arranged on a plate next to a white bean piyaz salad with red onion and a whole pickled green hot pepper",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "inegol-koftesi",
+  "sahne": "Turkish Inegol kofte: short, thick, plump cylindrical meatballs with dark grill marks, lined up on a plate with grilled long green peppers and halved grilled tomatoes",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "harput-koftesi",
+  "sahne": "Turkish Harput kofte: large round bulgur and meat balls simmered with chickpeas in a thin red pepper paste broth, served in a deep bowl, topped with dried mint and a few fresh basil leaves",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sinop-mantisi",
+  "sahne": "Turkish Sinop manti: small square open-topped dumplings showing the minced meat filling in the center, arranged on a plate, drizzled with sizzling butter and scattered with crushed walnuts, no yogurt",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "bursa-cantik",
+  "sahne": "Turkish Bursa cantik: small round pides with thick, curled-up golden edges, filled with minced meat, onion and chopped tomato, two of them on a wooden board, one cut to show the filling",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kabak-cicegi-dolmasi",
+  "sahne": "Turkish stuffed zucchini blossoms: delicate yellow-orange squash flowers filled with herbed rice and twisted closed at the tips, arranged in rows on a plate, glossy with olive oil, with lemon wedges and dill",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "sevketi-bostan",
+  "sahne": "Turkish sevketi bostan: peeled pale ivory thistle root stalks cut into finger-length pieces, braised with tender lamb chunks in a glossy lemon and egg sauce, sprinkled with fresh dill, in a shallow terracotta dish",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "ebegumeci-yemegi",
+  "sahne": "Turkish mallow stew (ebegumeci yemegi): dark green chopped mallow leaves cooked with bulgur and red pepper paste into a thick reddish-green dish, served in a bowl with a spoonful of yogurt on the side",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "van-murtuga",
+  "sahne": "Turkish Van murtuga: flour toasted golden in butter and scrambled with eggs into a coarse, crumbly, glossy yellow scramble, in a small black pan, sprinkled with red pepper flakes, with a piece of bread",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "pastirmali-kuru-fasulye",
+  "sahne": "Turkish white bean stew with pastirma: tender white beans in a buttery red tomato sauce, topped with slices of cured beef pastirma with a red spice crust, in a terracotta bowl, with rice on the side",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "kabune-pilavi",
+  "sahne": "Turkish Isparta kabune pilaf: golden cinnamon-tinted rice pilaf studded with tender browned lamb cubes, thin orange carrot strips, black currants and toasted almonds, mounded high on a plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "pepecura",
+  "sahne": "Turkish Artvin pepecura: a glossy dark purple-brown grape molasses pudding, smooth and jelly-like, served in small bowls, topped with chopped walnuts and a light dusting of cinnamon",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "haytali",
+  "sahne": "Turkish haytali: small white cubes of firm starch pudding in pale pink rose syrup with crushed ice, served in a glass bowl, sprinkled with chopped green pistachios",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "margherita-pizza",
+  "sahne": "Homemade margherita pizza: thin crust with puffed, blistered golden edges, bright red tomato sauce, melted white mozzarella patches and fresh basil leaves, whole on a wooden board with one slice cut",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kiymali-besamelli-lazanya",
+  "sahne": "Meat lasagna with bechamel: a square portion showing distinct layers of flat pasta, red minced meat ragu and creamy white bechamel with a golden bubbly top, on a plate beside the baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "mantarli-risotto",
+  "sahne": "Mushroom risotto: creamy, loose pale rice cooked until glossy, with sliced sauteed brown mushrooms folded in, topped with shaved parmesan and cracked black pepper, in a shallow wide bowl",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "pastirmali-carbonara",
+  "sahne": "Spaghetti carbonara with Turkish pastirma: spaghetti coated in a silky pale yellow egg and parmesan sauce, with crispy pieces of red-crusted cured beef pastirma and cracked black pepper, twirled in a shallow bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "minestrone-corbasi",
+  "sahne": "Minestrone soup: a bowl of chunky vegetable soup in a light tomato broth with diced carrot, zucchini, potato, green beans and small pasta, topped with grated parmesan and a basil leaf",
+  "kategori": "corba"
+ },
+ {
+  "slug": "zeytinli-kekikli-focaccia",
+  "sahne": "Olive and thyme focaccia: thick golden bread with deep dimples pooled with olive oil, studded with black olives and thyme sprigs, flecks of coarse salt on top, cut into squares on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "patates-gnocchi",
+  "sahne": "Potato gnocchi in brown butter and sage: small ridged pillowy dumplings, lightly golden, glossy with browned butter and crisp fried sage leaves, topped with grated parmesan, in a shallow bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "domatesli-bruschetta",
+  "sahne": "Tomato bruschetta: toasted slices of rustic bread rubbed with garlic, topped with diced glossy red tomatoes, torn basil leaves and olive oil, arranged in a row on a wooden board",
+  "kategori": "salata"
+ },
+ {
+  "slug": "caprese-salata",
+  "sahne": "Caprese salad: alternating slices of red tomato and white mozzarella overlapping in a circle on a white plate, with fresh basil leaves, a drizzle of olive oil and cracked black pepper",
+  "kategori": "salata"
+ },
+ {
+  "slug": "penne-arrabbiata",
+  "sahne": "Penne arrabbiata: penne pasta tossed in a spicy red tomato sauce speckled with chili flakes and slivers of garlic, topped with chopped parsley, served in a deep bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-patlican-parmigiana",
+  "sahne": "Eggplant parmigiana: a portion of layered eggplant slices, red tomato sauce and melted cheese with a browned bubbly top, on a plate beside its baking dish, garnished with a basil leaf",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "cilekli-panna-cotta",
+  "sahne": "Strawberry panna cotta: a smooth, slightly wobbly white cream dessert unmolded on a small plate, topped with glossy red strawberry sauce running down its sides and a fresh strawberry half",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "sebzeli-frittata",
+  "sahne": "Vegetable frittata: a thick round baked omelette in a cast iron skillet, golden top dotted with green zucchini, red pepper, spring onion and parmesan, one wedge cut out to show the inside",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "lorlu-limonlu-krep",
+  "sahne": "Sweet crepes with lemon cheese filling: thin golden crepes folded into triangles around a soft white curd cheese filling with lemon zest, dusted with powdered sugar, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tavuklu-sebzeli-fried-rice",
+  "sahne": "Chicken fried rice: stir-fried rice tinted light brown with soy sauce, mixed with diced chicken, bits of scrambled egg, carrot cubes, green peas and sliced spring onions, in a bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "yer-fistigi-ezmeli-pad-thai",
+  "sahne": "Peanut pad thai: stir-fried flat rice noodles in a light brown peanut sauce with strands of egg, topped with crushed peanuts and chili flakes, with a lime wedge, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-citir-spring-roll",
+  "sahne": "Baked spring rolls: crisp golden cylindrical rolls of thin flaky pastry, one cut in half to show shredded cabbage, carrot and red pepper inside, on a plate with a small bowl of soy dipping sauce",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "galeta-kaplamali-tavuk-katsu",
+  "sahne": "Japanese chicken katsu: a breaded chicken cutlet fried golden with a crunchy crumb crust, sliced into strips and drizzled with dark brown katsu sauce, with shredded cabbage and white rice on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavada-teriyaki-somon",
+  "sahne": "Teriyaki salmon: pan-seared salmon fillets with a sticky, glossy dark amber teriyaki glaze, sprinkled with sesame seeds and sliced spring onion, on a plate with white rice",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kore-usulu-yapiskan-aci-tavuk",
+  "sahne": "Korean sticky spicy chicken: bite-sized crispy chicken pieces coated in a glossy red-orange sweet chili glaze, sprinkled with sesame seeds and sliced spring onion, in a bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sebzeli-wok-noodle",
+  "sahne": "Vegetable wok noodles: egg noodles stir-fried with crisp strips of carrot, red pepper, zucchini and sliced mushroom in glossy soy sauce, piled in a bowl with chopsticks resting on top",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "hindistan-cevizli-tavuk-kori",
+  "sahne": "Coconut chicken curry: tender chicken pieces in a creamy golden-yellow coconut curry sauce with red pepper strips, in a bowl, with white rice and fresh coriander leaves",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "manti-hamurlu-tava-gyoza",
+  "sahne": "Pan-fried gyoza: crescent-shaped dumplings with pleated tops and crispy golden-brown bottoms, arranged in a row on a plate, with a small dish of soy dipping sauce",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sebzeli-yumurtali-pirinc-kasesi",
+  "sahne": "Vegetable and egg rice bowl, donburi style: white rice topped with soy-glazed mushrooms, carrots and green peas, a soft runny egg in the center and sliced spring onions, in a deep ceramic bowl",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "tatli-eksi-tavuk",
+  "sahne": "Sweet and sour chicken: crispy battered chicken pieces with red pepper and onion chunks in a glossy bright red sweet and sour sauce, served on a plate with white rice",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "cin-usulu-sarimsakli-patlican",
+  "sahne": "Chinese garlic eggplant: soft long eggplant pieces with purple skin, coated in a glossy dark brown garlic, ginger and soy glaze, topped with sliced spring onions, in a shallow bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "zencefilli-balli-cay",
+  "sahne": "Ginger honey tea: a clear glass mug of hot pale golden tea with fresh ginger slices, a lemon slice and a cinnamon stick inside, a small bowl of honey beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "kiymali-taco",
+  "sahne": "Ground beef tacos: three soft tortillas folded around spiced reddish minced beef, topped with diced tomato and shredded lettuce, standing in a row on a plate with a lime wedge",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuklu-burrito",
+  "sahne": "Chicken burrito: a large flour tortilla tightly wrapped and cut in half on a plate, the cut ends showing layers of paprika-spiced chicken, white rice and beans packed inside",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kasarli-quesadilla",
+  "sahne": "Cheese quesadilla: a golden crisp tortilla folded and cut into wedges, oozing melted yellow cheese with bits of red pepper and spring onion, on a wooden board",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-nachos",
+  "sahne": "Baked nachos: a tray of corn tortilla chips covered with melted orange cheddar, beans, yellow corn kernels, diced tomato and spring onion, with a dollop of thick white yogurt",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "chili-con-carne",
+  "sahne": "Chili con carne: a thick dark red stew of minced beef, beans and red pepper in a deep bowl, topped with a spoonful of yogurt and chopped spring onion",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "guacamole",
+  "sahne": "Guacamole: a chunky light green mashed avocado dip with diced tomato and red onion in a stone mortar bowl, with tortilla chips and a lime half beside it",
+  "kategori": "salata"
+ },
+ {
+  "slug": "bbq-soslu-firin-tavuk",
+  "sahne": "Oven-baked BBQ chicken: bone-in chicken thighs with a sticky, glossy dark red-brown barbecue glaze, caramelized and slightly charred at the edges, arranged on a baking tray with pan juices",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sloppy-joe-sandvic",
+  "sahne": "Sloppy joe sandwich: a soft golden burger bun overflowing with saucy, sweet-tangy reddish minced beef with onion and red pepper, a little of the filling spilling onto the plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "baharatli-patates-wedges",
+  "sahne": "Spiced potato wedges: thick skin-on potato wedges roasted crisp with a red paprika and herb crust, piled on a plate with a small bowl of dipping sauce",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kirmizi-lahanali-coleslaw",
+  "sahne": "Red cabbage coleslaw: finely shredded purple and white cabbage with thin orange carrot strands, tossed in a creamy white yogurt-mayonnaise dressing that turns faintly pink, in a bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "meksika-fasulye-misir-salatasi",
+  "sahne": "Mexican bean and corn salad: a colorful bowl of beans, yellow corn kernels, diced red pepper, red onion, tomato and chopped parsley, glossy with lime juice and olive oil",
+  "kategori": "salata"
+ },
+ {
+  "slug": "muzlu-ekmek-banana-bread",
+  "sahne": "Banana bread: a brown loaf with a cracked top, sliced to show a moist speckled crumb with walnut pieces, on a wooden board, a ripe banana beside it",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "new-york-cheesecake",
+  "sahne": "New York cheesecake: a tall slice of dense, smooth cream-colored cheesecake with a lightly golden top and a brown biscuit crust base, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "ratatouille",
+  "sahne": "Ratatouille: thin round slices of eggplant, zucchini and tomato arranged in an overlapping spiral over red pepper and tomato sauce in a round baking dish, roasted with herbs",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "paella",
+  "sahne": "Chicken and shrimp paella: saffron-yellow rice in a wide shallow paella pan with chicken pieces, pink shrimp, red pepper strips and green peas, lemon wedges on top",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "tortilla-espanola",
+  "sahne": "Spanish tortilla: a thick round golden potato omelette on a plate, one wedge cut out to show the soft, moist layers of potato and onion inside",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "patatas-bravas",
+  "sahne": "Spanish patatas bravas: crispy golden fried potato cubes in a small terracotta dish, topped with stripes of spicy red paprika sauce and thick white garlic aioli",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "butter-chicken",
+  "sahne": "Indian butter chicken: tender chicken pieces in a creamy orange tomato-butter sauce with a swirl of cream, in a copper bowl, with white rice on the side",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "chana-masala",
+  "sahne": "Indian chana masala: chickpeas in a thick spiced brown-red tomato and onion gravy, in a bowl, garnished with sliced green chili and coriander, with rice on the side",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "hint-usulu-dal",
+  "sahne": "Indian red lentil dal: a bowl of thick golden-yellow lentils topped with a sizzling tempering of butter, cumin seeds and fried onion, with rice beside it",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "bibimbap",
+  "sahne": "Korean bibimbap: a bowl of white rice topped with neat sections of sauteed spinach, carrot strips, zucchini, mushrooms and browned minced beef, a fried egg in the center and a dab of red chili paste",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "bulgogi",
+  "sahne": "Korean beef bulgogi: thin slices of caramelized marinated beef with red onion, glossy and dark, sprinkled with sesame seeds and spring onion, on a plate with rice",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tayland-yesil-kori",
+  "sahne": "Thai green curry: chicken pieces in a pale green coconut curry sauce with green chilies and fresh basil leaves, in a bowl, with white rice and a lime wedge",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kung-pao-tavuk",
+  "sahne": "Kung pao chicken: diced chicken stir-fried in a glossy dark sauce with roasted peanuts, whole dried red chilies and spring onion pieces, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "banh-mi",
+  "sahne": "Chicken banh mi: a crusty baguette split and filled with glazed chicken, pickled carrot and cucumber strips, coriander and spicy mayonnaise, cut in half on a wooden board",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuk-satay",
+  "sahne": "Chicken satay: yellow turmeric-marinated chicken skewers with grill marks lined up on a plate, with a small bowl of creamy peanut sauce and cucumber slices",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "macar-gulasi",
+  "sahne": "Hungarian goulash: a deep red paprika beef stew with tender meat chunks, potato cubes and red pepper, in a bowl, with a slice of bread",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "isvec-koftesi",
+  "sahne": "Swedish meatballs: small round browned meatballs in a creamy light brown gravy, with a mound of mashed potatoes and a spoonful of red berry jam on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "dana-stroganoff",
+  "sahne": "Beef stroganoff: thin strips of beef and sliced mushrooms in a creamy pale brown sauce, served over white rice on a plate, sprinkled with chopped parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "pelmeni",
+  "sahne": "Russian pelmeni: small round meat dumplings with pinched edges in a bowl, glossy with melted butter, topped with a dollop of sour cream and chopped dill",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "fas-tavuk-tajin",
+  "sahne": "Moroccan chicken tagine: chicken thighs in a golden spiced sauce with green olives and lemon slices, in a conical-lidded clay tagine with the lid set aside",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "maklube",
+  "sahne": "Maqluba: an upside-down rice dish turned out onto a platter, a dome of spiced rice crowned with layers of fried eggplant, cauliflower, potato and chicken, garnished with toasted nuts",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "tavuk-enchilada",
+  "sahne": "Chicken enchiladas: rolled tortillas filled with shredded chicken lined up in a baking dish, covered with spiced red tomato sauce and melted orange cheddar, sprinkled with corn kernels and spring onion",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuk-fajita",
+  "sahne": "Chicken fajitas: sizzling strips of paprika-spiced chicken with red and green bell pepper and red onion in a black cast iron skillet, warm folded tortillas beside it",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "elote",
+  "sahne": "Mexican elote: grilled corn on the cob with charred kernels, brushed with butter and mayonnaise, coated with crumbled white cheese and red chili powder, two cobs on a plate with lime wedges",
+  "kategori": "salata"
+ },
+ {
+  "slug": "huevos-rancheros",
+  "sahne": "Huevos rancheros: two fried eggs with runny yolks on crisp tortillas, covered with chunky red tomato and chili salsa, with beans on the side, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "guney-usulu-citir-tavuk",
+  "sahne": "Southern fried chicken: pieces of chicken with a thick, craggy, golden-brown crunchy crust, piled on a plate, one drumstick broken open showing juicy white meat inside",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "souvlaki",
+  "sahne": "Greek chicken souvlaki: grilled lemon-oregano chicken skewers with charred edges on warm pita bread, with a small bowl of white tzatziki, tomato and red onion slices",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "croque-monsieur",
+  "sahne": "Croque monsieur: a thick toasted sandwich of smoked turkey and cheese, topped with bubbling, browned bechamel and melted cheese, cut diagonally on a plate to show the layers",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "cacio-e-pepe",
+  "sahne": "Cacio e pepe: spaghetti twirled in a creamy pale cheese sauce, heavily flecked with coarsely cracked black pepper, finely grated cheese on top, in a shallow bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "arancini",
+  "sahne": "Sicilian arancini: three golden fried breadcrumb-coated rice balls on a plate, one broken open to reveal saffron-yellow risotto rice and a stringy core of melted mozzarella",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "tavuklu-eriste-corbasi",
+  "sahne": "Chicken noodle soup: a deep bowl of clear golden broth with shredded poached chicken, soft egg noodles and orange carrot slices, sprinkled with black pepper",
+  "kategori": "corba"
+ },
+ {
+  "slug": "terbiyeli-balkabagi-corbasi",
+  "sahne": "Turkish pumpkin soup with yogurt: a bowl of smooth, velvety bright orange pumpkin soup with a swirl of yogurt and a drizzle of melted butter, a pinch of black pepper on top",
+  "kategori": "corba"
+ },
+ {
+  "slug": "pancar-corbasi",
+  "sahne": "Beetroot soup: a bowl of smooth vivid magenta-pink beet soup with a dollop of thick white strained yogurt in the center, sprinkled with ground cumin",
+  "kategori": "corba"
+ },
+ {
+  "slug": "naneli-bezelye-corbasi",
+  "sahne": "Pea soup with mint: a bowl of smooth, vivid bright green pea soup garnished with a few fresh mint leaves and a thin drizzle of olive oil on top",
+  "kategori": "corba"
+ },
+ {
+  "slug": "kerevizli-elmali-corbasi",
+  "sahne": "Celeriac and apple soup: a bowl of smooth creamy ivory soup topped with a few thin apple slices and a drizzle of olive oil, a lemon wedge beside it",
+  "kategori": "corba"
+ },
+ {
+  "slug": "terbiyeli-ispanak-corbasi",
+  "sahne": "Turkish spinach soup with yogurt: a bowl of creamy pale green spinach and rice soup thickened with garlic yogurt, drizzled with red pepper butter on top",
+  "kategori": "corba"
+ },
+ {
+  "slug": "bulgurlu-kis-corbasi",
+  "sahne": "Turkish bulgur winter soup: a bowl of thick brick-red tomato and pepper paste soup full of plump bulgur grains, sprinkled with dried mint, with a lemon wedge",
+  "kategori": "corba"
+ },
+ {
+  "slug": "nohutlu-ezme-corba",
+  "sahne": "Turkish creamy chickpea soup: a bowl of thick, velvety beige chickpea and tahini soup dusted with cumin and drizzled with olive oil, a few whole chickpeas on top, a lemon wedge on the side",
+  "kategori": "corba"
+ },
+ {
+  "slug": "eristeli-yesil-mercimek-corbasi",
+  "sahne": "Turkish green lentil soup with noodles: a bowl of brown-green lentils and thin egg noodles in a red tomato paste broth, sprinkled with dried mint and red pepper flakes",
+  "kategori": "corba"
+ },
+ {
+  "slug": "kremali-patates-corbasi",
+  "sahne": "Creamy potato soup: a bowl of smooth, silky ivory-white potato soup with a thick velvety texture, finished with a swirl of cream and a sprinkle of black pepper",
+  "kategori": "corba"
+ },
+ {
+  "slug": "misir-unlu-peynirli-corba",
+  "sahne": "Turkish cornmeal and cheese soup: a bowl of thick creamy pale yellow soup with strands of melted kashar cheese stretching from the surface, drizzled with red pepper butter",
+  "kategori": "corba"
+ },
+ {
+  "slug": "dalyan-kofte",
+  "sahne": "Turkish dalyan kofte: a baked meatloaf roll sliced into rounds, each slice showing a hard-boiled egg center surrounded by carrot cubes and green peas, fanned out on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "eksili-kofte",
+  "sahne": "Turkish eksili kofte: small rice and meat dumplings in a pale, creamy lemon and egg broth, served in a bowl, sprinkled with parsley and a drizzle of red pepper butter",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "cop-sis",
+  "sahne": "Turkish cop sis: tiny cubes of yogurt-marinated meat on thin wooden skewers, browned with char marks, laid on lavash with sumac onions, a tomato and green peppers",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "adana-kofte",
+  "sahne": "Turkish homemade Adana kofte: long flat hand-shaped minced meat kebabs speckled with red pepper flakes, laid on lavash with grilled tomato, green peppers and sumac onions",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "misket-kofte",
+  "sahne": "Turkish misket kofte: tiny hazelnut-sized round meatballs simmered in a garlicky red tomato sauce in a small shallow pan, with buttery white rice pilaf beside it",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sebzeli-kebap-dizmesi",
+  "sahne": "Turkish oven vegetable kebab: metal skewers threaded with meat cubes alternating with eggplant, zucchini, red and green pepper and onion, roasted with charred edges on a tray",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sac-kavurma",
+  "sahne": "Turkish sac kavurma: seared meat cubes sauteed with green peppers, tomato and onion in butter, served sizzling in a black cast iron sac pan, sprinkled with thyme",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ciger-tava",
+  "sahne": "Turkish fried lamb liver (ciger tava): small cubes of liver lightly floured and fried crisp, piled on a plate with a red onion, sumac and parsley salad",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kuzu-guvec",
+  "sahne": "Turkish lamb guvec: tender lamb cubes with eggplant, zucchini, potato and red pepper in a rich red sauce, served hot and bubbling in a terracotta casserole",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "et-haslama",
+  "sahne": "Turkish lamb haslama: a lamb shank in clear golden broth with large chunks of potato and carrot and a whole green pepper, in a deep bowl, with a lemon wedge",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "yogurtlu-kofte-kasesi",
+  "sahne": "Turkish yogurt kofte bowl: small fried meatballs over buttery toasted bread cubes, covered with thick garlic yogurt and drizzled with red pepper butter, in a bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tepsi-koftesi",
+  "sahne": "Turkish tray kofte with peppers: oval meatballs baked in a metal tray with onion rings and green peppers in a thin red tomato paste sauce",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "dana-rosto",
+  "sahne": "Beef pot roast with mashed potatoes: thick slices of braised beef tenderloin in a glossy brown gravy with carrots, beside a mound of creamy mashed potato on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "midye-dolma",
+  "sahne": "Turkish midye dolma: black-shelled mussels stuffed with spiced rice, pine nuts and currants, shells slightly open, arranged in rows on a plate with lemon wedges",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kuru-patlican-dolmasi",
+  "sahne": "Turkish dried eggplant dolma: small dark wrinkled sun-dried eggplants stuffed with red spiced rice and minced meat, standing upright in a pan in a red sauce",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kuru-biber-dolmasi",
+  "sahne": "Turkish dried pepper dolma: small dried red peppers stuffed with reddish bulgur filling, arranged in a pan, glossy with olive oil and pomegranate molasses, sprinkled with dried mint",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "etli-pazi-sarmasi",
+  "sahne": "Turkish chard rolls with meat: dark green Swiss chard leaves rolled around rice and minced meat, lined up in a pan, with a small bowl of garlic yogurt",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "zeytinyagli-pazi-sarmasi",
+  "sahne": "Turkish olive oil chard rolls: neat slim rolls of green chard leaves filled with rice, pine nuts and currants, arranged in rows on a plate, served cold with lemon slices",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "firin-mantar-dolmasi",
+  "sahne": "Baked stuffed mushrooms: large white mushroom caps filled with white cheese and parsley, topped with melted golden cheese and red pepper flakes, on a baking tray",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etli-domates-dolmasi",
+  "sahne": "Turkish stuffed tomatoes: whole red tomatoes hollowed out and filled with minced meat and rice, their tops set back on as lids, in a pan with their juices",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firin-patates-dolmasi",
+  "sahne": "Turkish stuffed potatoes: hollowed potato halves filled with red spiced minced meat and topped with melted golden kashar cheese, baked and arranged on a baking tray",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "zeytinyagli-kabak-dolmasi",
+  "sahne": "Turkish olive oil zucchini dolma: pale green zucchinis hollowed and stuffed with minty red bulgur, standing upright in a pan with a lemony olive oil sauce",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "etli-marul-sarmasi",
+  "sahne": "Turkish lettuce rolls with meat: soft pale green lettuce leaves wrapped around a minced meat and rice filling, lined up in a pan with dill and a light lemon sauce",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "elma-dolmasi",
+  "sahne": "Ottoman stuffed apples: whole red apples hollowed and filled with cinnamon-spiced minced meat and rice with pine nuts and currants, baked and glossy, in a baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ayva-dolmasi",
+  "sahne": "Turkish stuffed quince: halves of golden-yellow quince filled with minced meat and rice with currants, glazed with a dark molasses sauce, in a baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "cilekli-yas-pasta",
+  "sahne": "Strawberry layer cake: a round sponge cake with layers of whipped cream, covered in white cream and topped with fresh strawberry halves, a slice cut out to show the layers",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "ev-usulu-ekler",
+  "sahne": "Homemade eclairs: long choux pastries filled with vanilla custard and topped with glossy dark chocolate glaze, three on a plate, one cut to show the creamy filling",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kakaolu-rulo-pasta",
+  "sahne": "Chocolate roll cake: a thin dark cocoa sponge rolled around a white whipped cream filling and covered with glossy chocolate glaze, sliced to show the spiral, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "salepli-ev-dondurmasi",
+  "sahne": "Turkish salep ice cream: dense, stretchy white Maras-style ice cream in a small bowl, one scoop pulled up with a spoon showing its elastic texture",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cilekli-ev-dondurmasi",
+  "sahne": "Strawberry ice cream: round scoops of pale pink creamy ice cream with red strawberry flecks in a glass bowl, with a fresh halved strawberry beside it",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "portakalli-islak-kek",
+  "sahne": "Turkish orange syrup cake: a moist golden cake soaked in orange syrup and glistening, cut into slices, with orange zest on top and fresh orange slices beside it",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "damla-cikolatali-kek",
+  "sahne": "Chocolate chip loaf cake: a tall domed golden loaf cake sliced to show a fluffy yellow crumb dotted with dark chocolate chips, on a wooden board",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cevizli-kadayif-dolmasi",
+  "sahne": "Turkish kadayif dolmasi: rolls of golden shredded pastry wrapped around walnut filling, fried crisp and soaked in syrup, cut into pieces on a plate showing the walnut center",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "fistikli-kus-yuvasi",
+  "sahne": "Turkish bird's nest kadayif: small round nests of golden shredded pastry with a mound of bright green pistachios in the center, syrup-soaked, arranged on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "gul-sulu-ev-lokumu",
+  "sahne": "Turkish delight (lokum): soft, chewy, translucent pale pink rosewater cubes thickly dusted with powdered sugar, piled on a small plate, one cube cut to show its jelly-like inside",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kaymakli-kuru-kayisi-tatlisi",
+  "sahne": "Turkish dried apricot dessert: glossy syrup-poached dried apricots split open and filled with thick white kaymak clotted cream, topped with crushed pistachio, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "sutlu-nuriye",
+  "sahne": "Turkish sutlu nuriye: square pieces of thin, crisp layered pastry filled with chopped hazelnuts, soaked in a pale milky syrup, with a light golden top, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "muhallebili-kadayif",
+  "sahne": "Turkish muhallebili kadayif: a square slice of two crisp golden shredded pastry layers with a thick layer of creamy white vanilla pudding in between, syrup-soaked, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cilek-muzlu-meyve-kupu",
+  "sahne": "Strawberry banana trifle cup: visible layers of ladyfinger biscuits, whipped cream, sliced red strawberries and banana in a clear glass, topped with a whole strawberry",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tuzlu-corek-otlu-cay-kurabiyesi",
+  "sahne": "Turkish savory tea cookies: small round crumbly pale golden cookies topped with black nigella seeds, on a plate beside a tulip-shaped glass of Turkish tea",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "peynirli-kurabiye",
+  "sahne": "Turkish savory cheese cookies: small round crumbly pale golden cookies made with white cheese, topped with sesame seeds and red pepper flakes, arranged on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "susamli-cubuk-kraker",
+  "sahne": "Sesame stick crackers: thin crunchy golden stick crackers covered with sesame seeds, standing in a small glass jar with a few scattered on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "parmesanli-ev-grissinisi",
+  "sahne": "Parmesan grissini: long, thin, crisp golden breadsticks with toasted spots of parmesan cheese on their surface, bundled together on a wooden board, a few broken pieces beside them",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "patates-kroketi",
+  "sahne": "Potato croquettes: golden breadcrumb-coated potato cylinders on a white plate, one broken open to show soft mashed potato and melted cheese, garnished with chopped parsley",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "firinda-sogan-halkasi",
+  "sahne": "Baked onion rings: thick, crispy golden breadcrumb-coated onion rings stacked loosely in a pile on a plate, with a small bowl of creamy dipping sauce beside them",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "milfoy-peynirli-citir-ucgen",
+  "sahne": "Puff pastry cheese triangles: flaky golden triangles with visible layers, topped with sesame and black nigella seeds, one broken open to show white cheese and parsley, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "firinda-elma-cipsi",
+  "sahne": "Baked apple chips: thin, crisp, slightly curled round apple slices with their red skin edges and a star-shaped core pattern, dusted with cinnamon, scattered in a shallow bowl",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "baharatli-kavrulmus-nohut",
+  "sahne": "Spiced roasted chickpeas: crunchy golden-red oven-roasted chickpeas coated in paprika, cumin and red pepper flakes, glistening lightly with olive oil, in a small ceramic bowl",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "balli-yulafli-ev-granolasi",
+  "sahne": "Homemade honey oat granola: crunchy clusters of toasted golden oats with whole hazelnuts, almonds, green pumpkin seeds and raisins, in a bowl, a little scattered beside it",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "hurmali-enerji-toplari",
+  "sahne": "Date energy balls: small round dark brown no-bake balls of dates, peanut butter and oats rolled in white shredded coconut, arranged on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kakaolu-yulaf-toplari",
+  "sahne": "Cocoa oat balls: small dark brown no-bake chocolate oat balls with a slightly rough texture, some rolled in white shredded coconut, arranged on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tahinli-susamli-halka-kurabiye",
+  "sahne": "Turkish tahini ring cookies: small golden-brown ring-shaped crunchy cookies completely covered in sesame seeds, piled on a small plate beside a tulip-shaped glass of tea",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "sucuklu-peynirli-firin-yumurta",
+  "sahne": "Turkish baked eggs with sucuk: eggs baked in a small terracotta dish with slices of spicy Turkish sausage, tomato and green pepper under a blanket of melted kashar cheese",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "mantarli-sahanda-yumurta",
+  "sahne": "Turkish mushroom eggs: fried eggs with bright yolks on a bed of browned thyme mushrooms, in a small copper sahan pan, with a piece of bread",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "firinda-sucuklu-patates",
+  "sahne": "Turkish baked potatoes with sucuk: crispy thyme-roasted potato cubes topped with round slices of spicy red Turkish sausage and melted kashar cheese, on a baking tray",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "muzlu-yulaf-pankeki",
+  "sahne": "Banana oat pancakes: a stack of small thick pancakes topped with banana slices, a drizzle of honey and a dusting of cinnamon, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "peynirli-omlet-rulosu",
+  "sahne": "Cheese omelette roll: a thin yellow omelette rolled around melted kashar cheese and chopped parsley, sliced into spiral rounds and arranged on a white plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "findikli-surulebilir-cikolata",
+  "sahne": "Homemade hazelnut chocolate spread: a glass jar of glossy smooth brown spread with a spoon in it, a slice of bread spread with it and a few hazelnuts beside it",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "yumurta-salatali-sandvic",
+  "sahne": "Egg salad sandwich: soft white bread filled with chunky creamy egg salad bound with mustard mayonnaise and chopped green onion, cut in half on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "avokadolu-kahvalti-tabagi",
+  "sahne": "Avocado breakfast plate: sliced green avocado with lemon, a halved boiled egg with a jammy orange yolk, toasted bread and tomato slices, sprinkled with red pepper flakes",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "labneli-meyveli-kahvalti-kasesi",
+  "sahne": "Labneh fruit breakfast bowl: thick, silky white labneh topped with sliced strawberries, banana rounds, toasted oats and walnuts, with a drizzle of honey, in a bowl",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "kahvaltilik-zeytin-ezmesi",
+  "sahne": "Turkish breakfast olive spread: a small bowl of coarse black olive and walnut paste with thyme, drizzled with olive oil, with slices of toasted bread beside it",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "balli-cevizli-yogurt-kasesi",
+  "sahne": "Honey walnut yogurt bowl: thick strained yogurt topped with toasted walnuts, banana slices, a drizzle of honey and a pinch of cinnamon, in a bowl",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "fava",
+  "sahne": "Turkish fava: a sliced block of smooth pale yellow broad bean puree drizzled with olive oil and topped with chopped dill, with red onion slices and a lemon wedge on a plate",
+  "kategori": "salata"
+ },
+ {
+  "slug": "humus",
+  "sahne": "Hummus: a shallow bowl of smooth, creamy beige chickpea and tahini puree swirled around a well of hot olive oil with red pepper flakes, sprinkled with cumin",
+  "kategori": "salata"
+ },
+ {
+  "slug": "muhammara",
+  "sahne": "Muhammara: a thick, coarse brick-red roasted pepper and walnut dip in a shallow bowl, drizzled with olive oil and pomegranate molasses, topped with walnut pieces",
+  "kategori": "salata"
+ },
+ {
+  "slug": "atom-mezesi",
+  "sahne": "Turkish atom meze: thick white garlic strained yogurt in a small bowl, topped with dark red dried chilies fried in hot oil and a pinch of dried mint",
+  "kategori": "salata"
+ },
+ {
+  "slug": "pancarli-yogurt-mezesi",
+  "sahne": "Turkish beetroot yogurt meze: a bright pink garlic yogurt dip with grated beet, in a small bowl, topped with walnut pieces and a drizzle of olive oil",
+  "kategori": "salata"
+ },
+ {
+  "slug": "yogurtlu-kabak-mezesi",
+  "sahne": "Turkish yogurt zucchini meze: grated sauteed zucchini mixed into thick garlic yogurt with pale green flecks, in a small bowl, topped with dill and olive oil",
+  "kategori": "salata"
+ },
+ {
+  "slug": "yogurtlu-makarna-salatasi",
+  "sahne": "Turkish yogurt pasta salad: short pasta in a creamy white yogurt-mayonnaise dressing with yellow corn, chopped gherkins and grated orange carrot, in a wide bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "rokali-parmesan-salatasi",
+  "sahne": "Arugula parmesan salad: a heap of dark green rocket leaves with thin parmesan curls and walnut pieces, glossy with a pomegranate molasses dressing, on a plate",
+  "kategori": "salata"
+ },
+ {
+  "slug": "izgara-hellim-salatasi",
+  "sahne": "Grilled halloumi salad: golden seared halloumi slices with dark grill marks over arugula, tomato and red onion, drizzled with pomegranate molasses, on a white plate",
+  "kategori": "salata"
+ },
+ {
+  "slug": "elmali-kirmizi-lahana-salatasi",
+  "sahne": "Red cabbage and apple salad: finely shredded deep purple cabbage with grated apple and walnut pieces, glossy with a lemon olive oil dressing, in a bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kozlenmis-biber-mezesi",
+  "sahne": "Turkish roasted pepper meze: soft, peeled charred red pepper strips marinated in garlic, vinegar and olive oil, sprinkled with chopped parsley, on a small plate",
+  "kategori": "salata"
+ },
+ {
+  "slug": "misirli-citir-salata",
+  "sahne": "Crunchy corn salad: crisp chopped lettuce with sweet yellow corn kernels and garlicky homemade croutons, tossed in a lemon mustard dressing, in a wide bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "cevizli-gavurdagi",
+  "sahne": "Turkish gavurdagi salad: finely diced tomato, onion, green pepper and parsley with chopped walnuts, glossy with pomegranate molasses and sprinkled with dark red sumac, in a bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "ev-ayrani",
+  "sahne": "Turkish ayran: a tall copper mug filled with cold white salted yogurt drink, crowned with a thick layer of fine white foam rising above the rim, a few ice cubes visible, condensation on the copper",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "bitter-sicak-cikolata",
+  "sahne": "A wide ceramic mug of thick dark hot chocolate, glossy and velvety deep brown, dusted with cocoa powder and a pinch of cinnamon, a cinnamon stick resting beside a few chunks of broken dark chocolate",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "muzlu-cilekli-smoothie",
+  "sahne": "A tall glass of thick creamy pale pink banana strawberry smoothie, topped with a halved fresh strawberry and a thin banana slice on the rim, a drizzle of honey on the surface, whole strawberries beside the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "karpuz-limonatasi",
+  "sahne": "A tall glass of bright red watermelon lemonade with crushed ice, a small triangle of watermelon with green rind on the rim, a lemon wheel and fresh mint sprigs floating on top, droplets of condensation on the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "adacayi-demleme",
+  "sahne": "Turkish sage tea: a clear glass teacup of pale golden-green infusion with a few soft grey-green sage leaves floating, a thin lemon slice on the saucer, a small glass teapot with sage leaves inside behind it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "kahveli-milkshake",
+  "sahne": "A tall glass of thick light caramel-brown coffee banana milkshake with small bubbles on top, lightly dusted with cocoa powder, a paper straw, a few roasted coffee beans and banana slices beside the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "etsiz-sebzeli-guvec",
+  "sahne": "Turkish vegetable guvec: a terracotta casserole of baked eggplant cubes, zucchini rounds, potato and carrot chunks in a bubbling red tomato paste sauce, edges slightly charred, garnished with chopped parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kremali-mantar-sote",
+  "sahne": "Seared sliced button mushrooms, browned at the edges, coated in a thick ivory cream sauce with garlic, sprinkled with fresh thyme leaves and cracked black pepper, served in a small black cast iron skillet",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "besamelli-sebze-graten",
+  "sahne": "A rectangular ceramic baking dish of vegetable gratin: overlapping layers of thin potato, zucchini and carrot slices under creamy bechamel, topped with bubbling golden-brown melted cheese, one portion scooped out showing the layers",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "baharatli-karnabahar-izgara",
+  "sahne": "Thick cauliflower steaks roasted until charred and golden, coated in red paprika and cumin spice oil, sprinkled with chili flakes, on a flat plate with a small bowl of white garlic yogurt sauce",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "nohutlu-ispanakli-tencere",
+  "sahne": "Turkish chickpea and spinach stew: whole cooked chickpeas and wilted dark green spinach in a glossy red olive oil and tomato paste sauce, sprinkled with red pepper flakes, in a deep ceramic bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "patlicanli-soslu-makarna",
+  "sahne": "A plate of short pasta tossed with golden fried eggplant cubes in a chunky garlic tomato sauce, sprinkled with dried oregano and red pepper flakes, a few fresh basil leaves on top",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-peynirli-kabak-sandal",
+  "sahne": "Turkish baked zucchini boats: halved hollowed zucchini filled with white feta, dill and spring onion filling, topped with golden bubbling melted kasar cheese, lined up in a small baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "bezelyeli-pirinc-pilavi",
+  "sahne": "Turkish rice pilaf with peas: a mound of fluffy separate grains of buttery white rice dotted with bright green peas, served on a white plate, a small pat of butter melting on top",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "mantarli-bulgur-pilavi",
+  "sahne": "Turkish mushroom bulgur pilaf: coarse reddish-orange bulgur grains tinted with tomato paste, mixed with browned sliced mushrooms and onion, sprinkled with dried thyme, served in a shallow ceramic bowl",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "kavurmali-bulgur-pilavi",
+  "sahne": "Turkish bulgur pilaf with kavurma: reddish coarse bulgur grains glossy with fat, topped with dark browned cubes of slow-fried beef, a blistered green pepper and roasted tomato on the side, on a copper plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "mucadara",
+  "sahne": "Turkish mucadara from Hatay: a mound of rice mixed with brown-green lentils, topped generously with dark golden crispy caramelized onion strands, served on a plate with a small bowl of yogurt beside it",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "sulu-kuru-borulce",
+  "sahne": "Turkish dried black-eyed pea stew: creamy beige beans with small black eyes in a thin red tomato and pepper paste broth, glistening with oil and red pepper flakes, in a deep bowl beside a little rice",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "domatesli-kuskus-pilavi",
+  "sahne": "Turkish tomato couscous pilaf: tiny round pearl couscous grains tinted orange-red with tomato, mixed with small diced red pepper, glossy with butter, served in a shallow bowl with a parsley sprig",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "artan-pilavdan-pilav-koftesi",
+  "sahne": "Crispy rice patties: small round fried cakes with golden breadcrumb crust, one broken open to show soft white rice, melted cheese strands and green parsley flecks, on a plate with a small bowl of yogurt",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "beyti-kebabi",
+  "sahne": "Turkish beyti kebab: grilled minced meat rolled in thin lavash, cut into thick round slices standing upright, glazed with red buttery tomato sauce, with mounds of thick white strained yogurt and a grilled green pepper on a long plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etli-bamya-yemegi",
+  "sahne": "Turkish okra stew with lamb: small whole green okra pods and tender meat cubes in a tangy red tomato sauce, a lemon slice on top, served in a deep copper pot",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-limonlu-cipura",
+  "sahne": "A whole roasted sea bream with crisp golden skin, its belly stuffed with lemon slices and thyme sprigs, lying on a bed of golden roasted potato wedges with charred lemon halves in an oval baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tereyagli-tavada-biftek",
+  "sahne": "A thick beef tenderloin steak with a dark seared crust, sliced to show a pink center, glistening with foaming garlic thyme butter, smashed garlic cloves and thyme sprigs around it in a black cast iron pan",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "spagetti-bolonez",
+  "sahne": "A twirled nest of spaghetti topped with thick rich red-brown minced beef bolognese ragu with fine bits of carrot and celery, finished with grated parmesan and a basil leaf, in a wide shallow pasta bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuklu-fettuccine-alfredo",
+  "sahne": "Wide fettuccine ribbons coated in a thick glossy ivory parmesan cream sauce, topped with sliced golden pan-seared chicken breast, cracked black pepper and grated parmesan, in a shallow white bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ev-usulu-tavuklu-ramen",
+  "sahne": "A deep bowl of chicken ramen: wavy noodles in clear golden soy ginger broth, topped with sliced chicken breast, a halved soft-boiled egg with jammy orange yolk, sliced mushrooms and green spring onion rings, chopsticks resting on the bowl",
+  "kategori": "corba"
+ },
+ {
+  "slug": "balkabagi-corbasi",
+  "sahne": "A bowl of smooth velvety bright orange pumpkin soup, swirled with a ring of cream, sprinkled with toasted pumpkin seeds and a pinch of cinnamon, a slice of crusty bread beside it",
+  "kategori": "corba"
+ },
+ {
+  "slug": "erzurum-ketesi",
+  "sahne": "Turkish Erzurum kete: round golden-brown soft pastry buns with a shiny glazed top, one cut open to reveal spiral layers filled with crumbly buttery roasted flour, piled on a plate beside a thin-waisted glass of Turkish tea",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kaymakli-ekmek-kadayifi",
+  "sahne": "Turkish ekmek kadayifi: a wedge of deep amber, syrup-soaked spongy bread dessert, glistening and dark at the edges, topped with a thick slab of white clotted cream kaymak and crushed bright green pistachios, on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "elmali-tarcinli-turta",
+  "sahne": "A round apple pie with a crisp golden buttery shortcrust and a lattice top, one slice cut out to show soft caramelized cinnamon apple slices inside, the slice on a small plate with a dusting of cinnamon",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "bayat-ekmek-pudingi",
+  "sahne": "A baked bread pudding in an oval ceramic dish: cubes of bread set in golden custard with crisp browned tops, studded with dark raisins and dusted with cinnamon, one spoonful scooped out",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "ev-yapimi-boza",
+  "sahne": "Turkish boza: a glass of thick, creamy pale yellow fermented grain drink, dusted with a layer of cinnamon on top, with a small bowl of roasted yellow chickpeas (leblebi) beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "visne-serbeti",
+  "sahne": "Turkish sour cherry sherbet: a tall glass of deep ruby-red translucent cherry drink with ice cubes, a few whole fresh sour cherries with stems and two cloves beside the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "artan-tavuktan-tavuk-salatasi",
+  "sahne": "Creamy chicken salad: shredded chicken mixed with thick white yogurt mustard dressing, yellow sweet corn kernels, chopped gherkins and fresh dill, piled on crisp green lettuce leaves on a plate",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kremali-mantarli-tavuk",
+  "sahne": "Tender pieces of pan-fried chicken breast and sliced browned mushrooms in a thick creamy pale beige sauce, sprinkled with thyme, in a shallow skillet with a small portion of white rice pilaf on the side",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuk-kavurma",
+  "sahne": "Turkish chicken kavurma: browned, crisp-edged chunks of chicken thigh stir-fried with blistered long green peppers, red pepper strips and onion, dry and glossy without sauce, sprinkled with chili flakes, in a black sahan pan",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sebzeli-tavuk-haslama",
+  "sahne": "Turkish boiled chicken with vegetables: a bone-in chicken thigh with large chunks of carrot, potato and celery root in a clear light golden broth, a lemon wedge on the side, in a wide deep bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuklu-bezelye",
+  "sahne": "Turkish chicken and pea stew: bright green peas, diced carrots, potato cubes and small chicken pieces in a light orange tomato sauce, sprinkled with chopped dill, in a deep ceramic bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-tavuk-tandir",
+  "sahne": "Turkish oven chicken tandir: slow-roasted chicken thighs with deep reddish-brown paprika glaze, meat falling off the bone, sitting in their own juices on soft onions, in a terracotta dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "izgara-tavuk-kofte",
+  "sahne": "Grilled chicken kofte: oval pale golden patties with dark char lines, flecked with green parsley, on a plate with grilled tomato, a charred green pepper and a small mound of bulgur pilaf",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "limonlu-izgara-tavuk-gogsu",
+  "sahne": "Grilled lemon chicken breast with dark grill marks, sliced on the diagonal to show juicy white meat, sprinkled with lemon zest and thyme leaves, grilled lemon halves beside it on a flat plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kuzu-tandir",
+  "sahne": "Turkish lamb tandir: a mound of slow-roasted lamb pulled into soft tender shreds with crisp browned edges, glistening with juices, on a plate with a scoop of white rice pilaf and thin raw onion slices with sumac",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-kuzu-incik",
+  "sahne": "A whole lamb shank, glossy and dark brown, meat pulling away from the exposed bone, on a bed of roasted potatoes, carrots and onions in a red tomato sauce, in a terracotta dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kuzu-pirzola-izgara",
+  "sahne": "Grilled lamb chops with long curved rib bones, charred crust and grill marks, one cut to show a pink center, sprinkled with thyme, on a plate with grilled tomato and a green pepper",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etli-turlu",
+  "sahne": "Turkish turlu stew: chunks of eggplant, zucchini, potato, green beans, green peppers and lamb cubes in a red tomato sauce, a colorful mixed vegetable stew served in a deep terracotta pot",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "etli-bezelye",
+  "sahne": "Turkish pea stew with lamb: bright green peas, carrot cubes, potato pieces and tender meat cubes in a glossy orange-red sauce, topped with chopped fresh dill, in a deep bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ciftlik-kebabi",
+  "sahne": "Turkish ciftlik kebabi: sauteed lamb cubes with green peas, diced carrots and green pepper in a thick red sauce, topped with crispy golden fried potato cubes, served in a copper pan",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kuzu-sis",
+  "sahne": "Turkish lamb shish kebab: cubes of charred grilled lamb on a long flat metal skewer, laid over thin lavash bread with grilled tomatoes and blistered long green peppers, raw onion slices on the side",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "islim-kebabi",
+  "sahne": "Turkish islim kebab: round meatballs wrapped in strips of fried eggplant slices, each pinned with a toothpick and crowned with a tomato slice and a green pepper piece, baked in tomato sauce in a round baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kabak-musakka",
+  "sahne": "Turkish zucchini moussaka: layers of soft golden-fried zucchini rounds and minced beef with peppers in a red tomato sauce, juicy and saucy, served in a shallow baking dish with a spoonful of yogurt beside it",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kasarli-kofte",
+  "sahne": "Turkish cheese-stuffed meatballs: plump oval baked meatballs, one broken open with melted yellow kasar cheese oozing out, flecked with parsley, on a plate with roasted potato wedges and a grilled pepper",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavuklu-mantarli-guvec",
+  "sahne": "Turkish chicken and mushroom guvec: a small individual terracotta casserole of chicken pieces, mushrooms and red and green peppers in tomato sauce, covered with bubbling browned melted kasar cheese",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tavada-levrek",
+  "sahne": "Pan-seared sea bass fillets skin side up, the skin crisp and golden, in a glossy lemon garlic butter sauce, sprinkled with chopped parsley, a lemon wedge on the side, on a white plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-sebzeli-somon",
+  "sahne": "A sheet tray of roasted salmon fillet with pink flesh and golden edges, surrounded by roasted potato chunks, green broccoli florets, red pepper strips and red onion wedges, topped with lemon slices and fresh dill",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "lufer-izgara",
+  "sahne": "Turkish grilled bluefish: a whole silvery-blue fish with crisp charred skin and grill marks, drizzled with olive oil and lemon, on an oval plate with fresh arugula and thin red onion rings, lemon halves beside",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "firinda-sardalya",
+  "sahne": "Aegean baked sardines: a row of whole small silver sardines laid over a bed of sliced tomatoes, green peppers and garlic, glistening with olive oil, sprinkled with thyme, lemon slices on top, in a terracotta dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "balik-ekmek",
+  "sahne": "Turkish balik ekmek: a half loaf of crusty white bread split open, stuffed with a grilled mackerel fillet with browned skin, crisp lettuce, red onion slices and tomato, sprinkled with sumac, a lemon wedge beside it on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kalamar-tava",
+  "sahne": "Turkish fried calamari: a pile of crisp light golden battered squid rings on a plate, with a lemon wedge and a small bowl of thick beige walnut tarator sauce",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "karides-guvec",
+  "sahne": "Turkish shrimp guvec: a small terracotta casserole of pink shrimp, mushrooms and green peppers in tomato sauce, topped with bubbling golden melted kasar cheese, served piping hot",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "tereyagli-sarimsakli-karides",
+  "sahne": "Pink shrimp sizzling in foaming golden garlic butter with sliced garlic, red pepper flakes and chopped parsley, served in a small black sahan pan with a lemon wedge and a slice of crusty bread",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "midye-tava",
+  "sahne": "Turkish midye tava: plump mussels in crisp golden batter threaded on wooden skewers, laid on a plate with a lemon wedge and a small bowl of creamy walnut garlic tarator sauce",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "balik-koftesi",
+  "sahne": "Turkish fish kofte: small round flattened fish patties with golden breadcrumb crust, flecked with green dill, piled on a plate with lemon wedges and fresh arugula leaves",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "deniz-mahsullu-linguine",
+  "sahne": "Seafood linguine: long flat pasta tossed with pink shrimp, squid rings and black-shelled mussels in a light garlic tomato olive oil sauce, sprinkled with chili flakes and parsley, in a wide shallow bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "somon-poke-bowl",
+  "sahne": "Salmon poke bowl: a ceramic bowl of white sushi rice topped in neat sections with glossy cubes of soy-marinated raw salmon, sliced avocado, shredded red cabbage, edamame, cucumber and grated carrot, sprinkled with sesame seeds",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "uskumru-dolmasi",
+  "sahne": "Turkish stuffed mackerel: a whole mackerel with intact skin, coated in breadcrumbs and fried golden, sliced into thick rounds to show a dark filling of onion, pine nuts, currants and walnuts, on a plate with lemon and parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "balik-pilaki",
+  "sahne": "Turkish fish pilaki: chunks of white sea bass in a light orange olive oil and tomato sauce with carrot rounds, celery and potato cubes, served cold in a shallow oval dish with lemon slices and parsley",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "fish-and-chips",
+  "sahne": "Fish and chips: a large fillet of fish in thick crisp golden batter beside a pile of thick-cut fried potato chips, with a small bowl of creamy tartar sauce and a lemon wedge, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ahtapot-salatasi",
+  "sahne": "Turkish octopus salad: tender sliced purple-edged octopus tentacle rounds tossed with diced red onion, red and green peppers and chopped parsley, glistening with olive oil and lemon, in a shallow white bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kalamar-salatasi",
+  "sahne": "Squid salad: white boiled squid rings tossed with diced tomato, cucumber, red onion, black olives, parsley and dill in lemon olive oil dressing, on a shallow plate with a lemon wedge",
+  "kategori": "salata"
+ },
+ {
+  "slug": "talas-boregi",
+  "sahne": "Turkish talas boregi: square golden puff pastry parcels with flaky shiny tops, one cut open to show a filling of minced meat with diced potatoes, carrots and peas, on a white plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "arnavut-boregi",
+  "sahne": "Albanian-style Turkish borek: a square piece of many paper-thin buttery pastry layers baked golden and crisp on top, cut to show white cheese and parsley between the layers, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kusbasili-pide",
+  "sahne": "Turkish kusbasi pide: a long boat-shaped flatbread with golden crimped edges, filled with small sauteed beef cubes, diced tomato and green pepper, brushed with butter, cut into slices on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "karisik-yumurtali-pide",
+  "sahne": "Turkish mixed pide: a long boat-shaped flatbread with golden crust, filled with minced meat, round sucuk sausage slices and melted kasar cheese, a runny egg yolk in the center, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "eksi-mayali-ekmek",
+  "sahne": "A round rustic sourdough loaf with a deep brown blistered crust and a flour-dusted scored ear, one end sliced to show an open airy crumb with irregular holes, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "hingel",
+  "sahne": "Turkish hingel: small square potato-filled dumplings, boiled and soft, covered with white garlic yogurt and topped with butter-fried golden onions and red pepper flakes, in a shallow bowl",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "paskalya-coregi",
+  "sahne": "Turkish paskalya coregi: a long braided sweet bread with a glossy deep golden egg-washed crust, one end torn to show soft fluffy strands pulling apart, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kibris-pilavunasi",
+  "sahne": "Cypriot pilavuna: square golden pastries coated in sesame seeds, edges folded up around an open center showing a puffed yellow filling of halloumi with mint and raisins, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kruvasan",
+  "sahne": "Golden flaky croissants with crisp shiny layered crust, one torn in half to show a honeycomb interior of airy buttery layers, flakes scattered on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "brios-ekmek",
+  "sahne": "A brioche loaf with a glossy dark golden domed top, partly sliced to reveal a soft fluffy pale yellow crumb, one slice torn to show feathery strands, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "naan-ekmegi",
+  "sahne": "Pan-cooked naan breads with puffed bubbles and charred brown spots, brushed with glossy garlic butter and sprinkled with chopped fresh parsley, stacked and folded on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "pretzel",
+  "sahne": "Soft German pretzels in the classic twisted knot shape, with deep mahogany brown shiny crust and scattered coarse white salt crystals, on a wooden board with a small bowl of mustard",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "kis-lorraine",
+  "sahne": "A round quiche with a crisp golden fluted tart crust, its custard filling puffed and browned on top, one slice cut out to show creamy egg filling with pieces of pastirma and onion, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "ciabatta",
+  "sahne": "A flat elongated ciabatta loaf with thin crisp flour-dusted crust, sliced open to show a glossy, very open crumb with large irregular holes, on a wooden board with a small bowl of olive oil",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "calzone",
+  "sahne": "A golden half-moon calzone with a crimped sealed edge and blistered crust, cut open to show a filling of spinach, mushrooms, white curd cheese and stretchy melted mozzarella, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "haciapuri",
+  "sahne": "Georgian adjaruli khachapuri: a boat-shaped bread with golden twisted edges, the center filled with bubbling melted cheese, a raw egg yolk and a pat of butter in the middle, on a wooden board",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "halka-tatlisi",
+  "sahne": "Turkish halka tatlisi: ridged fried dough rings with a crisp golden-amber shell glistening with syrup, one broken to show the hollow syrup-soaked inside, piled on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "saray-sarmasi",
+  "sahne": "Turkish saray sarmasi: short golden rolls of crinkled, gathered phyllo layers glossy with syrup, the cut ends showing a thick bright green pistachio filling, arranged in a row on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "soguk-baklava",
+  "sahne": "Turkish cold milk baklava: square pieces of soft pale phyllo layers soaked in sweet milk, with walnut filling between the layers, dusted generously with dark cocoa powder, in a shallow dish",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "lor-tatlisi",
+  "sahne": "Turkish lor tatlisi: small round soft domed cakes with golden tops and paler sides, soaked and glistening in light syrup, arranged in a shallow dish, one on a plate cut to show a soft crumb",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "dondurmali-irmik-helvasi",
+  "sahne": "Turkish semolina halva: a warm molded dome of golden-tan semolina helva studded with pine nuts, topped with a melting scoop of white vanilla ice cream and crushed green pistachios, on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "cikolatali-dogum-gunu-pastasi",
+  "sahne": "A round chocolate layer cake covered in shiny dark chocolate ganache dripping down the sides, a slice cut out to show cocoa sponge layers with white whipped cream and banana slices, on a cake stand",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "milfoy-pasta",
+  "sahne": "A square slice of puff pastry cake: crisp flaky golden pastry layers alternating with thick pale yellow vanilla custard cream, dusted with powdered sugar and pastry crumbs on top, on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "pastane-kuru-pastasi",
+  "sahne": "Turkish bakery butter cookies: piped swirl-shaped cocoa and vanilla shortbread cookies with ridged texture, their tips dipped in shiny dark chocolate, arranged on a plate beside a glass of Turkish tea",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "hindistan-cevizli-kurabiye",
+  "sahne": "Coconut macaroon cookies: domed mounds of shredded coconut with toasted golden tips, bases dipped in dark chocolate, arranged on a plate, one broken to show the moist white interior",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "krem-brule",
+  "sahne": "Creme brulee in a shallow white ramekin, with a glassy amber caramelized sugar crust, one corner cracked open to show the smooth pale yellow vanilla custard beneath, a spoon beside it",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "pavlova",
+  "sahne": "A round meringue pavlova with crisp white shell and slightly cracked sides, topped with billowing whipped cream and fresh strawberries, blueberries and kiwi slices, on a cake stand",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "churros",
+  "sahne": "Golden fried churros with ridged star-shaped surface, rolled in cinnamon sugar, piled on a plate beside a small cup of thick glossy dark chocolate dipping sauce",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "mochi",
+  "sahne": "Strawberry mochi: soft round white rice-dough balls dusted with starch, one cut in half to show a whole red strawberry wrapped in whipped cream inside, on a small ceramic plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "meyveli-tart",
+  "sahne": "A round fruit tart with a crisp golden fluted shortcrust, filled with vanilla pastry cream and topped with a glossy mosaic of strawberries, kiwi slices, blueberries and raspberries, on a cake stand",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "lotus-cheesecake",
+  "sahne": "A slice of Lotus cheesecake: a brown caramelized biscuit crumb base, a thick creamy pale cheesecake filling and a smooth glossy caramel-brown biscuit spread topping with a whole biscuit on top, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kupta-kek",
+  "sahne": "A chocolate mug cake: a ceramic mug with dark moist chocolate sponge risen above the rim, melted chocolate chips glistening on top, a spoon dug in showing the soft steaming interior",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "japon-cheesecake",
+  "sahne": "A tall round Japanese cotton cheesecake with a smooth golden-brown top and pale sides, airy and fluffy like a souffle, one slice cut showing a fine spongy yellow crumb, dusted with powdered sugar, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "donut",
+  "sahne": "Homemade yeast donuts: soft round fried rings, some coated in shiny chocolate glaze and some in white sugar glaze, one broken open to show a fluffy interior, arranged on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "red-velvet-kek",
+  "sahne": "A slice of red velvet layer cake with deep red velvety sponge layers and thick white cream cheese frosting between and on top, red crumbs sprinkled on the frosting, on a small plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "brigadeiro",
+  "sahne": "Brazilian brigadeiros: small round soft chocolate fudge truffle balls rolled in chocolate sprinkles, each sitting in a small brown paper cup, arranged on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "fistik-ezmeli-karamelli-bar",
+  "sahne": "Square peanut butter caramel bars stacked on a board, showing three layers: a crumbly biscuit base, soft golden peanut butter caramel with whole peanuts, and a glossy dark chocolate top layer",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "dubai-cikolatasi",
+  "sahne": "A thick Dubai chocolate bar broken in half, the dark chocolate shell revealing a dense bright green pistachio cream filling packed with crisp golden shredded kadayif strands, on a plate with crushed pistachios",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "dubai-cilek-kupu",
+  "sahne": "Dubai strawberry cup: a clear glass cup layered with fresh halved strawberries, crispy golden pistachio kadayif strands and green pistachio cream, topped with a thick pour of glossy melted dark and white chocolate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "tanghulu",
+  "sahne": "Tanghulu: whole strawberries and green grapes threaded on wooden skewers, coated in a hard transparent glassy sugar shell that shines and catches the light, laid on a plate, one strawberry with a cracked shell",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "crookie",
+  "sahne": "A crookie: a golden flaky croissant split and filled with chocolate chip cookie dough, the top baked with a crisp cookie layer studded with chocolate chips, cut in half to show the layers, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "kroffle",
+  "sahne": "A kroffle: a croissant pressed in a waffle iron into a crisp golden grid pattern with shiny caramelized sugar, topped with fresh sliced strawberries, a drizzle of honey and powdered sugar, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "bomba-tatli",
+  "sahne": "Turkish bomba: puffy round fried golden dough balls dusted with powdered sugar, one torn open with thick glossy hazelnut chocolate cream oozing out, on a plate",
+  "kategori": "tatli"
+ },
+ {
+  "slug": "dalgona-kahve",
+  "sahne": "Dalgona coffee: a tall clear glass of cold white milk over ice, topped with a thick, fluffy whipped caramel-brown coffee foam piled high above the rim",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "cilekli-matcha-latte",
+  "sahne": "Strawberry matcha latte: a tall clear glass with three distinct layers, bright pink strawberry puree at the bottom, white milk with ice in the middle and vivid green matcha on top",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "bulut-ekmek",
+  "sahne": "Cloud bread: a puffy round golden-brown dome of baked whipped egg whites with a smooth slightly cracked top, torn open to show an airy fluffy white cotton-like interior, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "katlamali-tortilla-tost",
+  "sahne": "Folded tortilla toast: a tortilla folded into a crisp golden triangle with grill marks, cut in half to show four layers of cream cheese, pastirma, melted kasar, tomato and arugula, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "pestolu-yumurta",
+  "sahne": "Pesto eggs: two fried eggs with runny orange yolks and crispy lacy edges cooked in bright green pesto oil in a small black pan, beside toasted bread spread with white labneh",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "firinda-yulaf",
+  "sahne": "Baked oats in a small ramekin: risen like a golden-brown cake with a cracked top, studded with melted chocolate chips and banana slices, drizzled with honey, a spoon showing the soft interior",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "japon-sufle-pankek",
+  "sahne": "Japanese souffle pancakes: a stack of three very tall, thick, fluffy pancakes with smooth golden-brown tops and pale sides, dusted with powdered sugar, topped with a pat of butter, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "kore-yumurta-ekmegi",
+  "sahne": "Korean gyeran-ppang: oval golden muffin-like breads, each with a whole baked egg sitting on top with a set yolk and melted mozzarella at the edges, one cut in half, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "mini-pankek-gevregi",
+  "sahne": "Mini pancake cereal: a bowl filled with hundreds of tiny coin-sized golden pancakes in cold milk, with a pat of butter and a drizzle of maple syrup, a spoon resting in the bowl",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "viral-salatalik-salatasi",
+  "sahne": "Smashed cucumber salad: thin cucumber slices glossy with dark soy sauce and sesame oil dressing, sprinkled with toasted white sesame seeds, red chili flakes and minced garlic, in a wide glass jar",
+  "kategori": "salata"
+ },
+ {
+  "slug": "firinda-ezme-patates",
+  "sahne": "Crispy smashed potatoes: flattened round baby potatoes with cracked crunchy golden edges and soft interiors, topped with grated parmesan, chopped parsley and chili flakes, on a baking tray",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "hasselback-patates",
+  "sahne": "Hasselback potatoes: whole potatoes sliced thinly into fans with crisp golden ridges and garlic butter between the slices, sprinkled with parmesan, thyme and parsley, on a small baking dish",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kremali-domatesli-penne",
+  "sahne": "Creamy spicy tomato penne: penne coated in a thick velvety pale pink-orange sauce, sprinkled with red pepper flakes, grated parmesan and fresh basil leaves, in a wide shallow bowl",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "marry-me-tavuk",
+  "sahne": "Marry me chicken: golden pan-seared chicken breasts in a creamy orange sauce with sun-dried tomato strips and grated parmesan, garnished with fresh basil, in a cast iron skillet",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "birria-taco",
+  "sahne": "Birria tacos: crisp red-stained folded corn tortillas filled with shredded braised beef and melted white cheese, topped with chopped onion and cilantro, beside a small cup of deep red consomme for dipping and lime wedges",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "smash-burger-taco",
+  "sahne": "Smash burger tacos: flour tortillas with a thin crispy browned beef patty fused on, folded over melted orange cheddar, shredded lettuce, pickles and red onion, drizzled with burger sauce, on a plate",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "sushi-bake",
+  "sahne": "Sushi bake: a rectangular baking dish with a layer of seasoned white rice topped with a creamy baked salmon mixture, browned on top, drizzled with orange spicy mayo and sesame seeds, beside a few square sheets of dark nori",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "ramen-hack",
+  "sahne": "Cheesy egg ramen hack: a bowl of curly instant noodles in a thick creamy pale yellow broth, topped with a slice of melting orange cheddar, a soft egg yolk and spring onion rings, chopsticks lifting some noodles",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "mozzarella-corn-dog",
+  "sahne": "Korean mozzarella corn dogs on wooden sticks, coated in a crunchy golden breadcrumb crust, one bitten with a long stretchy pull of melted white mozzarella, drizzled with ketchup and mustard, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "mozzarella-cubuklari",
+  "sahne": "Mozzarella sticks: golden double-breaded fried cheese sticks piled on a plate, one pulled apart with a stretchy string of melted white cheese, beside a small bowl of red marinara dip",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "makarna-cipsi",
+  "sahne": "Pasta chips: crispy golden air-fried short pasta shapes like penne and farfalle, dusted with grated parmesan, paprika and herbs, piled in a bowl beside a small dish of ketchup",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "ayvalik-tostu",
+  "sahne": "Turkish Ayvalik tostu: a long grilled sandwich roll pressed with crisp grill marks, cut open to show melted kasar cheese, sucuk slices, tomato and pickles, oozing ketchup and mayonnaise, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "patso",
+  "sahne": "Turkish patso: a soft white sandwich bun stuffed with a heap of golden french fries and sliced fried sausage, topped with ketchup, mayonnaise and pickle slices, on a plate",
+  "kategori": "hamur-isi"
+ },
+ {
+  "slug": "cerkez-tavugu",
+  "sahne": "Turkish Circassian chicken: finely shredded chicken bound in a creamy pale beige walnut and garlic sauce, shaped into a mound on a plate, drizzled with bright red paprika oil and topped with crushed walnuts",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kizartma-icli-kofte",
+  "sahne": "Turkish fried icli kofte: oval football-shaped croquettes with a thin crisp dark golden bulgur shell, one cut open to show a filling of minced meat and walnuts, on a plate with a lemon wedge and parsley",
+  "kategori": "salata"
+ },
+ {
+  "slug": "babagannus",
+  "sahne": "Turkish babagannus: a creamy smoky grey-beige eggplant dip with tahini and lemon, spread in a shallow bowl with a swirl, drizzled with olive oil and dark pomegranate molasses, sprinkled with red pepper flakes",
+  "kategori": "salata"
+ },
+ {
+  "slug": "cevizli-tarator",
+  "sahne": "Turkish walnut tarator: a thick, coarse pale beige walnut, bread and garlic sauce in a small bowl, drizzled with olive oil and topped with a few walnut pieces and a parsley leaf",
+  "kategori": "salata"
+ },
+ {
+  "slug": "yogurtlu-kizartma-tabagi",
+  "sahne": "Turkish fried vegetable plate: golden fried eggplant slices, zucchini rounds and blistered long green peppers on a plate, topped with white garlic yogurt and a chunky fresh red tomato sauce",
+  "kategori": "salata"
+ },
+ {
+  "slug": "deniz-borulcesi",
+  "sahne": "Turkish samphire meze: a pile of bright green, thin, jointed succulent sea bean stems glistening with olive oil, mixed with sliced garlic, served on a small plate with a lemon wedge",
+  "kategori": "salata"
+ },
+ {
+  "slug": "yogurtlu-kereviz-salatasi",
+  "sahne": "Turkish celery root salad: finely grated pale celeriac mixed into thick white garlic yogurt, topped with chopped walnuts and fresh dill, in a small shallow bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "pancar-salatasi",
+  "sahne": "Turkish beet salad: cubes of boiled beetroot in deep ruby red, glistening with olive oil and vinegar, with slivers of garlic and chopped green parsley, in a shallow white bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "tabule",
+  "sahne": "Tabbouleh salad: finely chopped vivid green parsley and mint with a little fine bulgur, diced red tomato and spring onion, glistening with lemon and olive oil, in a shallow bowl with a lemon wedge",
+  "kategori": "salata"
+ },
+ {
+  "slug": "fattus",
+  "sahne": "Turkish fattoush: a colorful salad of lettuce, tomato, cucumber, red onion and purslane leaves, topped with crisp toasted lavash pieces dusted with deep red sumac, drizzled with pomegranate molasses, in a wide bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "karisik-ev-tursusu",
+  "sahne": "Turkish mixed pickles: a glass jar packed with white cabbage, orange carrot sticks, small cucumbers, green peppers and cauliflower florets in pink brine tinted by beet slices, with a small plate of the pickles beside it",
+  "kategori": "salata"
+ },
+ {
+  "slug": "kinoa-salatasi",
+  "sahne": "Quinoa salad: fluffy pale quinoa mixed with chickpeas, diced cucumber, tomato, red pepper, chopped parsley and mint, glossy with a dark pomegranate molasses dressing, in a ceramic bowl",
+  "kategori": "salata"
+ },
+ {
+  "slug": "zeytinyagli-borulce",
+  "sahne": "Turkish olive oil green black-eyed peas: long slender thin green bean pods cut into short pieces, soft and glistening in a light olive oil and tomato sauce, served on a plate with a lemon wedge",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-bamya",
+  "sahne": "Turkish olive oil okra: small whole green okra pods with their tops intact in a glossy red tomato and olive oil sauce, lemon slices on top, served cold in a shallow ceramic dish",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-karnabahar",
+  "sahne": "Turkish olive oil cauliflower: pure white cauliflower florets with orange carrot rounds and potato cubes in a light lemony olive oil sauce, sprinkled with chopped fresh dill, in a shallow dish",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "zeytinyagli-havuc",
+  "sahne": "Turkish olive oil carrots: tender orange carrot rounds cooked with onion and a few rice grains in olive oil, served on a plate topped with a spoonful of white garlic yogurt and chopped dill",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "fasulye-pilaki",
+  "sahne": "Turkish white bean pilaki: plump white beans with carrot cubes, potato pieces and garlic in a light orange olive oil sauce, served cold in a shallow bowl with lemon slices and chopped parsley",
+  "kategori": "zeytinyagli"
+ },
+ {
+  "slug": "benedict-yumurta",
+  "sahne": "Eggs Benedict with pastirma: toasted bread rounds topped with folded slices of red-edged cured pastirma and soft poached eggs, covered with glossy pale yellow hollandaise sauce, one yolk running, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "smoothie-bowl",
+  "sahne": "A smoothie bowl: thick pink banana strawberry base with a smooth ice-cream texture, topped in neat rows with sliced strawberries, banana coins, sliced almonds, shredded coconut and chia seeds, in a ceramic bowl",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "chia-puding",
+  "sahne": "Chia pudding in a clear glass jar: thick creamy white pudding speckled with dark chia seeds, layered with yogurt, topped with sliced fresh strawberries, chopped almonds and a drizzle of honey",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "protein-pankek",
+  "sahne": "Protein pancakes: a stack of thick, slightly speckled oat and curd cheese pancakes with golden-brown surfaces, topped with a pat of butter and a drizzle of honey, a dusting of cinnamon, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "yumurta-muffin",
+  "sahne": "Vegetable egg muffins: puffed golden egg cups baked in a muffin shape, studded with green spinach, red pepper pieces, spring onion and white cheese, one cut in half, arranged on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "ispanakli-krep",
+  "sahne": "Spinach and cheese crepes: thin golden crepes folded into triangles, filled with sauteed dark green spinach, crumbled white cheese and stretchy melted kasar, one open to show the filling, on a plate",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "simit-tost",
+  "sahne": "Turkish simit tost: a sesame-crusted simit bread ring split and pressed flat with grill marks, filled with melted kasar, white cheese and tomato slices, cut in half to show the cheese, on a plate with a glass of Turkish tea",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "gazpacho",
+  "sahne": "Gazpacho: a bowl of chilled smooth bright red tomato soup drizzled with olive oil, topped with finely diced cucumber, red pepper and red onion and a few small croutons, a cucumber slice on the rim",
+  "kategori": "corba"
+ },
+ {
+  "slug": "tom-yum",
+  "sahne": "Thai tom yum soup: a bowl of hot and sour reddish-orange broth with pink shrimp, sliced mushrooms, tomato wedges, lemongrass stalks and ginger slices, red chili slices and cilantro on top, a lime wedge beside",
+  "kategori": "corba"
+ },
+ {
+  "slug": "fransiz-sogan-corbasi",
+  "sahne": "French onion soup: a deep ceramic crock of dark brown broth with soft caramelized onions, topped with a thick slice of toasted bread covered in bubbling, browned melted cheese spilling over the rim",
+  "kategori": "corba"
+ },
+ {
+  "slug": "paca-corbasi",
+  "sahne": "Turkish paca soup: a bowl of thick creamy whitish lamb trotter soup with shreds of tender meat, drizzled with red pepper butter, served with a small bowl of garlic vinegar and a lemon wedge",
+  "kategori": "corba"
+ },
+ {
+  "slug": "toyga-corbasi",
+  "sahne": "Turkish toyga soup: a bowl of creamy white yogurt soup with whole wheat berries and chickpeas, drizzled with sizzling butter infused with dried mint and red pepper flakes",
+  "kategori": "corba"
+ },
+ {
+  "slug": "lebeniye-corbasi",
+  "sahne": "Turkish lebeniye soup from Antep: a bowl of thick white strained yogurt soup with tiny hazelnut-sized bulgur meatballs and chickpeas, topped with butter fried with dried mint",
+  "kategori": "corba"
+ },
+ {
+  "slug": "ayran-asi",
+  "sahne": "Turkish ayran asi: a bowl of cold white yogurt soup with whole wheat berries, chickpeas, diced cucumber and lots of chopped green mint, dill and parsley, a few ice cubes floating",
+  "kategori": "corba"
+ },
+ {
+  "slug": "koz-biber-corbasi",
+  "sahne": "Roasted red pepper soup: a bowl of smooth bright orange-red soup with a swirl of white cream, sprinkled with strips of charred roasted red pepper, a few drops of olive oil and parsley",
+  "kategori": "corba"
+ },
+ {
+  "slug": "tavuklu-biryani",
+  "sahne": "Chicken biryani: a mound of long-grain basmati rice in white and saffron-yellow patches, mixed with spiced orange-red chicken pieces, topped with crispy dark fried onions and cilantro, in a wide copper pot with a small bowl of yogurt",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "ispanakli-bulgur-pilavi",
+  "sahne": "Turkish spinach bulgur pilaf: reddish-orange bulgur grains mixed with wilted dark green spinach and onion, sprinkled with red pepper flakes, in a shallow bowl beside a small bowl of white yogurt",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "kiymali-bulgur-pilavi",
+  "sahne": "Turkish bulgur pilaf with minced meat: deep red coarse bulgur grains mixed with browned minced beef, green pepper pieces and diced tomato, served on a plate with a grilled green pepper on top",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "misirli-pirinc-pilavi",
+  "sahne": "Turkish rice pilaf with corn: fluffy buttery white rice grains dotted with bright yellow sweet corn kernels, sprinkled with black pepper, in a white bowl",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "meksika-pilavi",
+  "sahne": "Mexican rice: orange-red tomato rice mixed with diced red pepper, carrot cubes, green peas and yellow corn kernels, garnished with cilantro and a lime wedge, in a shallow bowl",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "etli-yesil-mercimek",
+  "sahne": "Turkish green lentil stew with meat: brown-green lentils and tender beef cubes in a thick reddish tomato and pepper paste broth, glistening with butter, in a deep bowl beside a little rice pilaf",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "gul-serbeti",
+  "sahne": "Turkish rose sherbet: a stemmed glass of translucent pale pink rose drink with ice cubes, a few dried pink rose petals floating on top, a small scattering of rose petals beside the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "kizilcik-serbeti",
+  "sahne": "Turkish cornelian cherry sherbet: a tall glass of deep ruby-red translucent drink with ice cubes, small oval red cornelian cherries, a cinnamon stick and a few cloves beside the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "altin-sut",
+  "sahne": "Turmeric golden milk: a ceramic mug of warm bright yellow frothy milk dusted with cinnamon, a cinnamon stick in the mug, a small dish of turmeric powder and a piece of fresh ginger beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "chai-latte",
+  "sahne": "Chai latte: a ceramic cup of light tan spiced milk tea with a thick milk foam top dusted with cinnamon, a cinnamon stick, star anise, cardamom pods and cloves scattered beside the cup",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "ev-usulu-latte",
+  "sahne": "A latte in a clear glass cup: dark coffee layer at the bottom, creamy milk in the middle and a thick white milk foam on top, a small saucer with a spoon beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "frappe",
+  "sahne": "Greek frappe: a tall glass of iced coffee with ice cubes, a thick light brown foam layer on top and a swirl of milk below, with a straw",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "mango-lassi",
+  "sahne": "Mango lassi: a tall glass of thick, smooth bright yellow-orange mango yogurt drink, sprinkled with ground cardamom on top, fresh mango cubes beside the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "yesil-smoothie",
+  "sahne": "Green smoothie: a tall glass of thick vivid green spinach, apple and banana smoothie with a green apple slice on the rim, fresh spinach leaves and a slice of ginger beside the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "menengic-kahvesi",
+  "sahne": "Turkish menengic coffee: a small porcelain Turkish coffee cup with saucer, filled with a creamy light caramel-brown milky drink topped with thick beige foam, a few small dried terebinth berries beside it",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "seftalili-buzlu-cay",
+  "sahne": "Peach iced tea: a tall glass of clear amber tea with ice cubes, fresh peach slices and a lemon wheel inside, a mint sprig on top, a halved fresh peach beside the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "cilekli-milkshake",
+  "sahne": "Strawberry milkshake: a tall glass of thick frothy pale pink milkshake with a thick straw, topped with a fresh strawberry on the rim, whole strawberries beside the glass",
+  "kategori": "icecek"
+ },
+ {
+  "slug": "kuzu-kapama",
+  "sahne": "Turkish kuzu kapama: tender pieces of bone-in lamb shank on a bed of soft braised romaine lettuce leaves and spring onions, generously topped with fresh chopped dill, in a shallow pot with light pan juices",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "acem-pilavi",
+  "sahne": "Turkish acem pilavi: buttery rice pilaf studded with tender lamb cubes, small dark currants, golden pine nuts and slivered almonds, lightly dusted with cinnamon, served in a dome on a copper plate",
+  "kategori": "pilav-bakliyat"
+ },
+ {
+  "slug": "lalanga",
+  "sahne": "Turkish lalanga: small thick round fluffy pancakes with golden-brown surfaces, stacked on a plate and drizzled with honey, a small bowl of grape molasses and a slice of white cheese beside them",
+  "kategori": "kahvaltilik"
+ },
+ {
+  "slug": "bademli-saray-tavugu",
+  "sahne": "Turkish Ottoman almond chicken: tender chicken thigh pieces in a silky pale ivory almond sauce, topped with toasted slivered almonds and a light dusting of cinnamon, in a shallow copper pan",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "elbasan-tava",
+  "sahne": "Turkish elbasan tava: a terracotta dish of tender lamb pieces covered with a puffed, golden-brown, souffle-like yogurt and egg crust with darker spots, one corner cut to show the lamb beneath",
+  "kategori": "ana-yemek"
+ },
+ {
+  "slug": "kestaneli-ic-pilav",
+  "sahne": "Turkish chestnut ic pilav: fluffy buttery rice pilaf mixed with whole roasted brown chestnuts, pine nuts and dark currants, lightly dusted with cinnamon, served in a shallow bowl",
+  "kategori": "pilav-bakliyat"
+ }
+]
